@@ -1,0 +1,6 @@
+baseUrl;http://lysamlbmicl1.tepshsr.sfcs/AllieTester.WebService/WebService.asmx
+test_station_name;BG TOP 2D MLBLASER
+result; FAIL
+stationid;NO1-2FSMT-06_LA
+sfcsipaddress;10.74.112.211
+payload;AllieTester.WebService.asmx HTTP/1.1

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ConveyorStepper>
+	<Stepper MotorName="Stepper_3" ForwardCommand="TL_Rd" ReverseCommand="TL_Ye" AlarmResetCommand="TL_Gn" AlarmSignal="Fnt_Dr_E_Stop"  />
+	<Stepper MotorName="LoadingConveyor" ForwardCommand="TL_Rd" ReverseCommand="TL_Ye" AlarmResetCommand="TL_Gn" AlarmSignal="Fnt_Dr_E_Stop"  />
+	<Stepper MotorName="UnloadingConveyor" ForwardCommand="TL_Rd" ReverseCommand="TL_Ye" AlarmResetCommand="TL_Gn" AlarmSignal="Fnt_Dr_E_Stop" />
+</ConveyorStepper>

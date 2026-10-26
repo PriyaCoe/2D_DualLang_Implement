@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Servos>
+	<Servo MotorName="Carrier_Convy1_Servo"/>
+	<Servo MotorName="Y_Axis_Top_Gantry_Servo"/>
+	<Servo MotorName="Carrier_Convy2_Servo"/>
+</Servos>

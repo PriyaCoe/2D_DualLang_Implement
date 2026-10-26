@@ -1,0 +1,11 @@
+<GantryModule>
+	<Select></Select>
+	<YAxisGantryParam>
+		<MovementPriority>
+			<Value>Gantry_YAxis</Value>
+		</MovementPriority>
+		<SafePosition_Priority>
+			<Value>Gantry_YAxis</Value>
+		</SafePosition_Priority>
+	</YAxisGantryParam>
+</GantryModule>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GetMOInfo xmlns="http://10.95.37.77/AllieTester.WebService/WebService">
+      <UnitSerialNumber></UnitSerialNumber>
+      <StageCode>NO1-2FSMT-06_LA</StageCode>
+      <InfoName>MO</InfoName>
+    </GetMOInfo>
+  </soap:Body>
+</soap:Envelope>

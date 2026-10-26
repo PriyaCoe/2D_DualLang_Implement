@@ -1,0 +1,1794 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="btnCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="btnCCDConnect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="btnCCDDisconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="btnCCDTrigger" xml:space="preserve">
+    <value>触发</value>
+  </data>
+  <data name="btnConnect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="btnConvForward" xml:space="preserve">
+    <value>正转</value>
+  </data>
+  <data name="btnConvReset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="btnConvReverse" xml:space="preserve">
+    <value>后退</value>
+  </data>
+  <data name="btnConvStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="btnEdit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="btnHome" xml:space="preserve">
+    <value>回原点</value>
+  </data>
+  <data name="btnHomeStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="btnJogForward" xml:space="preserve">
+    <value>前进</value>
+  </data>
+  <data name="btnJogReverse" xml:space="preserve">
+    <value>后退</value>
+  </data>
+  <data name="btnLoad" xml:space="preserve">
+    <value>加载</value>
+  </data>
+  <data name="btnloadMachinehlth" xml:space="preserve">
+    <value>加载</value>
+  </data>
+  <data name="btnloadMachineStatus" xml:space="preserve">
+    <value>加载</value>
+  </data>
+  <data name="btnLoadPrdata" xml:space="preserve">
+    <value>加载</value>
+  </data>
+  <data name="btnMove" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="btnMoveAbs" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="btnMoveStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="btnOPTConnect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="btnOPTDisconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="btnOPTTrigger" xml:space="preserve">
+    <value>触发</value>
+  </data>
+  <data name="btnPTPMove" xml:space="preserve">
+    <value>点对点移动</value>
+  </data>
+  <data name="btnPTPStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="btnRecalculate" xml:space="preserve">
+    <value>重新计算</value>
+  </data>
+  <data name="btnReset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="btnResetPrdata" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="btnRestMachinehlth" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="btnRestMachineStatus" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="btnRobotConnect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="btnRobotDisconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="btnRobotTrigger" xml:space="preserve">
+    <value>触发</value>
+  </data>
+  <data name="btnSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="btnSaveMachinehlth" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="btnSaveMachineStatus" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="btnSavePrdata" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="btnSaveRobot" xml:space="preserve">
+    <value>保存机器人</value>
+  </data>
+  <data name="btnScannerConnect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="btnScannerDisconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="btnScannerTrigger" xml:space="preserve">
+    <value>触发</value>
+  </data>
+  <data name="btnServoClear" xml:space="preserve">
+    <value>清除错误</value>
+  </data>
+  <data name="btnServoDisable" xml:space="preserve">
+    <value>禁用</value>
+  </data>
+  <data name="btnServoEnable" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="btnSFCConnect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="btnSFCDisconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="btnSFCTrigger" xml:space="preserve">
+    <value>触发</value>
+  </data>
+  <data name="btnStart" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="btnStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="btnSystemReset" xml:space="preserve">
+    <value>系统复位 / 回原点</value>
+  </data>
+  <data name="btnTrigger" xml:space="preserve">
+    <value>触发</value>
+  </data>
+  <data name="btnUpdate" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="cmbAxis_X" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="cmbAxis_Y" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="cmbAxis_Z" xml:space="preserve">
+    <value>Z</value>
+  </data>
+  <data name="cmbMoveMode_Absolute" xml:space="preserve">
+    <value>绝对定位</value>
+  </data>
+  <data name="cmbMoveMode_Jog" xml:space="preserve">
+    <value>点动</value>
+  </data>
+  <data name="ConfirmCloseMessage" xml:space="preserve">
+    <value>确定要关闭应用程序吗？</value>
+  </data>
+  <data name="ConfirmCloseTitle" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="ControlBoardConnectedSuccessfully" xml:space="preserve">
+    <value>控制板 {0} 连接成功......！</value>
+  </data>
+  <data name="lblCurrentShift" xml:space="preserve">
+    <value>当前班次</value>
+  </data>
+  <data name="DriverVersionMismatch" xml:space="preserve">
+    <value>卡 {0} 的驱动程序版本不匹配！</value>
+  </data>
+  <data name="ErrorFailedToOpenControlBoard" xml:space="preserve">
+    <value>错误！无法打开控制板 {0}！</value>
+  </data>
+  <data name="FailedToReadAvailableDevice" xml:space="preserve">
+    <value>无法读取控制板 {0} 上的可用设备！</value>
+  </data>
+  <data name="groupBox7" xml:space="preserve">
+    <value>称重传感器监控</value>
+  </data>
+  <data name="grpBypassSettings" xml:space="preserve">
+    <value>旁路设置</value>
+  </data>
+  <data name="grpCCDCalibration" xml:space="preserve">
+    <value>CCD校准</value>
+  </data>
+  <data name="grpCCDConnection" xml:space="preserve">
+    <value>相机连接</value>
+  </data>
+  <data name="grpChooseCamera" xml:space="preserve">
+    <value>选择相机</value>
+  </data>
+  <data name="grpConveyorStepper" xml:space="preserve">
+    <value>输送线步进电机</value>
+  </data>
+  <data name="grpDeviceStatus" xml:space="preserve">
+    <value>设备状态</value>
+  </data>
+  <data name="grpEditSave" xml:space="preserve">
+    <value>编辑/保存</value>
+  </data>
+  <data name="grpGantry" xml:space="preserve">
+    <value>龙门架</value>
+  </data>
+  <data name="grpHomeControl" xml:space="preserve">
+    <value>回原点控制</value>
+  </data>
+  <data name="grpJogControl" xml:space="preserve">
+    <value>点动控制</value>
+  </data>
+  <data name="grpLightControlConnection" xml:space="preserve">
+    <value>光源控制连接</value>
+  </data>
+  <data name="grpMotionControl" xml:space="preserve">
+    <value>运动控制</value>
+  </data>
+  <data name="grpMotor" xml:space="preserve">
+    <value>轴设置</value>
+  </data>
+  <data name="grpMoveAbsolute" xml:space="preserve">
+    <value>绝对定位移动</value>
+  </data>
+  <data name="grpMoveControl" xml:space="preserve">
+    <value>移动控制</value>
+  </data>
+  <data name="grpPTPMovement" xml:space="preserve">
+    <value>点对点运动</value>
+  </data>
+  <data name="grpRobot" xml:space="preserve">
+    <value>机器人</value>
+  </data>
+  <data name="grpRobotConnection" xml:space="preserve">
+    <value>机器人连接</value>
+  </data>
+  <data name="grpScannerConnection" xml:space="preserve">
+    <value>扫描器连接</value>
+  </data>
+  <data name="grpServoCommands" xml:space="preserve">
+    <value>伺服命令</value>
+  </data>
+  <data name="grpServoControl" xml:space="preserve">
+    <value>伺服控制</value>
+  </data>
+  <data name="grpServoStatus" xml:space="preserve">
+    <value>伺服状态</value>
+  </data>
+  <data name="grpSFCConnection" xml:space="preserve">
+    <value>SFC _PDCA</value>
+  </data>
+  <data name="grpShiftSettings" xml:space="preserve">
+    <value>班次设置</value>
+  </data>
+  <data name="grpStatusIndicators" xml:space="preserve">
+    <value>状态指示</value>
+  </data>
+  <data name="grpSystemSettings" xml:space="preserve">
+    <value>系统设置</value>
+  </data>
+  <data name="grpUpdateShiftTime" xml:space="preserve">
+    <value>更新班次停机时间/休息时间</value>
+  </data>
+  <data name="HomingConfirmation" xml:space="preserve">
+    <value>是否要开始回零过程？</value>
+  </data>
+  <data name="hyplinkHelp" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="InvalidLoginCredentials" xml:space="preserve">
+    <value>登录凭据无效</value>
+  </data>
+  <data name="JogForwardbtn" xml:space="preserve">
+    <value>点动 +</value>
+  </data>
+  <data name="JogReversebtn" xml:space="preserve">
+    <value>点动 -</value>
+  </data>
+  <data name="label11" xml:space="preserve">
+    <value>COM 端口：</value>
+  </data>
+  <data name="label315" xml:space="preserve">
+    <value>称重传感器1</value>
+  </data>
+  <data name="label316" xml:space="preserve">
+    <value>称重传感器2</value>
+  </data>
+  <data name="lblAnalogInput" xml:space="preserve">
+    <value>模拟输入</value>
+  </data>
+  <data name="lblAnalogOutput" xml:space="preserve">
+    <value>模拟输出</value>
+  </data>
+  <data name="lblAxisSelect" xml:space="preserve">
+    <value>轴</value>
+  </data>
+  <data name="lblBarCodePrdata" xml:space="preserve">
+    <value>条码</value>
+  </data>
+  <data name="lblBarcodeScanner" xml:space="preserve">
+    <value>扫描器旁路</value>
+  </data>
+  <data name="lblBuildDate" xml:space="preserve">
+    <value>构建日期</value>
+  </data>
+  <data name="lblBuzzer" xml:space="preserve">
+    <value>蜂鸣器旁路</value>
+  </data>
+  <data name="lblCameraRecieved" xml:space="preserve">
+    <value>已接收</value>
+  </data>
+  <data name="lblCameraSend" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="lblCCD123" xml:space="preserve">
+    <value>CCD 1, 2, 3</value>
+  </data>
+  <data name="lblCCD4" xml:space="preserve">
+    <value>CCD 4</value>
+  </data>
+  <data name="lblCCDConnLabel" xml:space="preserve">
+    <value>相机状态</value>
+  </data>
+  <data name="lblCity" xml:space="preserve">
+    <value>霍苏尔 - 635126</value>
+  </data>
+  <data name="lblCompanyName" xml:space="preserve">
+    <value>泰坦工程与自动化有限公司</value>
+  </data>
+  <data name="lblConnectionStatus" xml:space="preserve">
+    <value>连接状态</value>
+  </data>
+  <data name="lblConnStatus" xml:space="preserve">
+    <value>连接状态</value>
+  </data>
+  <data name="lblCPKMode" xml:space="preserve">
+    <value>CPK模式</value>
+  </data>
+  <data name="lblCycleTime" xml:space="preserve">
+    <value>周期时间</value>
+  </data>
+  <data name="lblDate" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="lblDownTime" xml:space="preserve">
+    <value>停机时间</value>
+  </data>
+  <data name="lblDryRun" xml:space="preserve">
+    <value>空运行</value>
+  </data>
+  <data name="lblDynamicTestMode" xml:space="preserve">
+    <value>动态测试模式</value>
+  </data>
+  <data name="lblEdit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="lblEmail" xml:space="preserve">
+    <value>邮箱：xxxxr@titan.co.in | www.titanteal.com</value>
+  </data>
+  <data name="lblEndDate" xml:space="preserve">
+    <value>结束日期</value>
+  </data>
+  <data name="lblEndTime" xml:space="preserve">
+    <value>结束时间</value>
+  </data>
+  <data name="lblFailCount" xml:space="preserve">
+    <value>失败数量</value>
+  </data>
+  <data name="lblForSupport" xml:space="preserve">
+    <value>技术支持</value>
+  </data>
+  <data name="lblFromDateMachHealth" xml:space="preserve">
+    <value>开始日期</value>
+  </data>
+  <data name="lblFromDateMachstatus" xml:space="preserve">
+    <value>开始日期</value>
+  </data>
+  <data name="lblFromDatePrdata" xml:space="preserve">
+    <value>开始日期</value>
+  </data>
+  <data name="lblGRRMode" xml:space="preserve">
+    <value>GRR模式</value>
+  </data>
+  <data name="lblHomeLabel" xml:space="preserve">
+    <value>回原点</value>
+  </data>
+  <data name="lblHomeVelocity" xml:space="preserve">
+    <value>回原点速度</value>
+  </data>
+  <data name="lblIdleTime" xml:space="preserve">
+    <value>空闲时间</value>
+  </data>
+  <data name="lblInformation" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="lblInputName" xml:space="preserve">
+    <value>输入名称</value>
+  </data>
+  <data name="lblJogSpeed" xml:space="preserve">
+    <value>点动速度</value>
+  </data>
+  <data name="lblJogSpeedValue" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="lblLightControlRecieved" xml:space="preserve">
+    <value>已接收</value>
+  </data>
+  <data name="lblLightControlSend" xml:space="preserve">
+    <value>发送：</value>
+  </data>
+  <data name="lblLoadcell1" xml:space="preserve">
+    <value>称重传感器1</value>
+  </data>
+  <data name="lblLoadcell2" xml:space="preserve">
+    <value>称重传感器2</value>
+  </data>
+  <data name="lblMachineHealth" xml:space="preserve">
+    <value>设备健康状态 Modified</value>
+  </data>
+  <data name="lblMachineMode" xml:space="preserve">
+    <value>机器模式</value>
+  </data>
+  <data name="lblMachineStatus" xml:space="preserve">
+    <value>设备状态 Mod</value>
+  </data>
+  <data name="lblMobile" xml:space="preserve">
+    <value>手机：+91xxxxxxxxx</value>
+  </data>
+  <data name="lblMoveAbsPos" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="lblMoveAbsSelectAxis" xml:space="preserve">
+    <value>选择轴</value>
+  </data>
+  <data name="lblMoveAbsSpeed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="lblMoveLabel" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="lblMoveMode" xml:space="preserve">
+    <value>移动模式</value>
+  </data>
+  <data name="lblMoveSpeed" xml:space="preserve">
+    <value>移动速度</value>
+  </data>
+  <data name="lblMTBA" xml:space="preserve">
+    <value>平均辅助间隔时间</value>
+  </data>
+  <data name="lblMTBF" xml:space="preserve">
+    <value>平均故障间隔时间</value>
+  </data>
+  <data name="lblNegLimit" xml:space="preserve">
+    <value>负限位</value>
+  </data>
+  <data name="lblOEE" xml:space="preserve">
+    <value>设备综合效率</value>
+  </data>
+  <data name="lblOnOff" xml:space="preserve">
+    <value>开/关</value>
+  </data>
+  <data name="lblOutputName" xml:space="preserve">
+    <value>输出名称</value>
+  </data>
+  <data name="lblOverallCount" xml:space="preserve">
+    <value>总数量</value>
+  </data>
+  <data name="lblPassCount" xml:space="preserve">
+    <value>合格数量</value>
+  </data>
+  <data name="lblPlannedBreaktime" xml:space="preserve">
+    <value>计划休息时间（分钟）：</value>
+  </data>
+  <data name="lblPlannedDowntime" xml:space="preserve">
+    <value>计划停机时间（分钟）：</value>
+  </data>
+  <data name="lblPosition" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="lblPosLimit" xml:space="preserve">
+    <value>正限位</value>
+  </data>
+  <data name="lblProductionHeader" xml:space="preserve">
+    <value>生产报表</value>
+  </data>
+  <data name="lblProductionRun" xml:space="preserve">
+    <value>生产运行</value>
+  </data>
+  <data name="lblPTPEndPos" xml:space="preserve">
+    <value>结束位置</value>
+  </data>
+  <data name="lblPTPIteration" xml:space="preserve">
+    <value>循环次数</value>
+  </data>
+  <data name="lblPTPSpeed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="lblPTPStartPos" xml:space="preserve">
+    <value>起始位置</value>
+  </data>
+  <data name="lblPTPWaitTime" xml:space="preserve">
+    <value>等待时间</value>
+  </data>
+  <data name="lblReceivedData" xml:space="preserve">
+    <value>接收数据</value>
+  </data>
+  <data name="lblRetestRate" xml:space="preserve">
+    <value>复测率</value>
+  </data>
+  <data name="lblRoboReceived" xml:space="preserve">
+    <value>已接收</value>
+  </data>
+  <data name="lblRoboSend" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="lblRobotConnStatus" xml:space="preserve">
+    <value>机器人连接状态</value>
+  </data>
+  <data name="lblRobotMode" xml:space="preserve">
+    <value>选择命令：</value>
+  </data>
+  <data name="lblRunTime" xml:space="preserve">
+    <value>运行时间</value>
+  </data>
+  <data name="lblSafetyDoor" xml:space="preserve">
+    <value>安全门旁路</value>
+  </data>
+  <data name="lblSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="lblScannerConnLabel" xml:space="preserve">
+    <value>扫描器状态</value>
+  </data>
+  <data name="lblScannerReceived" xml:space="preserve">
+    <value>已接收</value>
+  </data>
+  <data name="lblScannerSend" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="lblSearchInput" xml:space="preserve">
+    <value>搜索输入</value>
+  </data>
+  <data name="lblSearchOutput" xml:space="preserve">
+    <value>搜索输出</value>
+  </data>
+  <data name="lblSelectCamera" xml:space="preserve">
+    <value>选择相机</value>
+  </data>
+  <data name="lblSelectCOMPort" xml:space="preserve">
+    <value>选择串口</value>
+  </data>
+  <data name="lblSelectScanner" xml:space="preserve">
+    <value>选择扫描器</value>
+  </data>
+  <data name="lblSelectStepper" xml:space="preserve">
+    <value>选择步进电机</value>
+  </data>
+  <data name="lblSelectTrigger" xml:space="preserve">
+    <value>选择触发命令</value>
+  </data>
+  <data name="lblSelGantry" xml:space="preserve">
+    <value>选择龙门架</value>
+  </data>
+  <data name="lblServoEnable" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="lblServoError" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="lblServoHomed" xml:space="preserve">
+    <value>已回原点</value>
+  </data>
+  <data name="lblServoReady" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="lblServoRunning" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="lblServoX_TargetPosition" xml:space="preserve">
+    <value>(mm)</value>
+  </data>
+  <data name="lblServoX_TargetSpeed" xml:space="preserve">
+    <value>(mm/s)</value>
+  </data>
+  <data name="lblSFCConnReceived" xml:space="preserve">
+    <value>已接收</value>
+  </data>
+  <data name="lblSFCPDCA" xml:space="preserve">
+    <value>SFC_PDCA旁路</value>
+  </data>
+  <data name="lblSFCPDCACOnnection" xml:space="preserve">
+    <value>连接状态</value>
+  </data>
+  <data name="lblSFCPDCASend" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="lblShift" xml:space="preserve">
+    <value>班次</value>
+  </data>
+  <data name="lblShiftMachinehlt" xml:space="preserve">
+    <value>班次</value>
+  </data>
+  <data name="lblshiftMachstatus" xml:space="preserve">
+    <value>班次</value>
+  </data>
+  <data name="lblShiftPrdata" xml:space="preserve">
+    <value>班次</value>
+  </data>
+  <data name="lblSIPCOT" xml:space="preserve">
+    <value>SIPCOT工业园区</value>
+  </data>
+  <data name="lblSpeed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="lblSpeedPTP" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="lblStartDate" xml:space="preserve">
+    <value>开始日期</value>
+  </data>
+  <data name="lblStartTime" xml:space="preserve">
+    <value>开始时间</value>
+  </data>
+  <data name="lblStaticTestMode" xml:space="preserve">
+    <value>静态测试模式</value>
+  </data>
+  <data name="lblSWRev" xml:space="preserve">
+    <value>软件版本</value>
+  </data>
+  <data name="lblSWUpdated" xml:space="preserve">
+    <value>软件更新日期</value>
+  </data>
+  <data name="lblTargetPosition" xml:space="preserve">
+    <value>目标位置</value>
+  </data>
+  <data name="lblTargetSpeed" xml:space="preserve">
+    <value>目标速度</value>
+  </data>
+  <data name="lblToDateMachineHealth" xml:space="preserve">
+    <value>截止日期</value>
+  </data>
+  <data name="lblToDateMachstatus" xml:space="preserve">
+    <value>截止日期</value>
+  </data>
+  <data name="lblToDatePrdata" xml:space="preserve">
+    <value>截止日期</value>
+  </data>
+  <data name="lblTossingRate" xml:space="preserve">
+    <value>剔除率</value>
+  </data>
+  <data name="lblTotalLifeCycles" xml:space="preserve">
+    <value>总生命周期次数</value>
+  </data>
+  <data name="lblTotalLifeRejects" xml:space="preserve">
+    <value>生命周期总不良数</value>
+  </data>
+  <data name="lblTotalTime" xml:space="preserve">
+    <value>总时间</value>
+  </data>
+  <data name="lblTriggerDelayTime" xml:space="preserve">
+    <value>触发延迟时间</value>
+  </data>
+  <data name="lblUnit" xml:space="preserve">
+    <value>第一厂区，第27和28号</value>
+  </data>
+  <data name="lblupdatetime" xml:space="preserve">
+    <value>最后更新时间：</value>
+  </data>
+  <data name="lblUPH" xml:space="preserve">
+    <value>UPH</value>
+  </data>
+  <data name="lblX_Position" xml:space="preserve">
+    <value>X轴位置 (mm)</value>
+  </data>
+  <data name="lblY_Position" xml:space="preserve">
+    <value>Y轴位置(mm)</value>
+  </data>
+  <data name="lblYield" xml:space="preserve">
+    <value>良率</value>
+  </data>
+  <data name="lblZ_Position" xml:space="preserve">
+    <value>Z轴位置 (mm)</value>
+  </data>
+  <data name="LightControlCsvNotFound" xml:space="preserve">
+    <value>未找到光源控制配方CSV文件：{0}</value>
+  </data>
+  <data name="Log_MachineStarted" xml:space="preserve">
+    <value>设备已启动</value>
+  </data>
+  <data name="btnLogin" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="LoginMessage" xml:space="preserve">
+    <value>用户登录</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>注销</value>
+  </data>
+  <data name="moveToolStripMenuItem" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="msgAxisRequired" xml:space="preserve">
+    <value>请选择一个轴</value>
+  </data>
+  <data name="msgCannotConnect" xml:space="preserve">
+    <value>无法连接！所选项目为空</value>
+  </data>
+  <data name="msgClearAlarm" xml:space="preserve">
+    <value>清除报警！</value>
+  </data>
+  <data name="msgConfirmDelete" xml:space="preserve">
+    <value>您确定要删除吗？</value>
+  </data>
+  <data name="msgConfirmReset" xml:space="preserve">
+    <value>是否重置所有筛选条件？</value>
+  </data>
+  <data name="msgConnectionFailed" xml:space="preserve">
+    <value>连接失败</value>
+  </data>
+  <data name="msgDataLoadError" xml:space="preserve">
+    <value>加载数据时出错</value>
+  </data>
+  <data name="msgDataLoadSuccess" xml:space="preserve">
+    <value>数据加载成功</value>
+  </data>
+  <data name="msgDataSaved" xml:space="preserve">
+    <value>数据保存成功</value>
+  </data>
+  <data name="msgDataSaveError" xml:space="preserve">
+    <value>保存数据时出错</value>
+  </data>
+  <data name="msgDataSaveSuccess" xml:space="preserve">
+    <value>数据保存成功</value>
+  </data>
+  <data name="msgDateRangeValidation" xml:space="preserve">
+    <value>开始日期不能晚于结束日期。请选择有效日期。</value>
+  </data>
+  <data name="msgDeleteConfirm" xml:space="preserve">
+    <value>您确定要删除此行吗？</value>
+  </data>
+  <data name="msgDeleteSuccess" xml:space="preserve">
+    <value>项目删除成功</value>
+  </data>
+  <data name="msgDifferentPosition" xml:space="preserve">
+    <value>请输入不同的位置</value>
+  </data>
+  <data name="msgEnterbarcode" xml:space="preserve">
+    <value>请输入条码</value>
+  </data>
+  <data name="msgEnterEndPosition" xml:space="preserve">
+    <value>请输入结束位置</value>
+  </data>
+  <data name="msgEnterHomeVelocity" xml:space="preserve">
+    <value>请输入回原点速度</value>
+  </data>
+  <data name="msgEnterIterationCount" xml:space="preserve">
+    <value>请输入循环次数</value>
+  </data>
+  <data name="msgEnterPosition" xml:space="preserve">
+    <value>请输入位置</value>
+  </data>
+  <data name="msgEnterSpeed" xml:space="preserve">
+    <value>请输入大于0且小于或等于 {0} 的速度</value>
+  </data>
+  <data name="msgEnterSpeedGreater" xml:space="preserve">
+    <value>请输入大于0且小于轴参数速度的速度值</value>
+  </data>
+  <data name="msgEnterSpeedGreaterJog" xml:space="preserve">
+    <value>请输入大于0且小于轴参数速度的速度值</value>
+  </data>
+  <data name="msgEnterSpeedJog" xml:space="preserve">
+    <value>请输入速度</value>
+  </data>
+  <data name="msgEnterSpeedPTP" xml:space="preserve">
+    <value>请输入速度</value>
+  </data>
+  <data name="msgEnterStartPosition" xml:space="preserve">
+    <value>请输入起始位置</value>
+  </data>
+  <data name="msgEnterTargetPosition" xml:space="preserve">
+    <value>请输入目标位置</value>
+  </data>
+  <data name="msgEnterValidNumericPosition" xml:space="preserve">
+    <value>请输入有效的数值位置</value>
+  </data>
+  <data name="msgEnterValue" xml:space="preserve">
+    <value>请输入一个值</value>
+  </data>
+  <data name="msgEnterWaitTime" xml:space="preserve">
+    <value>请输入等待时间</value>
+  </data>
+  <data name="msgFailedToResetFields" xml:space="preserve">
+    <value>重置字段失败：</value>
+  </data>
+  <data name="msgFailedToSaveData" xml:space="preserve">
+    <value>保存生产数据失败</value>
+  </data>
+  <data name="msgFutureDateInvalid" xml:space="preserve">
+    <value>不能选择未来日期。请选择有效日期。</value>
+  </data>
+  <data name="msgGantryRequired" xml:space="preserve">
+    <value>请选择龙门架</value>
+  </data>
+  <data name="msgGantrySelection" xml:space="preserve">
+    <value>请选择有效的龙门架以保存</value>
+  </data>
+  <data name="msgHomingSuccess" xml:space="preserve">
+    <value>{0} 回原点成功！</value>
+  </data>
+  <data name="msgInvalidData" xml:space="preserve">
+    <value>输入的数据无效</value>
+  </data>
+  <data name="msgInvalidDateRange" xml:space="preserve">
+    <value>日期范围无效，请检查日期设置。</value>
+  </data>
+  <data name="msgInvalidInput" xml:space="preserve">
+    <value>输入内容无效</value>
+  </data>
+  <data name="msgIterationRange" xml:space="preserve">
+    <value>请输入大于0且小于 {0} 的循环次数</value>
+  </data>
+  <data name="msgLoadingData" xml:space="preserve">
+    <value>正在加载数据，请稍候...</value>
+  </data>
+  <data name="msgMachineHealth" xml:space="preserve">
+    <value>保存设备健康状态失败</value>
+  </data>
+  <data name="msgMachineHealthFields" xml:space="preserve">
+    <value>重置设备健康状态字段失败：</value>
+  </data>
+  <data name="msgMachineStatus" xml:space="preserve">
+    <value>保存设备状态失败</value>
+  </data>
+  <data name="msgMoveError" xml:space="preserve">
+    <value>执行移动命令时出错</value>
+  </data>
+  <data name="msgMoveSuccess" xml:space="preserve">
+    <value>移动命令执行成功</value>
+  </data>
+  <data name="msgNeedtoBindSource" xml:space="preserve">
+    <value>需要绑定数据源</value>
+  </data>
+  <data name="msgNoData" xml:space="preserve">
+    <value>无可用数据</value>
+  </data>
+  <data name="msgNoDataAvailable" xml:space="preserve">
+    <value>所选条件下无可用数据</value>
+  </data>
+  <data name="msgNoRecordsFound" xml:space="preserve">
+    <value>未找到符合条件的记录</value>
+  </data>
+  <data name="msgNotEnoughValues" xml:space="preserve">
+    <value>所选颜色的数值不足！</value>
+  </data>
+  <data name="msgOperationFailed" xml:space="preserve">
+    <value>操作失败</value>
+  </data>
+  <data name="msgOperationSuccess" xml:space="preserve">
+    <value>操作成功完成</value>
+  </data>
+  <data name="msgOPTConnectionFailed" xml:space="preserve">
+    <value>OPT控制器连接失败！</value>
+  </data>
+  <data name="msgOPTSendFailed" xml:space="preserve">
+    <value>OPT控制器发送失败！</value>
+  </data>
+  <data name="msgPositionRequired" xml:space="preserve">
+    <value>位置不能为空</value>
+  </data>
+  <data name="msgPTPCompleted" xml:space="preserve">
+    <value>点到点运动完成</value>
+  </data>
+  <data name="msgRecipeNotConfigured" xml:space="preserve">
+    <value>所选光源控制器未配置配方</value>
+  </data>
+  <data name="msgRecipieSaveConfirmation" xml:space="preserve">
+    <value>是否保存数据？</value>
+  </data>
+  <data name="msgRobotAlreadyDisconnected" xml:space="preserve">
+    <value>机器人已断开连接</value>
+  </data>
+  <data name="msgRobotSaveError" xml:space="preserve">
+    <value>保存机器人配方时出错</value>
+  </data>
+  <data name="msgRobotSaveSuccess" xml:space="preserve">
+    <value>机器人配方保存成功</value>
+  </data>
+  <data name="msgSaveError" xml:space="preserve">
+    <value>保存配方时出错</value>
+  </data>
+  <data name="msgSaveSuccess" xml:space="preserve">
+    <value>配方保存成功</value>
+  </data>
+  <data name="msgSelectBarcode" xml:space="preserve">
+    <value>请输入条码进行搜索</value>
+  </data>
+  <data name="msgSelectItem" xml:space="preserve">
+    <value>请选择一个项目</value>
+  </data>
+  <data name="msgSelectValidShift" xml:space="preserve">
+    <value>请选择有效班次</value>
+  </data>
+  <data name="msgSendEmpty" xml:space="preserve">
+    <value>发送内容为空</value>
+  </data>
+  <data name="msgShiftSelect" xml:space="preserve">
+    <value>请选择班次</value>
+  </data>
+  <data name="msgSpeedRange" xml:space="preserve">
+    <value>请输入大于0且小于或等于 {0} 的速度</value>
+  </data>
+  <data name="msgSpeedRequired" xml:space="preserve">
+    <value>速度不能为空</value>
+  </data>
+  <data name="msgTeachError" xml:space="preserve">
+    <value>示教位置时出错</value>
+  </data>
+  <data name="msgTeachSuccess" xml:space="preserve">
+    <value>位置示教成功</value>
+  </data>
+  <data name="msgValidateRange" xml:space="preserve">
+    <value>数值超出范围</value>
+  </data>
+  <data name="msgValidDate" xml:space="preserve">
+    <value>请选择有效日期</value>
+  </data>
+  <data name="msgValidEndPoint" xml:space="preserve">
+    <value>请输入有效终点位置</value>
+  </data>
+  <data name="msgValidNumericPosition" xml:space="preserve">
+    <value>请输入有效的位置值</value>
+  </data>
+  <data name="msgValidPosition" xml:space="preserve">
+    <value>请输入有效的位置值</value>
+  </data>
+  <data name="msgValidSpeed" xml:space="preserve">
+    <value>请输入有效的速度值</value>
+  </data>
+  <data name="msgValidStartPoint" xml:space="preserve">
+    <value>请输入有效起点位置</value>
+  </data>
+  <data name="msgWaitingTimeRange" xml:space="preserve">
+    <value>请输入大于 0 且小于 {0} 的等待时间</value>
+  </data>
+  <data name="PleaseEnterPassword" xml:space="preserve">
+    <value>请输入密码</value>
+  </data>
+  <data name="PleaseEnterUserName" xml:space="preserve">
+    <value>请输入用户名</value>
+  </data>
+  <data name="PleaseEnterValidPassword" xml:space="preserve">
+    <value>请输入有效密码</value>
+  </data>
+  <data name="PleaseSelectMode" xml:space="preserve">
+    <value>请选择模式</value>
+  </data>
+  <data name="SelectModePlaceholder" xml:space="preserve">
+    <value>-- 选择模式 --</value>
+  </data>
+  <data name="tabAELimitsCPK" xml:space="preserve">
+    <value>AE限值（CPK）</value>
+  </data>
+  <data name="tabAELimitsGRR" xml:space="preserve">
+    <value>AE限值（GRR）</value>
+  </data>
+  <data name="tabAELimitsProd" xml:space="preserve">
+    <value>AE限值（生产）</value>
+  </data>
+  <data name="tabAlarm" xml:space="preserve">
+    <value>报警</value>
+  </data>
+  <data name="tabAnalogIO" xml:space="preserve">
+    <value>模拟量I/O</value>
+  </data>
+  <data name="tabAxis" xml:space="preserve">
+    <value>轴</value>
+  </data>
+  <data name="tabCalibration" xml:space="preserve">
+    <value>校准</value>
+  </data>
+  <data name="tabCamera" xml:space="preserve">
+    <value>相机</value>
+  </data>
+  <data name="tabCylinder" xml:space="preserve">
+    <value>气缸</value>
+  </data>
+  <data name="tabDevice" xml:space="preserve">
+    <value>设备设置</value>
+  </data>
+  <data name="tabDigitalIO" xml:space="preserve">
+    <value>数字量I/O</value>
+  </data>
+  <data name="tabGantry" xml:space="preserve">
+    <value>龙门架</value>
+  </data>
+  <data name="tabGeneral" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="tabHome" xml:space="preserve">
+    <value>主界面</value>
+  </data>
+  <data name="tabIODiagnostics" xml:space="preserve">
+    <value>I/O诊断</value>
+  </data>
+  <data name="tabLightControl" xml:space="preserve">
+    <value>光源控制</value>
+  </data>
+  <data name="tabMachineDetails" xml:space="preserve">
+    <value>设备详情</value>
+  </data>
+  <data name="tabMachineHealth" xml:space="preserve">
+    <value>设备健康</value>
+  </data>
+  <data name="tabMachineStatus" xml:space="preserve">
+    <value>设备状态</value>
+  </data>
+  <data name="tabMotorDebug" xml:space="preserve">
+    <value>轴参数设置</value>
+  </data>
+  <data name="tabProductionData" xml:space="preserve">
+    <value>生产数据</value>
+  </data>
+  <data name="tabRobot" xml:space="preserve">
+    <value>机器人</value>
+  </data>
+  <data name="tabRunninglog" xml:space="preserve">
+    <value>运行日志</value>
+  </data>
+  <data name="tabScanner" xml:space="preserve">
+    <value>扫码器</value>
+  </data>
+  <data name="tabSerialComm" xml:space="preserve">
+    <value>串口通信</value>
+  </data>
+  <data name="tabSFCPDCA" xml:space="preserve">
+    <value>SFC_PDCA设置</value>
+  </data>
+  <data name="tabStepper" xml:space="preserve">
+    <value>步进电机</value>
+  </data>
+  <data name="tabTCPIP" xml:space="preserve">
+    <value>TCP IP</value>
+  </data>
+  <data name="tabVacuum" xml:space="preserve">
+    <value>真空系统</value>
+  </data>
+  <data name="tabVisionSettings" xml:space="preserve">
+    <value>视觉设置</value>
+  </data>
+  <data name="teachToolStripMenuItem" xml:space="preserve">
+    <value>示教</value>
+  </data>
+  <data name="titleConfirmation" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="titleError" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="titleHoming" xml:space="preserve">
+    <value>回原点</value>
+  </data>
+  <data name="titleMachineHealth" xml:space="preserve">
+    <value>设备健康</value>
+  </data>
+  <data name="titleManualScreen" xml:space="preserve">
+    <value>手动画面</value>
+  </data>
+  <data name="titleMovement" xml:space="preserve">
+    <value>运动控制</value>
+  </data>
+  <data name="titleOPTConnection" xml:space="preserve">
+    <value>OPT连接</value>
+  </data>
+  <data name="titleProductionDataScreen" xml:space="preserve">
+    <value>生产数据</value>
+  </data>
+  <data name="titleRecipe" xml:space="preserve">
+    <value>配方</value>
+  </data>
+  <data name="titleReport" xml:space="preserve">
+    <value>报表</value>
+  </data>
+  <data name="titleSettings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="titleSuccess" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="titleTCPConnect" xml:space="preserve">
+    <value>TCP连接</value>
+  </data>
+  <data name="titleTCPTrigger" xml:space="preserve">
+    <value>TCP触发</value>
+  </data>
+  <data name="titleWarning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="tooltipAlarmReport" xml:space="preserve">
+    <value>报警报告</value>
+  </data>
+  <data name="tooltipClose" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="tooltipHome" xml:space="preserve">
+    <value>回原点</value>
+  </data>
+  <data name="tooltipLogFolder" xml:space="preserve">
+    <value>日志文件夹</value>
+  </data>
+  <data name="tooltipManualScreen" xml:space="preserve">
+    <value>手动画面</value>
+  </data>
+  <data name="tooltipMinimize" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+  <data name="tooltipPause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="tooltipProductionReport" xml:space="preserve">
+    <value>生产报表</value>
+  </data>
+  <data name="tooltipRecipe" xml:space="preserve">
+    <value>配方</value>
+  </data>
+  <data name="tooltipResetAlarm" xml:space="preserve">
+    <value>报警复位</value>
+  </data>
+  <data name="tooltipSettings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="tooltipStart" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="tooltipStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="tooltipUser" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="Login_DummyException" xml:space="preserve">
+    <value>模拟错误日志</value>
+  </data>
+  <data name="lbllineno" xml:space="preserve">
+    <value>行号</value>
+  </data>
+  <data name="lblStationName" xml:space="preserve">
+    <value>车站名称</value>
+  </data>
+  <data name="lblCurrentUser" xml:space="preserve">
+    <value>当前用户</value>
+  </data>
+  <data name="lblConv2CT" xml:space="preserve">
+    <value>卷积2 CT</value>
+  </data>
+  <data name="lblConv1CT" xml:space="preserve">
+    <value>卷积1 CT</value>
+  </data>
+  <data name="lblStage" xml:space="preserve">
+    <value>舞台</value>
+  </data>
+  <data name="MsgCurrentRun" xml:space="preserve">
+    <value>机器正在运行</value>
+  </data>
+  <data name="MsgCurrentHome" xml:space="preserve">
+    <value>机器正在回原点</value>
+  </data>
+  <data name="MsgCurrentIdle" xml:space="preserve">
+    <value>机器目前处于空闲状态</value>
+  </data>
+  <data name="MsgCurrentStop" xml:space="preserve">
+    <value>机器目前处于停止状态</value>
+  </data>
+  <data name="MsgCurrentAlarm" xml:space="preserve">
+    <value>机器目前处于报警状态</value>
+  </data>
+  <data name="MsgCurrentPause" xml:space="preserve">
+    <value>机器目前处于暂停状态</value>
+  </data>
+  <data name="MsgCurrentWait" xml:space="preserve">
+    <value>机器目前处于等待状态</value>
+  </data>
+  <data name="tabGantryRec" xml:space="preserve">
+    <value>门架</value>
+  </data>
+  <data name="lblGantryRec" xml:space="preserve">
+    <value>选择门架</value>
+  </data>
+  <data name="lblSelectaxis" xml:space="preserve">
+    <value>选择轴</value>
+  </data>
+  <data name="lblMovemodeRec" xml:space="preserve">
+    <value>移动模式</value>
+  </data>
+  <data name="lblSpeedRec" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="lblPositionRec" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="btnStopRec" xml:space="preserve">
+    <value>停</value>
+  </data>
+  <data name="btnMoveRec" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="BtnJogNeg" xml:space="preserve">
+    <value>慢跑 -</value>
+  </data>
+  <data name="lblEditRec" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="lblSaveRec" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="tabMachine" xml:space="preserve">
+    <value>机器设置</value>
+  </data>
+  <data name="tabDelay" xml:space="preserve">
+    <value>延迟设置</value>
+  </data>
+  <data name="grpLaserSettings" xml:space="preserve">
+    <value>激光设置</value>
+  </data>
+  <data name="lblSmemaBypass" xml:space="preserve">
+    <value>Smema 旁路</value>
+  </data>
+  <data name="lblLaserBypass" xml:space="preserve">
+    <value>激光绕过</value>
+  </data>
+  <data name="lblGVBypass" xml:space="preserve">
+    <value>成绩验证绕过</value>
+  </data>
+  <data name="lblGVTBypass" xml:space="preserve">
+    <value>成绩验证触发绕过</value>
+  </data>
+  <data name="lblLaserdummyrun" xml:space="preserve">
+    <value>激光假运行</value>
+  </data>
+  <data name="grpMachineSettings" xml:space="preserve">
+    <value>机器设置</value>
+  </data>
+  <data name="lblStagecode" xml:space="preserve">
+    <value>阶段代码</value>
+  </data>
+  <data name="lblSfcURL" xml:space="preserve">
+    <value>SFC 的网址</value>
+  </data>
+  <data name="lblHostname" xml:space="preserve">
+    <value>主机名</value>
+  </data>
+  <data name="lblHostIP" xml:space="preserve">
+    <value>主机IP</value>
+  </data>
+  <data name="grbLaserMarker" xml:space="preserve">
+    <value>激光标记器</value>
+  </data>
+  <data name="txtJobNo" xml:space="preserve">
+    <value>工作号</value>
+  </data>
+  <data name="grbDelay" xml:space="preserve">
+    <value>延迟</value>
+  </data>
+  <data name="lblLiftLH" xml:space="preserve">
+    <value>抬左手</value>
+  </data>
+  <data name="lblLiftRH" xml:space="preserve">
+    <value>抬起右手</value>
+  </data>
+  <data name="lblStopLH" xml:space="preserve">
+    <value>停下LH</value>
+  </data>
+  <data name="lblStopRH" xml:space="preserve">
+    <value>停止 RH</value>
+  </data>
+  <data name="lblHomeLH" xml:space="preserve">
+    <value>主页 LH</value>
+  </data>
+  <data name="lblHomeRH" xml:space="preserve">
+    <value>主页 RH</value>
+  </data>
+  <data name="lblGradeUP" xml:space="preserve">
+    <value>升级</value>
+  </data>
+  <data name="lblGradeDown" xml:space="preserve">
+    <value>降级</value>
+  </data>
+  <data name="lblFromdate" xml:space="preserve">
+    <value>起始日期</value>
+  </data>
+  <data name="lblTodate" xml:space="preserve">
+    <value>到目前为止</value>
+  </data>
+  <data name="lblUnitSN" xml:space="preserve">
+    <value>单元 S/N</value>
+  </data>
+  <data name="lblTodatePro" xml:space="preserve">
+    <value>至 日期</value>
+  </data>
+  <data name="tabProReportdata" xml:space="preserve">
+    <value>生产数据</value>
+  </data>
+  <data name="lblProductionReport" xml:space="preserve">
+    <value>生产报告</value>
+  </data>
+  <data name="tabSFC&amp;PDCA" xml:space="preserve">
+    <value>SFC 与 PDCA</value>
+  </data>
+  <data name="tabLasermarker" xml:space="preserve">
+    <value>激光</value>
+  </data>
+  <data name="lblaxis" xml:space="preserve">
+    <value>轴</value>
+  </data>
+  <data name="grbDeviceStatus" xml:space="preserve">
+    <value>设备状态</value>
+  </data>
+  <data name="lblAxisEnable" xml:space="preserve">
+    <value>启用轴</value>
+  </data>
+  <data name="lblAxisHomed" xml:space="preserve">
+    <value>轴已回原点</value>
+  </data>
+  <data name="lblAxiserror" xml:space="preserve">
+    <value>轴错误</value>
+  </data>
+  <data name="lblAxisRunning" xml:space="preserve">
+    <value>轴心跑</value>
+  </data>
+  <data name="lblNegativelimit" xml:space="preserve">
+    <value>负极限</value>
+  </data>
+  <data name="lblPositivelimit" xml:space="preserve">
+    <value>正极限</value>
+  </data>
+  <data name="grbDeviceControl" xml:space="preserve">
+    <value>设备控制</value>
+  </data>
+  <data name="btnAxisenable" xml:space="preserve">
+    <value>启用轴</value>
+  </data>
+  <data name="btnAxisdisable" xml:space="preserve">
+    <value>禁用轴</value>
+  </data>
+  <data name="btnAxisclear" xml:space="preserve">
+    <value>轴清除错误</value>
+  </data>
+  <data name="grbMotioncontrol" xml:space="preserve">
+    <value>动作控制</value>
+  </data>
+  <data name="lblMove" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="lblStop" xml:space="preserve">
+    <value>停</value>
+  </data>
+  <data name="grbHomingControl" xml:space="preserve">
+    <value>归航控制</value>
+  </data>
+  <data name="grbLiveValues" xml:space="preserve">
+    <value>实时数值</value>
+  </data>
+  <data name="lblAxisActualPos" xml:space="preserve">
+    <value>轴实际位置</value>
+  </data>
+  <data name="lblAxisActualSpeed" xml:space="preserve">
+    <value>轴实际速度</value>
+  </data>
+  <data name="grbJogControl" xml:space="preserve">
+    <value>慢速控制</value>
+  </data>
+  <data name="grbPTPControl" xml:space="preserve">
+    <value>点对点控制</value>
+  </data>
+  <data name="lblStartPos" xml:space="preserve">
+    <value>起始位置</value>
+  </data>
+  <data name="lblEndPos" xml:space="preserve">
+    <value>结束位置</value>
+  </data>
+  <data name="lblWait" xml:space="preserve">
+    <value>等</value>
+  </data>
+  <data name="lblIteration" xml:space="preserve">
+    <value>迭代</value>
+  </data>
+  <data name="grbSFCPDCA" xml:space="preserve">
+    <value>SFC_PDCA</value>
+  </data>
+  <data name="lblPingStatus" xml:space="preserve">
+    <value>Ping 状态</value>
+  </data>
+  <data name="btnPing" xml:space="preserve">
+    <value>Ping</value>
+  </data>
+  <data name="lblGetMoInfo" xml:space="preserve">
+    <value>获取更多信息</value>
+  </data>
+  <data name="lblGetAwaiting" xml:space="preserve">
+    <value>获取待处理的 USNS</value>
+  </data>
+  <data name="lblUploadEngraving" xml:space="preserve">
+    <value>上传雕刻状态</value>
+  </data>
+  <data name="lblUSN" xml:space="preserve">
+    <value>USN</value>
+  </data>
+  <data name="lblUSNS" xml:space="preserve">
+    <value>USNS</value>
+  </data>
+  <data name="btnPost" xml:space="preserve">
+    <value>帖子</value>
+  </data>
+  <data name="lblResponse" xml:space="preserve">
+    <value>回应</value>
+  </data>
+  <data name="grbManualLaser" xml:space="preserve">
+    <value>手动激光打标</value>
+  </data>
+  <data name="btnManualMarkingPlace" xml:space="preserve">
+    <value>手动标记地点</value>
+  </data>
+  <data name="btnExitCarrier" xml:space="preserve">
+    <value>退出载具</value>
+  </data>
+  <data name="grbLaserControl" xml:space="preserve">
+    <value>激光控制</value>
+  </data>
+  <data name="lblConStatus" xml:space="preserve">
+    <value>连接状态</value>
+  </data>
+  <data name="lblReceived" xml:space="preserve">
+    <value>收到</value>
+  </data>
+  <data name="btnDisconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="txtJobnumber" xml:space="preserve">
+    <value>工作编号</value>
+  </data>
+  <data name="lblLineNumber" xml:space="preserve">
+    <value>行号</value>
+  </data>
+  <data name="lblStationMachine" xml:space="preserve">
+    <value>车站名称</value>
+  </data>
+  <data name="chkLaserall" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="chkLaser01" xml:space="preserve">
+    <value>激光01</value>
+  </data>
+  <data name="chkLaser02" xml:space="preserve">
+    <value>激光02</value>
+  </data>
+  <data name="chkLaser03" xml:space="preserve">
+    <value>激光03</value>
+  </data>
+  <data name="chkLaser04" xml:space="preserve">
+    <value>激光04</value>
+  </data>
+  <data name="chkLaser05" xml:space="preserve">
+    <value>激光05</value>
+  </data>
+  <data name="chkLaser06" xml:space="preserve">
+    <value>激光06</value>
+  </data>
+  <data name="chkLaser07" xml:space="preserve">
+    <value>激光07</value>
+  </data>
+  <data name="chkLaser08" xml:space="preserve">
+    <value>激光08</value>
+  </data>
+  <data name="AlarmDateTime" xml:space="preserve">
+    <value>报警时间</value>
+  </data>
+  <data name="AlarmCodeAndDescription" xml:space="preserve">
+    <value>报警代码及描述</value>
+  </data>
+  <data name="grbGetMoInfo" xml:space="preserve">
+    <value>获取更多信息</value>
+  </data>
+  <data name="lblResult" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="btnGet" xml:space="preserve">
+    <value>得到</value>
+  </data>
+  <data name="btnPass" xml:space="preserve">
+    <value>通过</value>
+  </data>
+  <data name="grbPassStation" xml:space="preserve">
+    <value>通行站</value>
+  </data>
+  <data name="userTab" xml:space="preserve">
+    <value>用户管理</value>
+  </data>
+  <data name="lblAuthorizeUsers" xml:space="preserve">
+    <value>授权用户</value>
+  </data>
+  <data name="lblUsername" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="lblPassword" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="lblUsertype" xml:space="preserve">
+    <value>用户类型</value>
+  </data>
+  <data name="lblUserID" xml:space="preserve">
+    <value>用户ID</value>
+  </data>
+  <data name="btnAdd" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="btnDelete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="btnClear" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="lblReenterpass" xml:space="preserve">
+    <value>再次输入密码</value>
+  </data>
+  <data name="lblLMS" xml:space="preserve">
+    <value>激光打标状态</value>
+  </data>
+  <data name="lblGVS" xml:space="preserve">
+    <value>成绩验证状态</value>
+  </data>
+  <data name="lblUnitSerNo" xml:space="preserve">
+    <value>设备序列号</value>
+  </data>
+  <data name="lblMoN" xml:space="preserve">
+    <value>制造订单号</value>
+  </data>
+  <data name="lblAngle" xml:space="preserve">
+    <value>角度</value>
+  </data>
+  <data name="lblCorrelation" xml:space="preserve">
+    <value>相关性</value>
+  </data>
+  <data name="lblExectime" xml:space="preserve">
+    <value>执行时间</value>
+  </data>
+  <data name="lblCavity1" xml:space="preserve">
+    <value>蛀牙1</value>
+  </data>
+  <data name="lblCavity2" xml:space="preserve">
+    <value>蛀牙2</value>
+  </data>
+  <data name="lblCavity3" xml:space="preserve">
+    <value>蛀牙3</value>
+  </data>
+  <data name="lblCavity4" xml:space="preserve">
+    <value>蛀牙4</value>
+  </data>
+  <data name="lblCavity5" xml:space="preserve">
+    <value>蛀牙5</value>
+  </data>
+  <data name="lblCavity6" xml:space="preserve">
+    <value>蛀牙6</value>
+  </data>
+  <data name="lblCavity7" xml:space="preserve">
+    <value>蛀牙7</value>
+  </data>
+  <data name="lblCavity8" xml:space="preserve">
+    <value>蛀牙8</value>
+  </data>
+  <data name="BtnJogPos" xml:space="preserve">
+    <value>慢跑+</value>
+  </data>
+  <data name="lblLaserMM" xml:space="preserve">
+    <value>激光手动模式</value>
+  </data>
+  <data name="lblManualSP" xml:space="preserve">
+    <value>手动车站通行证</value>
+  </data>
+  <data name="lblData" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="lblGrade" xml:space="preserve">
+    <value>年级</value>
+  </data>
+  <data name="grbInitialstep" xml:space="preserve">
+    <value>第一步 - 初始步骤</value>
+  </data>
+  <data name="btnStopPosition" xml:space="preserve">
+    <value>停车位置</value>
+  </data>
+  <data name="grbCheckPS" xml:space="preserve">
+    <value>步骤 2 - 检查面板状态</value>
+  </data>
+  <data name="btnRPN" xml:space="preserve">
+    <value>取回面板编号</value>
+  </data>
+  <data name="btnValidate" xml:space="preserve">
+    <value>验证</value>
+  </data>
+  <data name="grbMtoL" xml:space="preserve">
+    <value>第3步 - 开始举重</value>
+  </data>
+  <data name="grbSJNo" xml:space="preserve">
+    <value>步骤 4 - 设置工作编号</value>
+  </data>
+  <data name="lblJobNo" xml:space="preserve">
+    <value>工作号</value>
+  </data>
+  <data name="btnSet" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="grbDataAssgn" xml:space="preserve">
+    <value>步骤5 - 数据分配</value>
+  </data>
+  <data name="lblManualSerNo" xml:space="preserve">
+    <value>你想手动输入序列号吗？</value>
+  </data>
+  <data name="btnGenerate" xml:space="preserve">
+    <value>生成</value>
+  </data>
+  <data name="btnLLP" xml:space="preserve">
+    <value>激光提升位置</value>
+  </data>
+  <data name="grbLaserMark" xml:space="preserve">
+    <value>第6步 - 激光刻印</value>
+  </data>
+  <data name="grbFinalStep" xml:space="preserve">
+    <value>第7步 - 最后一步</value>
+  </data>
+  <data name="btnResetProcess" xml:space="preserve">
+    <value>重置流程</value>
+  </data>
+  <data name="tabLaser" xml:space="preserve">
+    <value>激光</value>
+  </data>
+  <data name="grbGASNo" xml:space="preserve">
+    <value>获取待处理序列号</value>
+  </data>
+  <data name="lblBarlight" xml:space="preserve">
+    <value>酒吧灯光与烟雾</value>
+  </data>
+  <data name="tabUserManage" xml:space="preserve">
+    <value>用户管理</value>
+  </data>
+  <data name="lblUN" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="btnClearalldata" xml:space="preserve">
+    <value>清除所有数据</value>
+  </data>
+  <data name="lblAxisHome" xml:space="preserve">
+    <value>Axis之家</value>
+  </data>
+  <data name="lblCycletimeHm" xml:space="preserve">
+    <value>周期时间</value>
+  </data>
+  <data name="lblMoNumber" xml:space="preserve">
+    <value>Mo号</value>
+  </data>
+</root>

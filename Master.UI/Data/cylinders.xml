@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- *********++++++++++++ Sample Cylinder Node with three types (donot delete the sample comments) ++++++++++++*********
+<Cylinders>
+   ********* Type1: Single Output, Single Input *********
+<Cylinder CylinderConfig="Cylinder1" ValveType="1" CylinderName="Cylinder 1" ValveExtendEnumName="Cyl1_FW_Y102_0" ValveExtendOutputAddress="Y102_0" ValveRetractEnumName="Cyl1_FW_Y102_0" ValveRetractOutputAddress="Y102_0" SenseExtendEnumName="Cyl1_FW_X1_00"  SenseExtendInputAddress="X1_00" SenseRetractEnumName="Cyl1_BW_X1_01" SenseRetractInputAddress="X1_01"  TimeoutSec="3" StableCountTime="5" ValveActionTime="100"  ExtendCoilButton="Work" RetractCoilButton="Home" Interlocks="Cylinder2" />
+   ********* Type2: Single Output, Multiple Input : using comma separator for multiple input *********
+<Cylinder CylinderConfig="Cylinder1" ValveType="1" CylinderName="Cylinder 1" SenseRetractEnumName="Cyl1_BW_X1_01,Cyl1_BW_X2_01" SenseRetractInputAddress="X1_01,X2_01" ValveExtendEnumName="Cyl1_FW_Y102_0" ValveExtendOutputAddress="Y102_0" ValveRetractEnumName="Cyl1_FW_Y102_0" ValveRetractOutputAddress="Y102_0" SenseExtendEnumName="Cyl1_FW_X1_00,Cyl1_FW_X2_00" SenseExtendInputAddress="X1_00,X2_00" TimeoutSec="3" StableCountTime="5" ValveActionTime="100" ExtendCoilButton="Work" RetractCoilButton="Home" />
+<Cylinder CylinderConfig="Cylinder2" ValveType="2" CylinderName="Cylinder 2" SenseRetractEnumName="Cyl1_BW_X1_01,Cyl1_BW_X2_01" SenseRetractInputAddress="X1_01,X2_01" ValveExtendEnumName="Cyl1_FW_Y102_0" ValveExtendOutputAddress="Y102_0" ValveRetractEnumName="Cyl1_FW_Y102_0" ValveRetractOutputAddress="Y102_0" SenseExtendEnumName="Cyl2_FW_X1_00,Cyl2_FW_X2_00" SenseExtendInputAddress="X1_00,X2_00" TimeoutSec="3" StableCountTime="5" ValveActionTime="100" ExtendCoilButton="Work" RetractCoilButton="Home"/>
+  ********* Type3: Single Output, No Input: keeping empty for no input *********
+<Cylinder CylinderConfig="Cylinder1" ValveType="1" CylinderName="Cylinder 1"  ValveExtendEnumName="Cyl1_FW_Y102_0" ValveExtendOutputAddress="Y102_0" ValveRetractEnumName="Cyl1_FW_Y102_0" ValveRetractOutputAddress="Y102_0" SenseExtendEnumName="" SenseExtendInputAddress="" SenseRetractEnumName="" SenseRetractInputAddress="" TimeoutSec="3" StableCountTime="5" ValveActionTime="100" ExtendCoilButton="Work" RetractCoilButton="Home" />
+<Cylinder CylinderConfig="Cylinder2" ValveType="2" CylinderName="Cylinder 2"  ValveExtendEnumName="Cyl1_FW_Y102_0" ValveExtendOutputAddress="Y102_0" ValveRetractEnumName="Cyl1_FW_Y102_0" ValveRetractOutputAddress="Y102_0" SenseExtendEnumName="" SenseExtendInputAddress="" SenseRetractEnumName="" SenseRetractInputAddress="" TimeoutSec="3" StableCountTime="5" ValveActionTime="100" ExtendCoilButton="Work" RetractCoilButton="Home" />
+</Cylinders>  -->
+
+
+<Cylinders>
+	<Cylinder CylinderConfig="Cylinder1" ValveType="1" CylinderName="Cylinder 1" ValveExtendEnumName="Screw_Nut1_Start_Tight" ValveExtendOutputAddress="Y102_0" ValveRetractEnumName="Screw_Nut1_Start_Tight" ValveRetractOutputAddress="Y102_0" SenseExtendEnumName="Back_Dr_E_Stop" SenseExtendInputAddress="X1_00" SenseRetractEnumName="Back_Dr_E_Stop" SenseRetractInputAddress="X1_01" TimeoutSec="3" StableCountTime="5" ValveActionTime="100" ExtendCoilButton="Work" RetractCoilButton="Home" Interlocks=""></Cylinder>
+</Cylinders>

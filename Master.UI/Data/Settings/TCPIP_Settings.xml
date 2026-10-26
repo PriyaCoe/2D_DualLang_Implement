@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TCP_IP_Details>
+  <Server Name="Scanner1" IP="192.168.1.10" Port="23" />
+  <Server Name="GradeVerifier" IP="192.168.1.11" Port="23" />
+  <Server Name="LaserMarker" IP="192.168.1.101" Port="50002" />
+  <Server Name="SFC" IP="10.95.37.77" Port="23" />	
+</TCP_IP_Details>

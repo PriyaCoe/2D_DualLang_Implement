@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MachineSettings>
+  <StageCode>LA</StageCode>
+  <LineNo>NO1-2FSMT-06</LineNo>
+  <StationName>BGTOP2DMLBLASER</StationName>
+  <SfcIP>10.74.112.211</SfcIP>
+  <HostName>lysamlbmicl1.tepshsr.sfcs</HostName>
+  <BaseUrl>http://lysamlbmicl1.tepshsr.sfcs/AllieTester.WebService/WebService.asmx</BaseUrl>
+</MachineSettings>

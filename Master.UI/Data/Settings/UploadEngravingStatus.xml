@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+	<soap:Body>
+		<UploadEngravingStatus xmlns="http://localhost/AllieTester.WebService/WebService">
+			<USN></USN>
+			<Stage>LA</Stage>
+			<MachineID>1C-86-0B-35-B4-D9</MachineID>
+			<Line>NO1-2FSMT-06</Line>
+			<UserID>admin</UserID>
+			<StationName>BGTOP2DMLBLASER</StationName>
+		</UploadEngravingStatus>
+	</soap:Body>
+</soap:Envelope>

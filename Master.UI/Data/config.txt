@@ -1,0 +1,13 @@
+<Configuration>
+	<DirectoryPath>D:\TEAL_Log_Data\Logs</DirectoryPath>
+	<Retention>3</Retention>
+	<FileExtension>.csv</FileExtension>
+	<SQLTableName></SQLTableName>
+	<Database></Database>
+	<MachineName>2D Laser Marking UV</MachineName>
+	<InputPort>6</InputPort>
+	<OutputPort>6</OutputPort>
+	<SqlConnectionString>Server=DESKTOP-N4J8IQM\SQLEXPRESS;Database=Teal_Master;Trusted_Connection=True;</SqlConnectionString>
+</Configuration>
+
+

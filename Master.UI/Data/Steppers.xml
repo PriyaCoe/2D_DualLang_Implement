@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Steppers>
+	<Stepper MotorName="Stopper_Lifter_LH_Stepper" AxisEnabled="true"  />
+	<Stepper MotorName="Stopper_Lifter_RH_Stepper" AxisEnabled="true"  />
+	<Stepper MotorName="Grade_Stopper_Stepper" AxisEnabled="true"  />
+	<Stepper MotorName="Spare_X1" AxisEnabled="true"  />
+</Steppers>

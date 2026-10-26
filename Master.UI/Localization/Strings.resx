@@ -1,0 +1,1971 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="btnCancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="btnCCDConnect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="btnCCDDisconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="btnCCDTrigger" xml:space="preserve">
+    <value>Trigger</value>
+  </data>
+  <data name="btnConnect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="btnConvForward" xml:space="preserve">
+    <value>Forwarded</value>
+  </data>
+  <data name="btnConvReset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="btnConvReverse" xml:space="preserve">
+    <value>Reverse</value>
+  </data>
+  <data name="btnConvStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="btnEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="btnHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="btnHomeStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="btnJogForward" xml:space="preserve">
+    <value>Forward</value>
+  </data>
+  <data name="btnJogReverse" xml:space="preserve">
+    <value>Reverse</value>
+  </data>
+  <data name="btnLoad" xml:space="preserve">
+    <value>Load</value>
+  </data>
+  <data name="btnloadMachinehlth" xml:space="preserve">
+    <value>Load</value>
+  </data>
+  <data name="btnloadMachineStatus" xml:space="preserve">
+    <value>Load</value>
+  </data>
+  <data name="btnLoadPrdata" xml:space="preserve">
+    <value>Load</value>
+  </data>
+  <data name="btnMove" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="btnMoveAbs" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="btnMoveStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="btnOPTConnect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="btnOPTDisconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="btnOPTTrigger" xml:space="preserve">
+    <value>Trigger</value>
+  </data>
+  <data name="btnPTPMove" xml:space="preserve">
+    <value>PTP Move</value>
+  </data>
+  <data name="btnPTPStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="btnRecalculate" xml:space="preserve">
+    <value>Re-Calculate</value>
+  </data>
+  <data name="btnReset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="btnResetPrdata" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="btnRestMachinehlth" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="btnRestMachineStatus" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="btnRobotConnect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="btnRobotDisconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="btnRobotTrigger" xml:space="preserve">
+    <value>Trigger</value>
+  </data>
+  <data name="btnSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="btnSaveMachinehlth" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="btnSaveMachineStatus" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="btnSavePrdata" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="btnSaveRobot" xml:space="preserve">
+    <value>Save Robot</value>
+  </data>
+  <data name="btnScannerConnect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="btnScannerDisconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="btnScannerTrigger" xml:space="preserve">
+    <value>Trigger</value>
+  </data>
+  <data name="btnServoClear" xml:space="preserve">
+    <value>Clear Error</value>
+  </data>
+  <data name="btnServoDisable" xml:space="preserve">
+    <value>Disable</value>
+  </data>
+  <data name="btnServoEnable" xml:space="preserve">
+    <value>Enable</value>
+  </data>
+  <data name="btnSFCConnect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="btnSFCDisconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="btnSFCTrigger" xml:space="preserve">
+    <value>Trigger</value>
+  </data>
+  <data name="btnStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="btnStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="btnSystemReset" xml:space="preserve">
+    <value>System Reset / Homing</value>
+  </data>
+  <data name="btnTrigger" xml:space="preserve">
+    <value>Trigger</value>
+  </data>
+  <data name="btnUpdate" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="cmbAxis_X" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="cmbAxis_Y" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="cmbAxis_Z" xml:space="preserve">
+    <value>Z</value>
+  </data>
+  <data name="cmbMoveMode_Absolute" xml:space="preserve">
+    <value>Absolute</value>
+  </data>
+  <data name="cmbMoveMode_Jog" xml:space="preserve">
+    <value>Jog</value>
+  </data>
+  <data name="ConfirmCloseMessage" xml:space="preserve">
+    <value>Are you sure you want to close the application?</value>
+  </data>
+  <data name="ConfirmCloseTitle" xml:space="preserve">
+    <value>Confirmation</value>
+  </data>
+  <data name="ControlBoardConnectedSuccessfully" xml:space="preserve">
+    <value>Control Board {0} Connected Successfully......!</value>
+  </data>
+  <data name="lblCurrentShift" xml:space="preserve">
+    <value>Current Shift</value>
+  </data>
+  <data name="DriverVersionMismatch" xml:space="preserve">
+    <value>Driver Version Mismatch.....! for Card {0}</value>
+  </data>
+  <data name="ErrorFailedToOpenControlBoard" xml:space="preserve">
+    <value>Error!Failed To Open Control Board {0} .....!</value>
+  </data>
+  <data name="FailedToReadAvailableDevice" xml:space="preserve">
+    <value>Failed to Read Available Device on Control Board {0} .....!</value>
+  </data>
+  <data name="groupBox7" xml:space="preserve">
+    <value>Load Cell Monitor</value>
+  </data>
+  <data name="grpBypassSettings" xml:space="preserve">
+    <value>Bypass Settings</value>
+  </data>
+  <data name="grpCCDCalibration" xml:space="preserve">
+    <value>CCD Calibration</value>
+  </data>
+  <data name="grpCCDConnection" xml:space="preserve">
+    <value>Camera Connection</value>
+  </data>
+  <data name="grpChooseCamera" xml:space="preserve">
+    <value>Choose Camera</value>
+  </data>
+  <data name="grpConveyorStepper" xml:space="preserve">
+    <value>Conveyor Stepper</value>
+  </data>
+  <data name="grpDeviceStatus" xml:space="preserve">
+    <value>Device Status</value>
+  </data>
+  <data name="grpEditSave" xml:space="preserve">
+    <value>Edit/Save</value>
+  </data>
+  <data name="grpGantry" xml:space="preserve">
+    <value>Gantry</value>
+  </data>
+  <data name="grpHomeControl" xml:space="preserve">
+    <value>Home Control</value>
+  </data>
+  <data name="grpJogControl" xml:space="preserve">
+    <value>Jog Control</value>
+  </data>
+  <data name="grpLightControlConnection" xml:space="preserve">
+    <value>Light Control Connection</value>
+  </data>
+  <data name="grpMotionControl" xml:space="preserve">
+    <value>Motion Control</value>
+  </data>
+  <data name="grpMotor" xml:space="preserve">
+    <value>Axis Settings</value>
+  </data>
+  <data name="grpMoveAbsolute" xml:space="preserve">
+    <value>Move Absolute</value>
+  </data>
+  <data name="grpMoveControl" xml:space="preserve">
+    <value>Move Control</value>
+  </data>
+  <data name="grpPTPMovement" xml:space="preserve">
+    <value>Point to Point Movement</value>
+  </data>
+  <data name="grpRobot" xml:space="preserve">
+    <value>Robot</value>
+  </data>
+  <data name="grpRobotConnection" xml:space="preserve">
+    <value>Robot Connection</value>
+  </data>
+  <data name="grpScannerConnection" xml:space="preserve">
+    <value>Scanner Connection</value>
+  </data>
+  <data name="grpServoCommands" xml:space="preserve">
+    <value>Servo Commands</value>
+  </data>
+  <data name="grpServoControl" xml:space="preserve">
+    <value>Servo Control</value>
+  </data>
+  <data name="grpServoStatus" xml:space="preserve">
+    <value>Servo Status</value>
+  </data>
+  <data name="grpSFCConnection" xml:space="preserve">
+    <value>SFC _PDCA</value>
+  </data>
+  <data name="grpShiftSettings" xml:space="preserve">
+    <value>Shift Settings</value>
+  </data>
+  <data name="grpStatusIndicators" xml:space="preserve">
+    <value>Status Indicators</value>
+  </data>
+  <data name="grpSystemSettings" xml:space="preserve">
+    <value>System Settings</value>
+  </data>
+  <data name="grpUpdateShiftTime" xml:space="preserve">
+    <value>Update Shift Downtime/BreakTime</value>
+  </data>
+  <data name="HomingConfirmation" xml:space="preserve">
+    <value>Homing confirmation</value>
+  </data>
+  <data name="hyplinkHelp" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="InvalidLoginCredentials" xml:space="preserve">
+    <value>Invalid Login credentials</value>
+  </data>
+  <data name="JogForwardbtn" xml:space="preserve">
+    <value>Jog +</value>
+  </data>
+  <data name="JogReversebtn" xml:space="preserve">
+    <value>Jog -</value>
+  </data>
+  <data name="label11" xml:space="preserve">
+    <value>COM Port :</value>
+  </data>
+  <data name="label315" xml:space="preserve">
+    <value>Loadcell 1</value>
+  </data>
+  <data name="label316" xml:space="preserve">
+    <value>Loadcell 2</value>
+  </data>
+  <data name="lblAnalogInput" xml:space="preserve">
+    <value>Analog_Input</value>
+  </data>
+  <data name="lblAnalogOutput" xml:space="preserve">
+    <value>Analog_Output</value>
+  </data>
+  <data name="lblAxisSelect" xml:space="preserve">
+    <value>Axis</value>
+  </data>
+  <data name="lblBarCodePrdata" xml:space="preserve">
+    <value>Bar Code</value>
+  </data>
+  <data name="lblBarcodeScanner" xml:space="preserve">
+    <value>Scanner Bypass</value>
+  </data>
+  <data name="lblBuildDate" xml:space="preserve">
+    <value>Build Date</value>
+  </data>
+  <data name="lblBuzzer" xml:space="preserve">
+    <value>Buzzer Bypass</value>
+  </data>
+  <data name="lblCameraRecieved" xml:space="preserve">
+    <value>Recieved</value>
+  </data>
+  <data name="lblCameraSend" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="lblCCD123" xml:space="preserve">
+    <value>CCD 1, 2, 3</value>
+  </data>
+  <data name="lblCCD4" xml:space="preserve">
+    <value>CCD 4</value>
+  </data>
+  <data name="lblCCDConnLabel" xml:space="preserve">
+    <value>Camera Status</value>
+  </data>
+  <data name="lblCity" xml:space="preserve">
+    <value>Hosur - 635126</value>
+  </data>
+  <data name="lblCompanyName" xml:space="preserve">
+    <value>Titan Engineering and Automation Limited</value>
+  </data>
+  <data name="lblConnectionStatus" xml:space="preserve">
+    <value>CONNECTIONS STATUS</value>
+  </data>
+  <data name="lblConnStatus" xml:space="preserve">
+    <value>Connection Status</value>
+  </data>
+  <data name="lblCPKMode" xml:space="preserve">
+    <value>CPK Mode</value>
+  </data>
+  <data name="lblCycleTime" xml:space="preserve">
+    <value>Cycle Time</value>
+  </data>
+  <data name="lblDate" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="lblDownTime" xml:space="preserve">
+    <value>Down Time</value>
+  </data>
+  <data name="lblDryRun" xml:space="preserve">
+    <value>Dry Run</value>
+  </data>
+  <data name="lblDynamicTestMode" xml:space="preserve">
+    <value>Dynamic Test Mode</value>
+  </data>
+  <data name="lblEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="lblEmail" xml:space="preserve">
+    <value>Email: xxxxr@titan.co.in | www.titanteal.com</value>
+  </data>
+  <data name="lblEndDate" xml:space="preserve">
+    <value>End Date</value>
+  </data>
+  <data name="lblEndTime" xml:space="preserve">
+    <value>End Time</value>
+  </data>
+  <data name="lblFailCount" xml:space="preserve">
+    <value>Fail Count</value>
+  </data>
+  <data name="lblForSupport" xml:space="preserve">
+    <value>For Support</value>
+  </data>
+  <data name="lblFromDateMachHealth" xml:space="preserve">
+    <value>From Date</value>
+  </data>
+  <data name="lblFromDateMachstatus" xml:space="preserve">
+    <value>From Date</value>
+  </data>
+  <data name="lblFromDatePrdata" xml:space="preserve">
+    <value>From Date</value>
+  </data>
+  <data name="lblGRRMode" xml:space="preserve">
+    <value>GRR Mode</value>
+  </data>
+  <data name="lblHomeLabel" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="lblHomeVelocity" xml:space="preserve">
+    <value>Home Velocity</value>
+  </data>
+  <data name="lblIdleTime" xml:space="preserve">
+    <value>Idle Time</value>
+  </data>
+  <data name="lblInformation" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="lblInputName" xml:space="preserve">
+    <value>Input Name</value>
+  </data>
+  <data name="lblJogSpeed" xml:space="preserve">
+    <value>Jog Speed</value>
+  </data>
+  <data name="lblJogSpeedValue" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="lblLightControlRecieved" xml:space="preserve">
+    <value>Recieved</value>
+  </data>
+  <data name="lblLightControlSend" xml:space="preserve">
+    <value>Send :</value>
+  </data>
+  <data name="lblLoadcell1" xml:space="preserve">
+    <value>Loadcell 1</value>
+  </data>
+  <data name="lblLoadcell2" xml:space="preserve">
+    <value>Loadcell 2</value>
+  </data>
+  <data name="lblMachineHealth" xml:space="preserve">
+    <value>MACHINE HEALTH</value>
+  </data>
+  <data name="lblMachineMode" xml:space="preserve">
+    <value>Machine Mode</value>
+  </data>
+  <data name="lblMachineStatus" xml:space="preserve">
+    <value>MACHINE STATUS</value>
+  </data>
+  <data name="lblMobile" xml:space="preserve">
+    <value>Mobile: +91xxxxxxxxx</value>
+  </data>
+  <data name="lblMoveAbsPos" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="lblMoveAbsSelectAxis" xml:space="preserve">
+    <value>Select Axis</value>
+  </data>
+  <data name="lblMoveAbsSpeed" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="lblMoveLabel" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="lblMoveMode" xml:space="preserve">
+    <value>Move Mode</value>
+  </data>
+  <data name="lblMoveSpeed" xml:space="preserve">
+    <value>Move Speed</value>
+  </data>
+  <data name="lblMTBA" xml:space="preserve">
+    <value>MTBA</value>
+  </data>
+  <data name="lblMTBF" xml:space="preserve">
+    <value>MTBF</value>
+  </data>
+  <data name="lblNegLimit" xml:space="preserve">
+    <value>Negative Limit</value>
+  </data>
+  <data name="lblOEE" xml:space="preserve">
+    <value>OEE</value>
+  </data>
+  <data name="lblOnOff" xml:space="preserve">
+    <value>On/Off</value>
+  </data>
+  <data name="lblOutputName" xml:space="preserve">
+    <value>Output Name</value>
+  </data>
+  <data name="lblOverallCount" xml:space="preserve">
+    <value>Overall Count</value>
+  </data>
+  <data name="lblPassCount" xml:space="preserve">
+    <value>Pass Count</value>
+  </data>
+  <data name="lblPlannedBreaktime" xml:space="preserve">
+    <value>Planned Breaktime (min) :</value>
+  </data>
+  <data name="lblPlannedDowntime" xml:space="preserve">
+    <value>Planned Downtime (min) :</value>
+  </data>
+  <data name="lblPosition" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="lblPosLimit" xml:space="preserve">
+    <value>Positive Limit</value>
+  </data>
+  <data name="lblProductionHeader" xml:space="preserve">
+    <value>PRODUCTION REPORT</value>
+  </data>
+  <data name="lblProductionRun" xml:space="preserve">
+    <value>Production Run</value>
+  </data>
+  <data name="lblPTPEndPos" xml:space="preserve">
+    <value>End Position</value>
+  </data>
+  <data name="lblPTPIteration" xml:space="preserve">
+    <value>Iteration Count</value>
+  </data>
+  <data name="lblPTPSpeed" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="lblPTPStartPos" xml:space="preserve">
+    <value>Start Position</value>
+  </data>
+  <data name="lblPTPWaitTime" xml:space="preserve">
+    <value>Wait Time</value>
+  </data>
+  <data name="lblReceivedData" xml:space="preserve">
+    <value>Received Data</value>
+  </data>
+  <data name="lblRetestRate" xml:space="preserve">
+    <value>Re-test Rate</value>
+  </data>
+  <data name="lblRoboReceived" xml:space="preserve">
+    <value>Recieved</value>
+  </data>
+  <data name="lblRoboSend" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="lblRobotConnStatus" xml:space="preserve">
+    <value>Robot Conn Status</value>
+  </data>
+  <data name="lblRobotMode" xml:space="preserve">
+    <value>Select Cmd :</value>
+  </data>
+  <data name="lblRunTime" xml:space="preserve">
+    <value>Run Time</value>
+  </data>
+  <data name="lblSafetyDoor" xml:space="preserve">
+    <value>Safety Door Bypass</value>
+  </data>
+  <data name="lblSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="lblScannerConnLabel" xml:space="preserve">
+    <value>Scanner Status</value>
+  </data>
+  <data name="lblScannerReceived" xml:space="preserve">
+    <value>Received</value>
+  </data>
+  <data name="lblScannerSend" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="lblSearchInput" xml:space="preserve">
+    <value>Search Input</value>
+  </data>
+  <data name="lblSearchOutput" xml:space="preserve">
+    <value>Search Output</value>
+  </data>
+  <data name="lblSelectCamera" xml:space="preserve">
+    <value>Select Camera</value>
+  </data>
+  <data name="lblSelectCOMPort" xml:space="preserve">
+    <value>Select COM Port</value>
+  </data>
+  <data name="lblSelectScanner" xml:space="preserve">
+    <value>Select Scanner</value>
+  </data>
+  <data name="lblSelectStepper" xml:space="preserve">
+    <value>Select Stepper</value>
+  </data>
+  <data name="lblSelectTrigger" xml:space="preserve">
+    <value>Select Trigger command</value>
+  </data>
+  <data name="lblSelGantry" xml:space="preserve">
+    <value>Select Gantry</value>
+  </data>
+  <data name="lblServoEnable" xml:space="preserve">
+    <value>Enable</value>
+  </data>
+  <data name="lblServoError" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="lblServoHomed" xml:space="preserve">
+    <value>Homed</value>
+  </data>
+  <data name="lblServoReady" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="lblServoRunning" xml:space="preserve">
+    <value>Running</value>
+  </data>
+  <data name="lblServoX_TargetPosition" xml:space="preserve">
+    <value>(mm)</value>
+  </data>
+  <data name="lblServoX_TargetSpeed" xml:space="preserve">
+    <value>(mm/s)</value>
+  </data>
+  <data name="lblSFCConnReceived" xml:space="preserve">
+    <value>Recieved</value>
+  </data>
+  <data name="lblSFCPDCA" xml:space="preserve">
+    <value>SFC_PDCA Bypass</value>
+  </data>
+  <data name="lblSFCPDCACOnnection" xml:space="preserve">
+    <value>Connection Status</value>
+  </data>
+  <data name="lblSFCPDCASend" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="lblShift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="lblShiftMachinehlt" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="lblshiftMachstatus" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="lblShiftPrdata" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="lblSIPCOT" xml:space="preserve">
+    <value>SIPCOT Industrial Complex,</value>
+  </data>
+  <data name="lblSpeed" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="lblSpeedPTP" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="lblStartDate" xml:space="preserve">
+    <value>Start Date</value>
+  </data>
+  <data name="lblStartTime" xml:space="preserve">
+    <value>Start Time</value>
+  </data>
+  <data name="lblStaticTestMode" xml:space="preserve">
+    <value>Static Test Mode</value>
+  </data>
+  <data name="lblSWRev" xml:space="preserve">
+    <value>SW Rev</value>
+  </data>
+  <data name="lblSWUpdated" xml:space="preserve">
+    <value>SW Updated</value>
+  </data>
+  <data name="lblTargetPosition" xml:space="preserve">
+    <value>Target Position</value>
+  </data>
+  <data name="lblTargetSpeed" xml:space="preserve">
+    <value>Target Speed</value>
+  </data>
+  <data name="lblToDateMachineHealth" xml:space="preserve">
+    <value>To Date</value>
+  </data>
+  <data name="lblToDateMachstatus" xml:space="preserve">
+    <value>To Date</value>
+  </data>
+  <data name="lblToDatePrdata" xml:space="preserve">
+    <value>To Date</value>
+  </data>
+  <data name="lblTossingRate" xml:space="preserve">
+    <value>Tossing Rate</value>
+  </data>
+  <data name="lblTotalLifeCycles" xml:space="preserve">
+    <value>Total Life Cycles</value>
+  </data>
+  <data name="lblTotalLifeRejects" xml:space="preserve">
+    <value>Total Life Rejects</value>
+  </data>
+  <data name="lblTotalTime" xml:space="preserve">
+    <value>Total Time</value>
+  </data>
+  <data name="lblTriggerDelayTime" xml:space="preserve">
+    <value>Trigger Delay Time</value>
+  </data>
+  <data name="lblUnit" xml:space="preserve">
+    <value>Unit - I, NO.27 &amp; 28</value>
+  </data>
+  <data name="lblupdatetime" xml:space="preserve">
+    <value>Last Updated at :</value>
+  </data>
+  <data name="lblUPH" xml:space="preserve">
+    <value>UPH</value>
+  </data>
+  <data name="lblX_Position" xml:space="preserve">
+    <value>X Position (mm)</value>
+  </data>
+  <data name="lblY_Position" xml:space="preserve">
+    <value>Y Position (mm)</value>
+  </data>
+  <data name="lblYield" xml:space="preserve">
+    <value>Yield</value>
+  </data>
+  <data name="lblZ_Position" xml:space="preserve">
+    <value>Z Position (mm)</value>
+  </data>
+  <data name="LightControlCsvNotFound" xml:space="preserve">
+    <value>Light Control Recipe CSV File Not Found: {0}</value>
+  </data>
+  <data name="Log_MachineStarted" xml:space="preserve">
+    <value>Machine Started</value>
+  </data>
+  <data name="btnLogin" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="LoginMessage" xml:space="preserve">
+    <value>User Login</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="moveToolStripMenuItem" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="msgAxisRequired" xml:space="preserve">
+    <value>Please select an axis</value>
+  </data>
+  <data name="msgCannotConnect" xml:space="preserve">
+    <value>can't connect !. selected item is empty</value>
+  </data>
+  <data name="msgClearAlarm" xml:space="preserve">
+    <value>Clear Alarm!</value>
+  </data>
+  <data name="msgConfirmDelete" xml:space="preserve">
+    <value>Are you sure you want to delete?</value>
+  </data>
+  <data name="msgConfirmReset" xml:space="preserve">
+    <value>Reset all filters?</value>
+  </data>
+  <data name="msgConnectionFailed" xml:space="preserve">
+    <value>Connection failed</value>
+  </data>
+  <data name="msgDataLoadError" xml:space="preserve">
+    <value>Error loading data</value>
+  </data>
+  <data name="msgDataLoadSuccess" xml:space="preserve">
+    <value>Data loaded successfully</value>
+  </data>
+  <data name="msgDataSaved" xml:space="preserve">
+    <value>Data saved successfully</value>
+  </data>
+  <data name="msgDataSaveError" xml:space="preserve">
+    <value>Error saving data</value>
+  </data>
+  <data name="msgDataSaveSuccess" xml:space="preserve">
+    <value>Data saved successfully</value>
+  </data>
+  <data name="msgDateRangeValidation" xml:space="preserve">
+    <value>From Date cannot be greater than To Date. Please select a valid Date.</value>
+  </data>
+  <data name="msgDeleteConfirm" xml:space="preserve">
+    <value>Are you sure you want to delete this row?</value>
+  </data>
+  <data name="msgDeleteSuccess" xml:space="preserve">
+    <value>Item deleted successfully</value>
+  </data>
+  <data name="msgDifferentPosition" xml:space="preserve">
+    <value>Please enter different position</value>
+  </data>
+  <data name="msgEnterbarcode" xml:space="preserve">
+    <value>Please Enter Barcode</value>
+  </data>
+  <data name="msgEnterEndPosition" xml:space="preserve">
+    <value>Please enter end position</value>
+  </data>
+  <data name="msgEnterHomeVelocity" xml:space="preserve">
+    <value>Please Enter the Velocity for Homing</value>
+  </data>
+  <data name="msgEnterIterationCount" xml:space="preserve">
+    <value>Please enter iteration count</value>
+  </data>
+  <data name="msgEnterPosition" xml:space="preserve">
+    <value>Please Enter Position</value>
+  </data>
+  <data name="msgEnterSpeed" xml:space="preserve">
+    <value>Please enter a speed greater than 0 and less than or equal to {0}</value>
+  </data>
+  <data name="msgEnterSpeedGreater" xml:space="preserve">
+    <value>Please Enter Speed greater than 0 and less than Axis Parameter speed</value>
+  </data>
+  <data name="msgEnterSpeedGreaterJog" xml:space="preserve">
+    <value>Please Enter Speed greater than 0 and less than Axis Parameter speed</value>
+  </data>
+  <data name="msgEnterSpeedJog" xml:space="preserve">
+    <value>Please Enter Speed</value>
+  </data>
+  <data name="msgEnterSpeedPTP" xml:space="preserve">
+    <value>Please enter speed</value>
+  </data>
+  <data name="msgEnterStartPosition" xml:space="preserve">
+    <value>Please enter start position</value>
+  </data>
+  <data name="msgEnterTargetPosition" xml:space="preserve">
+    <value>Kindly Enter the TargetPosition</value>
+  </data>
+  <data name="msgEnterValidNumericPosition" xml:space="preserve">
+    <value>Please Enter Valid Numeric Position</value>
+  </data>
+  <data name="msgEnterValue" xml:space="preserve">
+    <value>Please enter a value</value>
+  </data>
+  <data name="msgEnterWaitTime" xml:space="preserve">
+    <value>Please enter wait time</value>
+  </data>
+  <data name="msgFailedToResetFields" xml:space="preserve">
+    <value>Failed to reset fields:</value>
+  </data>
+  <data name="msgFailedToSaveData" xml:space="preserve">
+    <value>Failed to save Production Data</value>
+  </data>
+  <data name="msgFutureDateInvalid" xml:space="preserve">
+    <value>Cannot select a future date. Please select a valid Date.</value>
+  </data>
+  <data name="msgGantryRequired" xml:space="preserve">
+    <value>Please select a gantry</value>
+  </data>
+  <data name="msgGantrySelection" xml:space="preserve">
+    <value>Please select a valid gantry to save the</value>
+  </data>
+  <data name="msgHomingSuccess" xml:space="preserve">
+    <value>{0} Homed Successfully!</value>
+  </data>
+  <data name="msgInvalidData" xml:space="preserve">
+    <value>Invalid data entered</value>
+  </data>
+  <data name="msgInvalidDateRange" xml:space="preserve">
+    <value>Invalid date range. Please check your dates.</value>
+  </data>
+  <data name="msgInvalidInput" xml:space="preserve">
+    <value>Invalid input entered</value>
+  </data>
+  <data name="msgIterationRange" xml:space="preserve">
+    <value>Please enter Iteration count greater than 0 Less than {0}</value>
+  </data>
+  <data name="msgLoadingData" xml:space="preserve">
+    <value>Loading data, please wait...</value>
+  </data>
+  <data name="msgMachineHealth" xml:space="preserve">
+    <value>Failed to save Machine Health</value>
+  </data>
+  <data name="msgMachineHealthFields" xml:space="preserve">
+    <value>Failed to reset Machine Health fields:</value>
+  </data>
+  <data name="msgMachineStatus" xml:space="preserve">
+    <value>Failed to save Machine Status</value>
+  </data>
+  <data name="msgMoveError" xml:space="preserve">
+    <value>Error executing move command</value>
+  </data>
+  <data name="msgMoveSuccess" xml:space="preserve">
+    <value>Move command executed successfully</value>
+  </data>
+  <data name="msgNeedtoBindSource" xml:space="preserve">
+    <value>Need to Bind Datasource</value>
+  </data>
+  <data name="msgNoData" xml:space="preserve">
+    <value>No Data Available</value>
+  </data>
+  <data name="msgNoDataAvailable" xml:space="preserve">
+    <value>No data available for the selected criteria</value>
+  </data>
+  <data name="msgNoRecordsFound" xml:space="preserve">
+    <value>No records found matching your criteria</value>
+  </data>
+  <data name="msgNotEnoughValues" xml:space="preserve">
+    <value>Not enough values for selected colour!</value>
+  </data>
+  <data name="msgOperationFailed" xml:space="preserve">
+    <value>Operation failed</value>
+  </data>
+  <data name="msgOperationSuccess" xml:space="preserve">
+    <value>Operation completed successfully</value>
+  </data>
+  <data name="msgOPTConnectionFailed" xml:space="preserve">
+    <value>OPT Controller Connection Failed !</value>
+  </data>
+  <data name="msgOPTSendFailed" xml:space="preserve">
+    <value>OPT Controller Send Failed !</value>
+  </data>
+  <data name="msgPositionRequired" xml:space="preserve">
+    <value>Position is required</value>
+  </data>
+  <data name="msgPTPCompleted" xml:space="preserve">
+    <value>Point To Point Process Completed</value>
+  </data>
+  <data name="msgRecipeNotConfigured" xml:space="preserve">
+    <value>Recipe is not configured for selected light control</value>
+  </data>
+  <data name="msgRecipieSaveConfirmation" xml:space="preserve">
+    <value>Do you want to save the Data</value>
+  </data>
+  <data name="msgRobotAlreadyDisconnected" xml:space="preserve">
+    <value>Robot is already disconnected</value>
+  </data>
+  <data name="msgRobotSaveError" xml:space="preserve">
+    <value>Error saving robot recipe</value>
+  </data>
+  <data name="msgRobotSaveSuccess" xml:space="preserve">
+    <value>Robot recipe saved successfully</value>
+  </data>
+  <data name="msgSaveError" xml:space="preserve">
+    <value>Error saving recipe</value>
+  </data>
+  <data name="msgSaveSuccess" xml:space="preserve">
+    <value>Recipe saved successfully</value>
+  </data>
+  <data name="msgSelectBarcode" xml:space="preserve">
+    <value>Please enter a barcode to search</value>
+  </data>
+  <data name="msgSelectItem" xml:space="preserve">
+    <value>Please select an item</value>
+  </data>
+  <data name="msgSelectValidShift" xml:space="preserve">
+    <value>Please select a valid shift</value>
+  </data>
+  <data name="msgSendEmpty" xml:space="preserve">
+    <value>Send is empty</value>
+  </data>
+  <data name="msgShiftSelect" xml:space="preserve">
+    <value>Please Select Shift</value>
+  </data>
+  <data name="msgSpeedRange" xml:space="preserve">
+    <value>Please enter a speed greater than 0 and less than or equal to {0}</value>
+  </data>
+  <data name="msgSpeedRequired" xml:space="preserve">
+    <value>Speed is required</value>
+  </data>
+  <data name="msgTeachError" xml:space="preserve">
+    <value>Error teaching position</value>
+  </data>
+  <data name="msgTeachSuccess" xml:space="preserve">
+    <value>Position taught successfully</value>
+  </data>
+  <data name="msgValidateRange" xml:space="preserve">
+    <value>Value is out of range</value>
+  </data>
+  <data name="msgValidDate" xml:space="preserve">
+    <value>Please Select valid Date</value>
+  </data>
+  <data name="msgValidEndPoint" xml:space="preserve">
+    <value>Please Enter Valid EndPoint</value>
+  </data>
+  <data name="msgValidNumericPosition" xml:space="preserve">
+    <value>Please Enter Valid Numeric Position</value>
+  </data>
+  <data name="msgValidPosition" xml:space="preserve">
+    <value>Please enter valid position value</value>
+  </data>
+  <data name="msgValidSpeed" xml:space="preserve">
+    <value>Please enter valid speed value</value>
+  </data>
+  <data name="msgValidStartPoint" xml:space="preserve">
+    <value>Please Enter Valid StartPoint</value>
+  </data>
+  <data name="msgWaitingTimeRange" xml:space="preserve">
+    <value>Please enter Waiting time greater than 0 Less than {0}</value>
+  </data>
+  <data name="PleaseEnterPassword" xml:space="preserve">
+    <value>Please Enter Password</value>
+  </data>
+  <data name="PleaseEnterUserName" xml:space="preserve">
+    <value>Please Enter User Name</value>
+  </data>
+  <data name="PleaseEnterValidPassword" xml:space="preserve">
+    <value>Please Enter valid Password</value>
+  </data>
+  <data name="PleaseSelectMode" xml:space="preserve">
+    <value>Please Select Mode</value>
+  </data>
+  <data name="SelectModePlaceholder" xml:space="preserve">
+    <value>-- SELECT MODE --</value>
+  </data>
+  <data name="tabAELimitsCPK" xml:space="preserve">
+    <value>AE Limits (CPK)</value>
+  </data>
+  <data name="tabAELimitsGRR" xml:space="preserve">
+    <value>AE Limits (GRR)</value>
+  </data>
+  <data name="tabAELimitsProd" xml:space="preserve">
+    <value>AE Limits (Production)</value>
+  </data>
+  <data name="tabAlarm" xml:space="preserve">
+    <value>Alarm</value>
+  </data>
+  <data name="tabAnalogIO" xml:space="preserve">
+    <value>Analog I/O</value>
+  </data>
+  <data name="tabAxis" xml:space="preserve">
+    <value>AXIS</value>
+  </data>
+  <data name="tabCalibration" xml:space="preserve">
+    <value>Calibration</value>
+  </data>
+  <data name="tabCamera" xml:space="preserve">
+    <value>Camera</value>
+  </data>
+  <data name="tabCylinder" xml:space="preserve">
+    <value>CYLINDERS</value>
+  </data>
+  <data name="tabDevice" xml:space="preserve">
+    <value>Device Settings</value>
+  </data>
+  <data name="tabDigitalIO" xml:space="preserve">
+    <value>Digital I/O</value>
+  </data>
+  <data name="tabGantry" xml:space="preserve">
+    <value>GANTRY</value>
+  </data>
+  <data name="tabGeneral" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="tabHome" xml:space="preserve">
+    <value>HOME SCREEN</value>
+  </data>
+  <data name="tabIODiagnostics" xml:space="preserve">
+    <value>I/O Diagnostics</value>
+  </data>
+  <data name="tabLightControl" xml:space="preserve">
+    <value>LIGHT CONTROL</value>
+  </data>
+  <data name="tabMachineDetails" xml:space="preserve">
+    <value>MACHINE DETAILS</value>
+  </data>
+  <data name="tabMachineHealth" xml:space="preserve">
+    <value>Machine Health</value>
+  </data>
+  <data name="tabMachineStatus" xml:space="preserve">
+    <value>Machine Status</value>
+  </data>
+  <data name="tabMotorDebug" xml:space="preserve">
+    <value>Axis Parameter Settings</value>
+  </data>
+  <data name="tabProductionData" xml:space="preserve">
+    <value>Production Data</value>
+  </data>
+  <data name="tabRobot" xml:space="preserve">
+    <value>Robot</value>
+  </data>
+  <data name="tabRunninglog" xml:space="preserve">
+    <value>Running Log</value>
+  </data>
+  <data name="tabScanner" xml:space="preserve">
+    <value>SCANNER</value>
+  </data>
+  <data name="tabSerialComm" xml:space="preserve">
+    <value>Serial Comm</value>
+  </data>
+  <data name="tabSFCPDCA" xml:space="preserve">
+    <value>SFC and PDCA Settings</value>
+  </data>
+  <data name="tabStepper" xml:space="preserve">
+    <value>STEPPER</value>
+  </data>
+  <data name="tabTCPIP" xml:space="preserve">
+    <value>TCP IP</value>
+  </data>
+  <data name="tabVacuum" xml:space="preserve">
+    <value>VACUUM</value>
+  </data>
+  <data name="tabVisionSettings" xml:space="preserve">
+    <value>Vision Settings</value>
+  </data>
+  <data name="teachToolStripMenuItem" xml:space="preserve">
+    <value>Teach</value>
+  </data>
+  <data name="titleConfirmation" xml:space="preserve">
+    <value>Confirmation</value>
+  </data>
+  <data name="titleError" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="titleHoming" xml:space="preserve">
+    <value>Homing</value>
+  </data>
+  <data name="titleMachineHealth" xml:space="preserve">
+    <value>Machine Health</value>
+  </data>
+  <data name="titleManualScreen" xml:space="preserve">
+    <value>Manual Screen</value>
+  </data>
+  <data name="titleMovement" xml:space="preserve">
+    <value>Movement</value>
+  </data>
+  <data name="titleOPTConnection" xml:space="preserve">
+    <value>OPT Connection</value>
+  </data>
+  <data name="titleProductionDataScreen" xml:space="preserve">
+    <value>Production Data</value>
+  </data>
+  <data name="titleRecipe" xml:space="preserve">
+    <value>Recipe</value>
+  </data>
+  <data name="titleReport" xml:space="preserve">
+    <value>Report</value>
+  </data>
+  <data name="titleSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="titleSuccess" xml:space="preserve">
+    <value>Success</value>
+  </data>
+  <data name="titleTCPConnect" xml:space="preserve">
+    <value>TCP Connect</value>
+  </data>
+  <data name="titleTCPTrigger" xml:space="preserve">
+    <value>TCP Trigger</value>
+  </data>
+  <data name="titleWarning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="tooltipAlarmReport" xml:space="preserve">
+    <value>Alarm Report</value>
+  </data>
+  <data name="tooltipClose" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="tooltipHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="tooltipLogFolder" xml:space="preserve">
+    <value>Log Folder</value>
+  </data>
+  <data name="tooltipManualScreen" xml:space="preserve">
+    <value>Manual Screen</value>
+  </data>
+  <data name="tooltipMinimize" xml:space="preserve">
+    <value>Minimize</value>
+  </data>
+  <data name="tooltipPause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="tooltipProductionReport" xml:space="preserve">
+    <value>Production Report</value>
+  </data>
+  <data name="tooltipRecipe" xml:space="preserve">
+    <value>Recipe</value>
+  </data>
+  <data name="tooltipResetAlarm" xml:space="preserve">
+    <value>Reset Alarm</value>
+  </data>
+  <data name="tooltipSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="tooltipStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="tooltipStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="tooltipUser" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="Login_DummyException" xml:space="preserve">
+    <value>Invalid E-Code</value>
+  </data>
+  <data name="lbllineno" xml:space="preserve">
+    <value>Line No</value>
+  </data>
+  <data name="lblStationName" xml:space="preserve">
+    <value>Station Name</value>
+  </data>
+  <data name="lblCurrentUser" xml:space="preserve">
+    <value>Current User</value>
+  </data>
+  <data name="lblConv2CT" xml:space="preserve">
+    <value>Conv2 CT</value>
+  </data>
+  <data name="lblConv1CT" xml:space="preserve">
+    <value>Conv1 CT</value>
+  </data>
+  <data name="lblStage" xml:space="preserve">
+    <value>Stage</value>
+  </data>
+  <data name="MsgCurrentRun" xml:space="preserve">
+    <value>Machine is currently Running</value>
+  </data>
+  <data name="MsgCurrentHome" xml:space="preserve">
+    <value>Machine is currently Homing</value>
+  </data>
+  <data name="MsgCurrentIdle" xml:space="preserve">
+    <value>Machine is currently in Idle State</value>
+  </data>
+  <data name="MsgCurrentStop" xml:space="preserve">
+    <value>Machine is currently in Stop State</value>
+  </data>
+  <data name="MsgCurrentAlarm" xml:space="preserve">
+    <value>Machine is currently in Alarm State</value>
+  </data>
+  <data name="MsgCurrentPause" xml:space="preserve">
+    <value>Machine is currently in Pause State</value>
+  </data>
+  <data name="MsgCurrentWait" xml:space="preserve">
+    <value>Machine is currently in Waiting State</value>
+  </data>
+  <data name="tabGantryRec" xml:space="preserve">
+    <value>Gantry Recipe</value>
+  </data>
+  <data name="lblGantryRec" xml:space="preserve">
+    <value>Gantry Select Recipe</value>
+  </data>
+  <data name="lblSelectaxis" xml:space="preserve">
+    <value>Select Axis Recipe</value>
+  </data>
+  <data name="lblMovemodeRec" xml:space="preserve">
+    <value>Move Mode Recipe</value>
+  </data>
+  <data name="lblSpeedRec" xml:space="preserve">
+    <value>Speed Recipe</value>
+  </data>
+  <data name="lblPositionRec" xml:space="preserve">
+    <value>Position Recipe</value>
+  </data>
+  <data name="btnStopRec" xml:space="preserve">
+    <value>Stop Recipe</value>
+  </data>
+  <data name="btnMoveRec" xml:space="preserve">
+    <value>Move Recipe</value>
+  </data>
+  <data name="BtnJogNeg" xml:space="preserve">
+    <value>Jog Negative Recipe</value>
+  </data>
+  <data name="lblEditRec" xml:space="preserve">
+    <value>Edit Recipe</value>
+  </data>
+  <data name="lblSaveRec" xml:space="preserve">
+    <value>Save Recipe</value>
+  </data>
+  <data name="tabMachine" xml:space="preserve">
+    <value>Machine settings tab</value>
+  </data>
+  <data name="tabDelay" xml:space="preserve">
+    <value>Delay Settings tab</value>
+  </data>
+  <data name="grpLaserSettings" xml:space="preserve">
+    <value>Laser Settings </value>
+  </data>
+  <data name="lblSmemaBypass" xml:space="preserve">
+    <value>Smema Bypass settings</value>
+  </data>
+  <data name="lblLaserBypass" xml:space="preserve">
+    <value>Laser Bypass </value>
+  </data>
+  <data name="lblGVBypass" xml:space="preserve">
+    <value>Grade Verify Bypass</value>
+  </data>
+  <data name="lblGVTBypass" xml:space="preserve">
+    <value>Grade Verify Trigger Bypass</value>
+  </data>
+  <data name="lblLaserdummyrun" xml:space="preserve">
+    <value>Laser Dummy Run</value>
+  </data>
+  <data name="grpMachineSettings" xml:space="preserve">
+    <value>Machine Settings groupbox</value>
+  </data>
+  <data name="lblStagecode" xml:space="preserve">
+    <value>Stage Code</value>
+  </data>
+  <data name="lblSfcURL" xml:space="preserve">
+    <value>SFC URL</value>
+  </data>
+  <data name="lblHostname" xml:space="preserve">
+    <value>Host Name</value>
+  </data>
+  <data name="lblHostIP" xml:space="preserve">
+    <value>Host IP</value>
+  </data>
+  <data name="grbLaserMarker" xml:space="preserve">
+    <value>Laser Marker groupbox</value>
+  </data>
+  <data name="txtJobNo" xml:space="preserve">
+    <value>Job No</value>
+  </data>
+  <data name="grbDelay" xml:space="preserve">
+    <value>Delay groupbox</value>
+  </data>
+  <data name="lblLiftLH" xml:space="preserve">
+    <value>Lift LH</value>
+  </data>
+  <data name="lblLiftRH" xml:space="preserve">
+    <value>Lift RH</value>
+  </data>
+  <data name="lblStopLH" xml:space="preserve">
+    <value>Stop LH</value>
+  </data>
+  <data name="lblStopRH" xml:space="preserve">
+    <value>Stop RH</value>
+  </data>
+  <data name="lblHomeLH" xml:space="preserve">
+    <value>Home LH</value>
+  </data>
+  <data name="lblHomeRH" xml:space="preserve">
+    <value>Home RH</value>
+  </data>
+  <data name="lblGradeUP" xml:space="preserve">
+    <value>Grade UP</value>
+  </data>
+  <data name="lblGradeDown" xml:space="preserve">
+    <value>Grade Down</value>
+  </data>
+  <data name="lblFromdate" xml:space="preserve">
+    <value>From Date</value>
+  </data>
+  <data name="lblTodate" xml:space="preserve">
+    <value>To Date</value>
+  </data>
+  <data name="lblUnitSN" xml:space="preserve">
+    <value>Unit S/N</value>
+  </data>
+  <data name="lblTodatePro" xml:space="preserve">
+    <value>To Date</value>
+  </data>
+  <data name="tabProReportdata" xml:space="preserve">
+    <value>Production Data tab</value>
+  </data>
+  <data name="lblProductionReport" xml:space="preserve">
+    <value>Production Report Title</value>
+  </data>
+  <data name="tabSFC&amp;PDCA" xml:space="preserve">
+    <value>SFC &amp; PDCA</value>
+  </data>
+  <data name="tabLasermarker" xml:space="preserve">
+    <value>Laser marker</value>
+  </data>
+  <data name="lblaxis" xml:space="preserve">
+    <value>Axis</value>
+  </data>
+  <data name="grbDeviceStatus" xml:space="preserve">
+    <value>Device Status</value>
+  </data>
+  <data name="lblAxisEnable" xml:space="preserve">
+    <value>Axis Enable</value>
+  </data>
+  <data name="lblAxisHomed" xml:space="preserve">
+    <value>Axis Homed</value>
+  </data>
+  <data name="lblAxiserror" xml:space="preserve">
+    <value>Axis In Error</value>
+  </data>
+  <data name="lblAxisRunning" xml:space="preserve">
+    <value>Axis Running</value>
+  </data>
+  <data name="lblNegativelimit" xml:space="preserve">
+    <value>Negative Limit</value>
+  </data>
+  <data name="lblPositivelimit" xml:space="preserve">
+    <value>Positive limit</value>
+  </data>
+  <data name="grbDeviceControl" xml:space="preserve">
+    <value>Device Control</value>
+  </data>
+  <data name="btnAxisenable" xml:space="preserve">
+    <value>Axis Enable</value>
+  </data>
+  <data name="btnAxisdisable" xml:space="preserve">
+    <value>Axis Disable</value>
+  </data>
+  <data name="btnAxisclear" xml:space="preserve">
+    <value>Axis Clear error</value>
+  </data>
+  <data name="grbMotioncontrol" xml:space="preserve">
+    <value>Motion Control</value>
+  </data>
+  <data name="lblMove" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="lblStop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="grbHomingControl" xml:space="preserve">
+    <value>Homing Control</value>
+  </data>
+  <data name="grbLiveValues" xml:space="preserve">
+    <value>Live Values</value>
+  </data>
+  <data name="lblAxisActualPos" xml:space="preserve">
+    <value>Axis Actual Position</value>
+  </data>
+  <data name="lblAxisActualSpeed" xml:space="preserve">
+    <value>Axis Actual Speed</value>
+  </data>
+  <data name="grbJogControl" xml:space="preserve">
+    <value>Jog Control</value>
+  </data>
+  <data name="grbPTPControl" xml:space="preserve">
+    <value>Point to Point Control</value>
+  </data>
+  <data name="lblStartPos" xml:space="preserve">
+    <value>Start Position</value>
+  </data>
+  <data name="lblEndPos" xml:space="preserve">
+    <value>End Position</value>
+  </data>
+  <data name="lblWait" xml:space="preserve">
+    <value>Wait</value>
+  </data>
+  <data name="lblIteration" xml:space="preserve">
+    <value>Iteration</value>
+  </data>
+  <data name="grbSFCPDCA" xml:space="preserve">
+    <value>SFC_PDCA</value>
+  </data>
+  <data name="lblPingStatus" xml:space="preserve">
+    <value>Ping Status</value>
+  </data>
+  <data name="btnPing" xml:space="preserve">
+    <value>Ping</value>
+  </data>
+  <data name="lblGetMoInfo" xml:space="preserve">
+    <value>GetMoInfo</value>
+  </data>
+  <data name="lblGetAwaiting" xml:space="preserve">
+    <value>GetAwaitingUSNS</value>
+  </data>
+  <data name="lblUploadEngraving" xml:space="preserve">
+    <value>UploadEngraving Status</value>
+  </data>
+  <data name="lblUSN" xml:space="preserve">
+    <value>USN</value>
+  </data>
+  <data name="lblUSNS" xml:space="preserve">
+    <value>USNS</value>
+  </data>
+  <data name="btnPost" xml:space="preserve">
+    <value>Post</value>
+  </data>
+  <data name="lblResponse" xml:space="preserve">
+    <value>Response</value>
+  </data>
+  <data name="grbManualLaser" xml:space="preserve">
+    <value>Manual Laser Marking</value>
+  </data>
+  <data name="btnManualMarkingPlace" xml:space="preserve">
+    <value>ManualMarkingPlace</value>
+  </data>
+  <data name="btnExitCarrier" xml:space="preserve">
+    <value>ExitCarrier</value>
+  </data>
+  <data name="grbLaserControl" xml:space="preserve">
+    <value>Laser Control</value>
+  </data>
+  <data name="lblConStatus" xml:space="preserve">
+    <value>Connection Status</value>
+  </data>
+  <data name="lblReceived" xml:space="preserve">
+    <value>Received</value>
+  </data>
+  <data name="btnDisconnect" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="txtJobnumber" xml:space="preserve">
+    <value>Job Number</value>
+  </data>
+  <data name="lblLineNumber" xml:space="preserve">
+    <value>Line Number</value>
+  </data>
+  <data name="lblStationMachine" xml:space="preserve">
+    <value>Station Name</value>
+  </data>
+  <data name="chkLaserall" xml:space="preserve">
+    <value>Laser All</value>
+  </data>
+  <data name="chkLaser01" xml:space="preserve">
+    <value>Laser 01</value>
+  </data>
+  <data name="chkLaser02" xml:space="preserve">
+    <value>Laser 02</value>
+  </data>
+  <data name="chkLaser03" xml:space="preserve">
+    <value>Laser 03</value>
+  </data>
+  <data name="chkLaser04" xml:space="preserve">
+    <value>Laser 04</value>
+  </data>
+  <data name="chkLaser05" xml:space="preserve">
+    <value>Laser 05</value>
+  </data>
+  <data name="chkLaser06" xml:space="preserve">
+    <value>Laser 06</value>
+  </data>
+  <data name="chkLaser07" xml:space="preserve">
+    <value>Laser 07</value>
+  </data>
+  <data name="chkLaser08" xml:space="preserve">
+    <value>Laser 08</value>
+  </data>
+  <data name="AlarmDateTime" xml:space="preserve">
+    <value>AlarmDateTime </value>
+  </data>
+  <data name="AlarmCodeAndDescription" xml:space="preserve">
+    <value>AlarmCodeAndDescription</value>
+  </data>
+  <data name="grbGetMoInfo" xml:space="preserve">
+    <value>GetMoInfo</value>
+  </data>
+  <data name="lblResult" xml:space="preserve">
+    <value>Result</value>
+  </data>
+  <data name="btnGet" xml:space="preserve">
+    <value>Get</value>
+  </data>
+  <data name="btnPass" xml:space="preserve">
+    <value>Pass</value>
+  </data>
+  <data name="grbPassStation" xml:space="preserve">
+    <value>PassStation</value>
+  </data>
+  <data name="userTab" xml:space="preserve">
+    <value>User Managment</value>
+  </data>
+  <data name="lblAuthorizeUsers" xml:space="preserve">
+    <value>AuthorizeUsers</value>
+  </data>
+  <data name="lblUsername" xml:space="preserve">
+    <value>User Name</value>
+  </data>
+  <data name="lblPassword" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="lblUsertype" xml:space="preserve">
+    <value>UserType</value>
+  </data>
+  <data name="lblUserID" xml:space="preserve">
+    <value>UserID</value>
+  </data>
+  <data name="btnAdd" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="btnDelete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="btnClear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="lblReenterpass" xml:space="preserve">
+    <value>Re-enter password</value>
+  </data>
+  <data name="lblLMS" xml:space="preserve">
+    <value>Laser Marker Status</value>
+  </data>
+  <data name="lblGVS" xml:space="preserve">
+    <value>Grade Veryfying Status</value>
+  </data>
+  <data name="lblUnitSerNo" xml:space="preserve">
+    <value>Unit serial No</value>
+  </data>
+  <data name="lblMoN" xml:space="preserve">
+    <value>MO Number</value>
+  </data>
+  <data name="lblAngle" xml:space="preserve">
+    <value>Angle</value>
+  </data>
+  <data name="lblCorrelation" xml:space="preserve">
+    <value>Correlation</value>
+  </data>
+  <data name="lblExectime" xml:space="preserve">
+    <value>Exectime</value>
+  </data>
+  <data name="lblCavity1" xml:space="preserve">
+    <value>Cavity1</value>
+  </data>
+  <data name="lblCavity2" xml:space="preserve">
+    <value>Cavity2</value>
+  </data>
+  <data name="lblCavity3" xml:space="preserve">
+    <value>Cavity3</value>
+  </data>
+  <data name="lblCavity4" xml:space="preserve">
+    <value>Cavity4</value>
+  </data>
+  <data name="lblCavity5" xml:space="preserve">
+    <value>Cavity5</value>
+  </data>
+  <data name="lblCavity6" xml:space="preserve">
+    <value>Cavity6</value>
+  </data>
+  <data name="lblCavity7" xml:space="preserve">
+    <value>Cavity7</value>
+  </data>
+  <data name="lblCavity8" xml:space="preserve">
+    <value>Cavity8</value>
+  </data>
+  <data name="BtnJogPos" xml:space="preserve">
+    <value>Jog Positive Recipe</value>
+  </data>
+  <data name="lblLaserMM" xml:space="preserve">
+    <value>Laser Manual Mode</value>
+  </data>
+  <data name="lblManualSP" xml:space="preserve">
+    <value>Manual Station Pass</value>
+  </data>
+  <data name="lblData" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="lblGrade" xml:space="preserve">
+    <value>Grade</value>
+  </data>
+  <data name="grbInitialstep" xml:space="preserve">
+    <value>Step1-Initial Step</value>
+  </data>
+  <data name="btnStopPosition" xml:space="preserve">
+    <value>Stopping Position</value>
+  </data>
+  <data name="grbCheckPS" xml:space="preserve">
+    <value>Check Panel Status</value>
+  </data>
+  <data name="btnRPN" xml:space="preserve">
+    <value>Retrieve Panel Number</value>
+  </data>
+  <data name="btnValidate" xml:space="preserve">
+    <value>Validate</value>
+  </data>
+  <data name="grbMtoL" xml:space="preserve">
+    <value>Move to Lifting</value>
+  </data>
+  <data name="grbSJNo" xml:space="preserve">
+    <value>Set Job No</value>
+  </data>
+  <data name="lblJobNo" xml:space="preserve">
+    <value>Job No</value>
+  </data>
+  <data name="btnSet" xml:space="preserve">
+    <value>Set</value>
+  </data>
+  <data name="grbDataAssgn" xml:space="preserve">
+    <value>Data Assign</value>
+  </data>
+  <data name="lblManualSerNo" xml:space="preserve">
+    <value>Manual Serial Number</value>
+  </data>
+  <data name="btnGenerate" xml:space="preserve">
+    <value>Generate</value>
+  </data>
+  <data name="btnLLP" xml:space="preserve">
+    <value>Laser Lifting Position</value>
+  </data>
+  <data name="grbLaserMark" xml:space="preserve">
+    <value>Laser Mark</value>
+  </data>
+  <data name="grbFinalStep" xml:space="preserve">
+    <value>Final Step</value>
+  </data>
+  <data name="btnResetProcess" xml:space="preserve">
+    <value>ResetProcess</value>
+  </data>
+  <data name="tabLaser" xml:space="preserve">
+    <value>Laser</value>
+  </data>
+  <data name="grbGASNo" xml:space="preserve">
+    <value>Get Awaiting Serial Numbers</value>
+  </data>
+  <data name="lblBarlight" xml:space="preserve">
+    <value>Barlight &amp; Fume</value>
+  </data>
+  <data name="tabUserManage" xml:space="preserve">
+    <value>User Management</value>
+  </data>
+  <data name="lblUN" xml:space="preserve">
+    <value>User Name</value>
+  </data>
+  <data name="btnClearalldata" xml:space="preserve">
+    <value>Clear all data</value>
+  </data>
+  <data name="Grid_Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Grid_Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Grid_Device" xml:space="preserve">
+    <value>Device</value>
+  </data>
+  <data name="DeviceType_Scanner" xml:space="preserve">
+    <value>Scanner</value>
+  </data>
+  <data name="Device_Scanner1" xml:space="preserve">
+    <value>Scanner1</value>
+  </data>
+  <data name="Device_GradeVerifier" xml:space="preserve">
+    <value>GradeVerifier</value>
+  </data>
+  <data name="Device_LaserMarker" xml:space="preserve">
+    <value>LaserMarker</value>
+  </data>
+  <data name="DeviceType_MotionCard" xml:space="preserve">
+    <value>Motion Card</value>
+  </data>
+  <data name="Device_Advantech" xml:space="preserve">
+    <value>Advantech</value>
+  </data>
+  <data name="Device_Stepper_Carrier_Convy1_Servo" xml:space="preserve">
+    <value>Carrier_Convy1_Servo</value>
+  </data>
+  <data name="Device_Stepper_Y_Axis_Top_Gantry_Servo" xml:space="preserve">
+    <value>Y_Axis_Top_Gantry_Servo</value>
+  </data>
+  <data name="Device_Stepper_Carrier_Convy2_Servo" xml:space="preserve">
+    <value>Carrier_Convy2_Servo</value>
+  </data>
+  <data name="Device_Scanner_Scanner1" xml:space="preserve">
+    <value>Scanner1</value>
+  </data>
+  <data name="TcpHeader_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="TcpHeader_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="SerialHeader_BaudRate" xml:space="preserve">
+    <value>BaudRate</value>
+  </data>
+  <data name="SerialHeader_DataBits" xml:space="preserve">
+    <value>DataBits</value>
+  </data>
+  <data name="SerialHeader_HandShake" xml:space="preserve">
+    <value>HandShake</value>
+  </data>
+  <data name="SerialHeader_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="SerialHeader_Parity" xml:space="preserve">
+    <value>Parity</value>
+  </data>
+  <data name="SerialHeader_StopBits" xml:space="preserve">
+    <value>StopBits</value>
+  </data>
+  <data name="Parity_COM5" xml:space="preserve">
+    <value>COM5</value>
+  </data>
+  <data name="Parity_COM7" xml:space="preserve">
+    <value>COM7</value>
+  </data>
+  <data name="Parity_Odd" xml:space="preserve">
+    <value>Odd</value>
+  </data>
+  <data name="AxisHeader_Auto_Speed (mm/s)" xml:space="preserve">
+    <value>Auto_Speed (mm/s)</value>
+  </data>
+  <data name="AxisHeader_Axis_ID" xml:space="preserve">
+    <value>Axis_ID</value>
+  </data>
+  <data name="AxisHeader_Axis_Name" xml:space="preserve">
+    <value>Axis_Name</value>
+  </data>
+  <data name="AxisHeader_Card_ID" xml:space="preserve">
+    <value>Card_ID</value>
+  </data>
+  <data name="AxisHeader_Homing_Acc (mm/s2)" xml:space="preserve">
+    <value>Homing_Acc (mm/s2)</value>
+  </data>
+  <data name="AxisHeader_Homing_DeAcc (mm/s2)" xml:space="preserve">
+    <value>Homing_DeAcc (mm/s2)</value>
+  </data>
+  <data name="AxisHeader_Pitch (mm)" xml:space="preserve">
+    <value>Pitch (mm)</value>
+  </data>
+  <data name="AxisHeader_Pulses/mm" xml:space="preserve">
+    <value>Pulses/mm</value>
+  </data>
+  <data name="Device_Stepper_Grade_Stopper_Stepper" xml:space="preserve">
+    <value>Grade_Stopper_Stepper</value>
+  </data>
+  <data name="Device_Stepper_Spare_X1" xml:space="preserve">
+    <value>Spare_X1</value>
+  </data>
+  <data name="Device_Stepper_Stopper_Lifter_LH_Stepper" xml:space="preserve">
+    <value>Stopper_Lifter_LH_Stepper</value>
+  </data>
+  <data name="Device_Stepper_Stopper_Lifter_RH_Stepper" xml:space="preserve">
+    <value>Stopper_Lifter_RH_Stepper</value>
+  </data>
+  <data name="MoveMode_Absolute" xml:space="preserve">
+    <value>Absolute</value>
+  </data>
+  <data name="MoveMode_Jog" xml:space="preserve">
+    <value>Jog</value>
+  </data>
+  <data name="RecipeHeader_Acc" xml:space="preserve">
+    <value>Acc</value>
+  </data>
+  <data name="RecipeHeader_AutoSpeed" xml:space="preserve">
+    <value>AutoSpeed</value>
+  </data>
+  <data name="RecipeHeader_Axis" xml:space="preserve">
+    <value>Axis</value>
+  </data>
+  <data name="RecipeHeader_DeAcc" xml:space="preserve">
+    <value>DeAcc</value>
+  </data>
+  <data name="RecipeHeader_ManualSpeed" xml:space="preserve">
+    <value>ManualSpeed</value>
+  </data>
+  <data name="RecipeHeader_Point" xml:space="preserve">
+    <value>Point</value>
+  </data>
+  <data name="RecipeHeader_Position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="RecipePosition_Carrier_Convy1_Servo" xml:space="preserve">
+    <value>Carrier_Convy1_Servo</value>
+  </data>
+  <data name="RecipePosition_Carrier_Convy2_Servo" xml:space="preserve">
+    <value>Carrier_Convy2_Servo</value>
+  </data>
+  <data name="RecipePosition_Down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="RecipePosition_Entry" xml:space="preserve">
+    <value>Entry</value>
+  </data>
+  <data name="RecipePosition_Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="RecipePosition_Grade_Stopper_Stepper" xml:space="preserve">
+    <value>Grade_Stopper_Stepper</value>
+  </data>
+  <data name="RecipePosition_Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="RecipePosition_Lift" xml:space="preserve">
+    <value>Lift</value>
+  </data>
+  <data name="RecipePosition_Position1" xml:space="preserve">
+    <value>Position1</value>
+  </data>
+  <data name="RecipePosition_Position2" xml:space="preserve">
+    <value>Position2</value>
+  </data>
+  <data name="RecipePosition_ReversePosition" xml:space="preserve">
+    <value>ReversePosition</value>
+  </data>
+  <data name="RecipePosition_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="RecipePosition_Stopper_Lifter_LH_Stepper" xml:space="preserve">
+    <value>Stopper_Lifter_LH_Stepper</value>
+  </data>
+  <data name="RecipePosition_Stopper_Lifter_RH_Stepper" xml:space="preserve">
+    <value>Stopper_Lifter_RH_Stepper</value>
+  </data>
+  <data name="RecipePosition_TriggerPosition" xml:space="preserve">
+    <value>TriggerPosition</value>
+  </data>
+  <data name="RecipePosition_Up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="RecipePosition_Y_Axis_Top_Gantry_Servo" xml:space="preserve">
+    <value>Y_Axis_Top_Gantry_Servo</value>
+  </data>
+</root>
