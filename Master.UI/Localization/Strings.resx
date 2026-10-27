@@ -1968,4 +1968,295 @@
   <data name="RecipePosition_Y_Axis_Top_Gantry_Servo" xml:space="preserve">
     <value>Y_Axis_Top_Gantry_Servo</value>
   </data>
+  <data name="Front_Cyc_Start_Fb" xml:space="preserve">
+    <value>Front_Cyc_Start_Fb</value>
+  </data>
+  <data name="Front_Cyc_Stop_Fb" xml:space="preserve">
+    <value>Front_Cyc_Stop_Fb</value>
+  </data>
+  <data name="Front_Cyc_Reset_Fb" xml:space="preserve">
+    <value>Front_Cyc_Reset_Fb</value>
+  </data>
+  <data name="Front_E_Stop_Fb" xml:space="preserve">
+    <value>Front_E_Stop_Fb</value>
+  </data>
+  <data name="Open_Door_Pb_Fb" xml:space="preserve">
+    <value>Open_Door_Pb_Fb</value>
+  </data>
+  <data name="Front_Door_Switch_Open_Fb" xml:space="preserve">
+    <value>Front_Door_Switch_Open_Fb</value>
+  </data>
+  <data name="Back_Door_Switch_Open_Fb" xml:space="preserve">
+    <value>Back_Door_Switch_Open_Fb</value>
+  </data>
+  <data name="Spare_X7" xml:space="preserve">
+    <value>Spare_X7</value>
+  </data>
+  <data name="Conv_Carr_Ety_Pres_Fb" xml:space="preserve">
+    <value>Conv_Carr_Ety_Pres_Fb</value>
+  </data>
+  <data name="Conv_Carr_Butt_Pres_Fb" xml:space="preserve">
+    <value>Conv_Carr_Butt_Pres_Fb</value>
+  </data>
+  <data name="Conv_Carr_Inplace_Pres_Fb" xml:space="preserve">
+    <value>Conv_Carr_Inplace_Pres_Fb</value>
+  </data>
+  <data name="Carr_RH_Lift_Motr_Home_Pos_Fb" xml:space="preserve">
+    <value>Carr_RH_Lift_Motr_Home_Pos_Fb</value>
+  </data>
+  <data name="Carr_RH_Lift_Motr_Stoping_Pos_Fb" xml:space="preserve">
+    <value>Carr_RH_Lift_Motr_Stoping_Pos_Fb</value>
+  </data>
+  <data name="Carr_RH_Lift_Motr_Lifting_Pos_Fb" xml:space="preserve">
+    <value>Carr_RH_Lift_Motr_Lifting_Pos_Fb</value>
+  </data>
+  <data name="Carr_LH_Lift_Motr_Home_Pos_Fb" xml:space="preserve">
+    <value>Carr_LH_Lift_Motr_Home_Pos_Fb</value>
+  </data>
+  <data name="Carr_LH_Lift_Motr_Stoping_Pos_Fb" xml:space="preserve">
+    <value>Carr_LH_Lift_Motr_Stoping_Pos_Fb</value>
+  </data>
+  <data name="Carr_LH_Lift_Motr_Lifting_Pos_Fb" xml:space="preserve">
+    <value>Carr_LH_Lift_Motr_Lifting_Pos_Fb</value>
+  </data>
+  <data name="Conv_Carr_Exit_Pres_Fb" xml:space="preserve">
+    <value>Conv_Carr_Exit_Pres_Fb</value>
+  </data>
+  <data name="Conv_Rdy_To_Sent_Ety_Side" xml:space="preserve">
+    <value>Conv_Rdy_To_Sent_Ety_Side</value>
+  </data>
+  <data name="Conv_Rdy_To_Rec_Exit_Side" xml:space="preserve">
+    <value>Conv_Rdy_To_Rec_Exit_Side</value>
+  </data>
+  <data name="Spare_X20" xml:space="preserve">
+    <value>Spare_X20</value>
+  </data>
+  <data name="Gvs_Front_Dor_Switch_Opn_Fb" xml:space="preserve">
+    <value>Gvs_Front_Dor_Switch_Opn_Fb</value>
+  </data>
+  <data name="Gvs_Back_Dor_Swth_Opn_Fb" xml:space="preserve">
+    <value>Gvs_Back_Dor_Swth_Opn_Fb</value>
+  </data>
+  <data name="Gvs_Carr_Ety_Pres_Fb" xml:space="preserve">
+    <value>Gvs_Carr_Ety_Pres_Fb</value>
+  </data>
+  <data name="Gvs_Carr_Butt_Pres_Fb" xml:space="preserve">
+    <value>Gvs_Carr_Butt_Pres_Fb</value>
+  </data>
+  <data name="Gvs_Carr_Inplace_Pres_Fb" xml:space="preserve">
+    <value>Gvs_Carr_Inplace_Pres_Fb</value>
+  </data>
+  <data name="Gvs_Carr_Conv_Stoping_Sen_Fb" xml:space="preserve">
+    <value>Gvs_Carr_Conv_Stoping_Sen_Fb</value>
+  </data>
+  <data name="Gvs_Carr_Exit_Pres_Fb" xml:space="preserve">
+    <value>Gvs_Carr_Exit_Pres_Fb</value>
+  </data>
+  <data name="Gvs_Carr_Stoper_Dwn_Fb" xml:space="preserve">
+    <value>Gvs_Carr_Stoper_Dwn_Fb</value>
+  </data>
+  <data name="Gvs_Carr_Stoper_Up_Fb" xml:space="preserve">
+    <value>Gvs_Carr_Stoper_Up_Fb</value>
+  </data>
+  <data name="Spare_X30" xml:space="preserve">
+    <value>Spare_X30</value>
+  </data>
+  <data name="Spare_X31" xml:space="preserve">
+    <value>Spare_X31</value>
+  </data>
+  <data name="Spare_X32" xml:space="preserve">
+    <value>Spare_X32</value>
+  </data>
+  <data name="Laser_Head_Error" xml:space="preserve">
+    <value>Laser_Head_Error</value>
+  </data>
+  <data name="Laser_Head_Warning" xml:space="preserve">
+    <value>Laser_Head_Warning</value>
+  </data>
+  <data name="Laser_Head_Marking_Completed" xml:space="preserve">
+    <value>Laser_Head_Marking_Completed</value>
+  </data>
+  <data name="Machine_Lamp_ON" xml:space="preserve">
+    <value>Machine_Lamp_ON</value>
+  </data>
+  <data name="Spare_X37" xml:space="preserve">
+    <value>Spare_X37</value>
+  </data>
+  <data name="Spare_X38" xml:space="preserve">
+    <value>Spare_X38</value>
+  </data>
+  <data name="Spare_X39" xml:space="preserve">
+    <value>Spare_X39</value>
+  </data>
+  <data name="Spare_X40" xml:space="preserve">
+    <value>Spare_X40</value>
+  </data>
+  <data name="Spare_X41" xml:space="preserve">
+    <value>Spare_X41</value>
+  </data>
+  <data name="Back_E_Stop_Fb" xml:space="preserve">
+    <value>Back_E_Stop_Fb</value>
+  </data>
+  <data name="Surge_Ars_Fb" xml:space="preserve">
+    <value>Surge_Ars_Fb</value>
+  </data>
+  <data name="Spare_X44" xml:space="preserve">
+    <value>Spare_X44</value>
+  </data>
+  <data name="Spare_X45" xml:space="preserve">
+    <value>Spare_X45</value>
+  </data>
+  <data name="Spare_X46" xml:space="preserve">
+    <value>Spare_X46</value>
+  </data>
+  <data name="Spare_X47" xml:space="preserve">
+    <value>Spare_X47</value>
+  </data>
+  <data name="Spare_X48" xml:space="preserve">
+    <value>Spare_X48</value>
+  </data>
+  <data name="Frs_Cyc_Strt_Lmp_On" xml:space="preserve">
+    <value>Frs_Cyc_Strt_Lmp_On</value>
+  </data>
+  <data name="Frs_Cyc_STOP_Lmp_On" xml:space="preserve">
+    <value>Frs_Cyc_STOP_Lmp_On</value>
+  </data>
+  <data name="Frs_Cyc_Rst_Lmp_On" xml:space="preserve">
+    <value>Frs_Cyc_Rst_Lmp_On</value>
+  </data>
+  <data name="Door_Open_Lmp_On" xml:space="preserve">
+    <value>Door_Open_Lmp_On</value>
+  </data>
+  <data name="Tower_Lamp_Red" xml:space="preserve">
+    <value>Tower_Lamp_Red</value>
+  </data>
+  <data name="Tower_Lamp_Yellow" xml:space="preserve">
+    <value>Tower_Lamp_Yellow</value>
+  </data>
+  <data name="Tower_Lamp_Green" xml:space="preserve">
+    <value>Tower_Lamp_Green</value>
+  </data>
+  <data name="Tower_Lamp_Buzzer" xml:space="preserve">
+    <value>Tower_Lamp_Buzzer</value>
+  </data>
+  <data name="Door_Open_Command" xml:space="preserve">
+    <value>Door_Open_Command</value>
+  </data>
+  <data name="Bar_Light_On_Command" xml:space="preserve">
+    <value>Bar_Light_On_Command</value>
+  </data>
+  <data name="Spare_Y10" xml:space="preserve">
+    <value>Spare_Y10</value>
+  </data>
+  <data name="Spare_Y11" xml:space="preserve">
+    <value>Spare_Y11</value>
+  </data>
+  <data name="Carr_Conv_Rdy_To_Rece_Ety_Side" xml:space="preserve">
+    <value>Carr_Conv_Rdy_To_Rece_Ety_Side</value>
+  </data>
+  <data name="Carr_Conv_Rdy_To_Send_Exit_Side" xml:space="preserve">
+    <value>Carr_Conv_Rdy_To_Send_Exit_Side</value>
+  </data>
+  <data name="Laser_Trigger_Input" xml:space="preserve">
+    <value>Laser_Trigger_Input</value>
+  </data>
+  <data name="Laser_Error_reset" xml:space="preserve">
+    <value>Laser_Error_reset</value>
+  </data>
+  <data name="LMM_Machine_Lamp_ON" xml:space="preserve">
+    <value>LMM_Machine_Lamp_ON</value>
+  </data>
+  <data name="GVS_Machine_Lamp_ON" xml:space="preserve">
+    <value>GVS_Machine_Lamp_ON</value>
+  </data>
+  <data name="Spare_Y18" xml:space="preserve">
+    <value>Spare_Y18</value>
+  </data>
+  <data name="Spare_Y19" xml:space="preserve">
+    <value>Spare_Y19</value>
+  </data>
+  <data name="Spare_Y20" xml:space="preserve">
+    <value>Spare_Y20</value>
+  </data>
+  <data name="Spare_Y21" xml:space="preserve">
+    <value>Spare_Y21</value>
+  </data>
+  <data name="Spare_Y22" xml:space="preserve">
+    <value>Spare_Y22</value>
+  </data>
+  <data name="Spare_Y23" xml:space="preserve">
+    <value>Spare_Y23</value>
+  </data>
+  <data name="Spare_Y24" xml:space="preserve">
+    <value>Spare_Y24</value>
+  </data>
+  <data name="Spare_Y25" xml:space="preserve">
+    <value>Spare_Y25</value>
+  </data>
+  <data name="Spare_Y26" xml:space="preserve">
+    <value>Spare_Y26</value>
+  </data>
+  <data name="Spare_Y27" xml:space="preserve">
+    <value>Spare_Y27</value>
+  </data>
+  <data name="Spare_Y28" xml:space="preserve">
+    <value>Spare_Y28</value>
+  </data>
+  <data name="Spare_Y29" xml:space="preserve">
+    <value>Spare_Y29</value>
+  </data>
+  <data name="Spare_Y30" xml:space="preserve">
+    <value>Spare_Y30</value>
+  </data>
+  <data name="Spare_Y31" xml:space="preserve">
+    <value>Spare_Y31</value>
+  </data>
+  <data name="Spare_Y32" xml:space="preserve">
+    <value>Spare_Y32</value>
+  </data>
+  <data name="Spare_Y33" xml:space="preserve">
+    <value>Spare_Y33</value>
+  </data>
+  <data name="Spare_Y34" xml:space="preserve">
+    <value>Spare_Y34</value>
+  </data>
+  <data name="Spare_Y35" xml:space="preserve">
+    <value>Spare_Y35</value>
+  </data>
+  <data name="Spare_Y36" xml:space="preserve">
+    <value>Spare_Y36</value>
+  </data>
+  <data name="Spare_Y37" xml:space="preserve">
+    <value>Spare_Y37</value>
+  </data>
+  <data name="Spare_Y38" xml:space="preserve">
+    <value>Spare_Y38</value>
+  </data>
+  <data name="Spare_Y39" xml:space="preserve">
+    <value>Spare_Y39</value>
+  </data>
+  <data name="Spare_Y40" xml:space="preserve">
+    <value>Spare_Y40</value>
+  </data>
+  <data name="Spare_Y41" xml:space="preserve">
+    <value>Spare_Y41</value>
+  </data>
+  <data name="Spare_Y42" xml:space="preserve">
+    <value>Spare_Y42</value>
+  </data>
+  <data name="Spare_Y43" xml:space="preserve">
+    <value>Spare_Y43</value>
+  </data>
+  <data name="Spare_Y44" xml:space="preserve">
+    <value>Spare_Y44</value>
+  </data>
+  <data name="Spare_Y45" xml:space="preserve">
+    <value>Spare_Y45</value>
+  </data>
+  <data name="Spare_Y46" xml:space="preserve">
+    <value>Spare_Y46</value>
+  </data>
+  <data name="Spare_Y47" xml:space="preserve">
+    <value>v</value>
+  </data>
 </root>
