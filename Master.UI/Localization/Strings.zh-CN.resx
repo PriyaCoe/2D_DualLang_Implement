@@ -1980,4 +1980,295 @@
   <data name="Device_Gantry_YAxisGantryParam" xml:space="preserve">
     <value>Y轴龙门参数</value>
   </data>
+  <data name="Front_Cyc_Start_Fb" xml:space="preserve">
+    <value>前循环启动反馈</value>
+  </data>
+  <data name="Front_Cyc_Stop_Fb" xml:space="preserve">
+    <value>前循环停止反馈</value>
+  </data>
+  <data name="Front_Cyc_Reset_Fb" xml:space="preserve">
+    <value>前循环复位反馈</value>
+  </data>
+  <data name="Front_E_Stop_Fb" xml:space="preserve">
+    <value>前急停反馈</value>
+  </data>
+  <data name="Open_Door_Pb_Fb" xml:space="preserve">
+    <value>开门按钮反馈</value>
+  </data>
+  <data name="Front_Door_Switch_Open_Fb" xml:space="preserve">
+    <value>前门开关反馈</value>
+  </data>
+  <data name="Back_Door_Switch_Open_Fb" xml:space="preserve">
+    <value>后门开关反馈</value>
+  </data>
+  <data name="Spare_X7" xml:space="preserve">
+    <value>备用X7</value>
+  </data>
+  <data name="Conv_Carr_Ety_Pres_Fb" xml:space="preserve">
+    <value>输送小车空位检测反馈</value>
+  </data>
+  <data name="Conv_Carr_Butt_Pres_Fb" xml:space="preserve">
+    <value>输送小车到位按钮反馈</value>
+  </data>
+  <data name="Conv_Carr_Inplace_Pres_Fb" xml:space="preserve">
+    <value>输送小车到位反馈</value>
+  </data>
+  <data name="Carr_RH_Lift_Motr_Home_Pos_Fb" xml:space="preserve">
+    <value>小车右侧升降电机原点位置反馈</value>
+  </data>
+  <data name="Carr_RH_Lift_Motr_Stoping_Pos_Fb" xml:space="preserve">
+    <value>小车右侧升降电机停止位置反馈</value>
+  </data>
+  <data name="Carr_RH_Lift_Motr_Lifting_Pos_Fb" xml:space="preserve">
+    <value>小车右侧升降电机上升位置反馈</value>
+  </data>
+  <data name="Carr_LH_Lift_Motr_Home_Pos_Fb" xml:space="preserve">
+    <value>小车左侧升降电机原点位置反馈</value>
+  </data>
+  <data name="Carr_LH_Lift_Motr_Stoping_Pos_Fb" xml:space="preserve">
+    <value>小车左侧升降电机停止位置反馈</value>
+  </data>
+  <data name="Carr_LH_Lift_Motr_Lifting_Pos_Fb" xml:space="preserve">
+    <value>小车左侧升降电机上升位置反馈</value>
+  </data>
+  <data name="Conv_Carr_Exit_Pres_Fb" xml:space="preserve">
+    <value>输送小车出口检测反馈</value>
+  </data>
+  <data name="Conv_Rdy_To_Sent_Ety_Side" xml:space="preserve">
+    <value>输送准备发送空车侧</value>
+  </data>
+  <data name="Conv_Rdy_To_Rec_Exit_Side" xml:space="preserve">
+    <value>输送准备接收出口侧</value>
+  </data>
+  <data name="Spare_X20" xml:space="preserve">
+    <value>备用X20</value>
+  </data>
+  <data name="Gvs_Front_Dor_Switch_Opn_Fb" xml:space="preserve">
+    <value>GVS前门开关反馈</value>
+  </data>
+  <data name="Gvs_Back_Dor_Swth_Opn_Fb" xml:space="preserve">
+    <value>GVS后门开关反馈</value>
+  </data>
+  <data name="Gvs_Carr_Ety_Pres_Fb" xml:space="preserve">
+    <value>GVS小车空位检测反馈</value>
+  </data>
+  <data name="Gvs_Carr_Butt_Pres_Fb" xml:space="preserve">
+    <value>GVS小车按钮反馈</value>
+  </data>
+  <data name="Gvs_Carr_Inplace_Pres_Fb" xml:space="preserve">
+    <value>GVS小车到位反馈</value>
+  </data>
+  <data name="Gvs_Carr_Conv_Stoping_Sen_Fb" xml:space="preserve">
+    <value>GVS小车输送停止传感器反馈</value>
+  </data>
+  <data name="Gvs_Carr_Exit_Pres_Fb" xml:space="preserve">
+    <value>GVS小车出口检测反馈</value>
+  </data>
+  <data name="Gvs_Carr_Stoper_Dwn_Fb" xml:space="preserve">
+    <value>GVS小车停止器下降反馈</value>
+  </data>
+  <data name="Gvs_Carr_Stoper_Up_Fb" xml:space="preserve">
+    <value>GVS小车停止器上升反馈</value>
+  </data>
+  <data name="Spare_X30" xml:space="preserve">
+    <value>备用X30</value>
+  </data>
+  <data name="Spare_X31" xml:space="preserve">
+    <value>备用X31</value>
+  </data>
+  <data name="Spare_X32" xml:space="preserve">
+    <value>备用X32</value>
+  </data>
+  <data name="Laser_Head_Error" xml:space="preserve">
+    <value>激光头错误</value>
+  </data>
+  <data name="Laser_Head_Warning" xml:space="preserve">
+    <value>激光头警告</value>
+  </data>
+  <data name="Laser_Head_Marking_Completed" xml:space="preserve">
+    <value>激光头打标完成</value>
+  </data>
+  <data name="Machine_Lamp_ON" xml:space="preserve">
+    <value>机器灯开启</value>
+  </data>
+  <data name="Spare_X37" xml:space="preserve">
+    <value>备用X37</value>
+  </data>
+  <data name="Spare_X38" xml:space="preserve">
+    <value>备用X38</value>
+  </data>
+  <data name="Spare_X39" xml:space="preserve">
+    <value>备用X39</value>
+  </data>
+  <data name="Spare_X40" xml:space="preserve">
+    <value>备用X40</value>
+  </data>
+  <data name="Spare_X41" xml:space="preserve">
+    <value>备用X41</value>
+  </data>
+  <data name="Back_E_Stop_Fb" xml:space="preserve">
+    <value>后急停反馈</value>
+  </data>
+  <data name="Surge_Ars_Fb" xml:space="preserve">
+    <value>浪涌保护反馈</value>
+  </data>
+  <data name="Spare_X44" xml:space="preserve">
+    <value>备用X44</value>
+  </data>
+  <data name="Spare_X45" xml:space="preserve">
+    <value>备用X45</value>
+  </data>
+  <data name="Spare_X46" xml:space="preserve">
+    <value>备用X46</value>
+  </data>
+  <data name="Spare_X47" xml:space="preserve">
+    <value>备用X47</value>
+  </data>
+  <data name="Spare_X48" xml:space="preserve">
+    <value>备用X48</value>
+  </data>
+  <data name="Frs_Cyc_Strt_Lmp_On" xml:space="preserve">
+    <value>前循环启动灯</value>
+  </data>
+  <data name="Frs_Cyc_STOP_Lmp_On" xml:space="preserve">
+    <value>前循环停止灯</value>
+  </data>
+  <data name="Frs_Cyc_Rst_Lmp_On" xml:space="preserve">
+    <value>前循环复位灯</value>
+  </data>
+  <data name="Door_Open_Lmp_On" xml:space="preserve">
+    <value>开门灯</value>
+  </data>
+  <data name="Tower_Lamp_Red" xml:space="preserve">
+    <value>塔灯红色</value>
+  </data>
+  <data name="Tower_Lamp_Yellow" xml:space="preserve">
+    <value>塔灯黄色</value>
+  </data>
+  <data name="Tower_Lamp_Green" xml:space="preserve">
+    <value>塔灯绿色</value>
+  </data>
+  <data name="Tower_Lamp_Buzzer" xml:space="preserve">
+    <value>塔灯蜂鸣器</value>
+  </data>
+  <data name="Door_Open_Command" xml:space="preserve">
+    <value>开门指令</value>
+  </data>
+  <data name="Bar_Light_On_Command" xml:space="preserve">
+    <value>条形灯开启指令</value>
+  </data>
+  <data name="Spare_Y10" xml:space="preserve">
+    <value>备用Y10</value>
+  </data>
+  <data name="Spare_Y11" xml:space="preserve">
+    <value>备用Y11</value>
+  </data>
+  <data name="Carr_Conv_Rdy_To_Rece_Ety_Side" xml:space="preserve">
+    <value>小车输送准备接收空车侧</value>
+  </data>
+  <data name="Carr_Conv_Rdy_To_Send_Exit_Side" xml:space="preserve">
+    <value>小车输送准备发送出口侧</value>
+  </data>
+  <data name="Laser_Trigger_Input" xml:space="preserve">
+    <value>激光触发输入</value>
+  </data>
+  <data name="Laser_Error_reset" xml:space="preserve">
+    <value>激光错误复位</value>
+  </data>
+  <data name="LMM_Machine_Lamp_ON" xml:space="preserve">
+    <value>LMM机器灯开启</value>
+  </data>
+  <data name="GVS_Machine_Lamp_ON" xml:space="preserve">
+    <value>GVS机器灯开启</value>
+  </data>
+  <data name="Spare_Y18" xml:space="preserve">
+    <value>备用Y18</value>
+  </data>
+  <data name="Spare_Y19" xml:space="preserve">
+    <value>备用Y19</value>
+  </data>
+  <data name="Spare_Y20" xml:space="preserve">
+    <value>备用Y20</value>
+  </data>
+  <data name="Spare_Y21" xml:space="preserve">
+    <value>备用Y21</value>
+  </data>
+  <data name="Spare_Y22" xml:space="preserve">
+    <value>备用Y22</value>
+  </data>
+  <data name="Spare_Y23" xml:space="preserve">
+    <value>备用Y23</value>
+  </data>
+  <data name="Spare_Y24" xml:space="preserve">
+    <value>备用Y24</value>
+  </data>
+  <data name="Spare_Y25" xml:space="preserve">
+    <value>备用Y25</value>
+  </data>
+  <data name="Spare_Y26" xml:space="preserve">
+    <value>备用Y26</value>
+  </data>
+  <data name="Spare_Y27" xml:space="preserve">
+    <value>备用Y27</value>
+  </data>
+  <data name="Spare_Y28" xml:space="preserve">
+    <value>备用Y28</value>
+  </data>
+  <data name="Spare_Y29" xml:space="preserve">
+    <value>备用Y29</value>
+  </data>
+  <data name="Spare_Y30" xml:space="preserve">
+    <value>备用Y30</value>
+  </data>
+  <data name="Spare_Y31" xml:space="preserve">
+    <value>备用Y31</value>
+  </data>
+  <data name="Spare_Y32" xml:space="preserve">
+    <value>备用Y32</value>
+  </data>
+  <data name="Spare_Y33" xml:space="preserve">
+    <value>备用Y33</value>
+  </data>
+  <data name="Spare_Y34" xml:space="preserve">
+    <value>备用Y34</value>
+  </data>
+  <data name="Spare_Y35" xml:space="preserve">
+    <value>备用Y35</value>
+  </data>
+  <data name="Spare_Y36" xml:space="preserve">
+    <value>备用Y36</value>
+  </data>
+  <data name="Spare_Y37" xml:space="preserve">
+    <value>备用Y37</value>
+  </data>
+  <data name="Spare_Y38" xml:space="preserve">
+    <value>备用Y38</value>
+  </data>
+  <data name="Spare_Y39" xml:space="preserve">
+    <value>备用Y39</value>
+  </data>
+  <data name="Spare_Y40" xml:space="preserve">
+    <value>备用Y40</value>
+  </data>
+  <data name="Spare_Y41" xml:space="preserve">
+    <value>备用Y41</value>
+  </data>
+  <data name="Spare_Y42" xml:space="preserve">
+    <value>备用Y42</value>
+  </data>
+  <data name="Spare_Y43" xml:space="preserve">
+    <value>备用Y43</value>
+  </data>
+  <data name="Spare_Y44" xml:space="preserve">
+    <value>备用Y44</value>
+  </data>
+  <data name="Spare_Y45" xml:space="preserve">
+    <value>备用Y45</value>
+  </data>
+  <data name="Spare_Y46" xml:space="preserve">
+    <value>备用Y46</value>
+  </data>
+  <data name="Spare_Y47" xml:space="preserve">
+    <value>备用Y47</value>
+  </data>
 </root>
