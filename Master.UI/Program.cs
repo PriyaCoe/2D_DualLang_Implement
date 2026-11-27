@@ -16,7 +16,7 @@ namespace Master.UI
         [STAThread]
         static void Main()
         {
-            bool isNewInstance;
+            bool isNewInstance; //cmd
            
             using (Mutex mutex = new Mutex(true, "MyUniqueAppMutexName1", out isNewInstance))
             {
