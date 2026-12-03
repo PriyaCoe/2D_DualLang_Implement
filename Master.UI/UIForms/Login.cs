@@ -226,7 +226,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Please Enter valid Password", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter valid Password", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterValidPassword"),
+                        Localization.LocalizationProvider.GetString("Login"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     txtpass.Focus();
                     return;
                 }
@@ -244,7 +249,12 @@ namespace Master.UI
 
                 if (UIGlobalVariable.currentLoginMode == string.Empty)
                 {
-                    MessageBox.Show("Please Select Mode", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Select Mode", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseSelectMode"),
+                        Localization.LocalizationProvider.GetString("Login"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     cmbmodes.Focus();
                     return;
                 }
@@ -253,13 +263,23 @@ namespace Master.UI
                 {
                     if (UIGlobalVariable.currentUserName == string.Empty)
                     {
-                        MessageBox.Show("Please Enter User Name", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter User Name", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterUserName"),
+                            Localization.LocalizationProvider.GetString("Login"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         txtusername.Focus();
                         return;
                     }
                     else if (UIGlobalVariable.currentPassword == string.Empty)
                     {
-                        MessageBox.Show("Please Enter Password", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Password", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterPassword"),
+                            Localization.LocalizationProvider.GetString("Login"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         txtpass.Focus();
                         return;
                     }
@@ -290,20 +310,40 @@ namespace Master.UI
                                 var CH = ConfigGlobalClass.ComObj.Init_BoardFunc();
                                 if ((!CH.isSuccess) && (CH.MethodCode == 1))
                                 {
-                                    MessageBox.Show("Driver Version Mismatch.....!");
+                                    //MessageBox.Show("Driver Version Mismatch.....!");
+                                    MessageBox.Show(
+                                        Localization.LocalizationProvider.GetString("DriverVersionMismatch"),
+                                        Localization.LocalizationProvider.GetString("Warning"),
+                                        MessageBoxButtons.OK,
+                                        MessageBoxIcon.Warning);
                                     //Declare your Global Variable true or false based on your Requirment
                                 }
                                 else if ((!CH.isSuccess) && (CH.MethodCode == 2))
                                 {
-                                    MessageBox.Show("FAiled to Read Available Device .....!");
+                                    // MessageBox.Show("FAiled to Read Available Device .....!");
+                                    MessageBox.Show(
+                                         Localization.LocalizationProvider.GetString("FailedToReadAvailableDevice"),
+                                         Localization.LocalizationProvider.GetString("Warning"),
+                                         MessageBoxButtons.OK,
+                                         MessageBoxIcon.Warning);
                                 }
                                 else if ((!CH.isSuccess) && (CH.MethodCode == 3))
                                 {
-                                    MessageBox.Show("Error!Failed To Open Control Board.....!");
+                                    //MessageBox.Show("Error!Failed To Open Control Board.....!");
+                                    MessageBox.Show(
+                                        Localization.LocalizationProvider.GetString("FailedToOpenControlBoard"),
+                                        Localization.LocalizationProvider.GetString("Error"),
+                                        MessageBoxButtons.OK,
+                                        MessageBoxIcon.Error);
                                 }
                                 else
                                 {
-                                    MessageBox.Show("Control Board Connected Successfully......!");
+                                    //MessageBox.Show("Control Board Connected Successfully......!");
+                                    MessageBox.Show(
+                                        Localization.LocalizationProvider.GetString("ControlBoardConnectedSuccessfully"),
+                                        Localization.LocalizationProvider.GetString("Information"),
+                                        MessageBoxButtons.OK,
+                                        MessageBoxIcon.Information);
                                     GlobalClass.g_CardInitSucc = true;
                                 }
 
@@ -362,7 +402,12 @@ namespace Master.UI
                         }
                         else
                         {
-                            MessageBox.Show("Invalid Login credentials", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            //MessageBox.Show("Invalid Login credentials", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("InvalidLoginCredentials"),
+                                Localization.LocalizationProvider.GetString("Login"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
                             //if (!cmbmodes.Items.Contains(placeholder))
                             //    cmbmodes.Items.Insert(0, placeholder);
                             cmbmodes.SelectedItem = placeholder;
@@ -378,7 +423,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("select the mode", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("select the mode", "Login", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SelectTheMode"),
+                        Localization.LocalizationProvider.GetString("Login"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                 }
             }
         }

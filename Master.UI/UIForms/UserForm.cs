@@ -113,6 +113,11 @@ namespace Master.UIForms
                 SaveUserToCSV(txtUserName.Text.Trim(), txtPassword.Text.Trim(), cmbDepartment.SelectedItem.ToString());
                 LoadUsersFromCSV();
                 MessageBox.Show("New User added successfully", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show(
+                //    Localization.LocalizationProvider.GetString("NewUserAddedSuccessfully"),
+                //    Localization.LocalizationProvider.GetString("Info"),
+                //    MessageBoxButtons.OK,
+                //    MessageBoxIcon.Information);
                 return;
             }
             else

@@ -9,6 +9,7 @@ using System.IO;
 using System.Text;
 using System.Windows.Forms;
 using System.Xml;
+using Master.UI.Localization;
 
 namespace Master.Configuration
 {
@@ -173,7 +174,15 @@ namespace Master.Configuration
 
                 if (AlarmInfoTempList.Count < ((int)ECode.TotalAlarm))
                 {
-                    MessageBox.Show("AlarmInfo The number of file alarm message definitions is insufficient.", "hint", MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, MessageBoxOptions.ServiceNotification);
+                    //MessageBox.Show("AlarmInfo The number of file alarm message definitions is insufficient.", "hint", MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, MessageBoxOptions.ServiceNotification);
+                    MessageBox.Show(
+                         LocalizationProvider.GetString("AlarmDefinitionInsufficient"),
+                         LocalizationProvider.GetString("Hint"),
+                         MessageBoxButtons.OK,
+                         MessageBoxIcon.Information,
+                         MessageBoxDefaultButton.Button1,
+                         MessageBoxOptions.ServiceNotification);
+
                     return false;
                 }
                 else
@@ -208,7 +217,14 @@ namespace Master.Configuration
                     //}
                     if (GlobalClass.g_lstAlarmInfo.Count < ((int)ECode.TotalAlarm))
                     {
-                        MessageBox.Show("AlarmInfoThe number of valid definitions of file alarm information is insufficient and missing：\n" + sLackMsg, "hint", MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, MessageBoxOptions.ServiceNotification);
+                        //MessageBox.Show("AlarmInfoThe number of valid definitions of file alarm information is insufficient and missing：\n" + sLackMsg, "hint", MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, MessageBoxOptions.ServiceNotification);
+                        MessageBox.Show(
+                            LocalizationProvider.GetString("AlarmDefinitionMissing") + "\n" + sLackMsg,
+                            LocalizationProvider.GetString("Hint"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information,
+                            MessageBoxDefaultButton.Button1,
+                            MessageBoxOptions.ServiceNotification);
                         return false;
                     }
                 }
@@ -217,7 +233,14 @@ namespace Master.Configuration
             }
             catch (Exception e)
             {
-                MessageBox.Show("LoadAlarmCode()\r\nReport an error:" + e.Message + "\n\r\nPlease reopen the software", "hint", MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, MessageBoxOptions.ServiceNotification);
+                //MessageBox.Show("LoadAlarmCode()\r\nReport an error:" + e.Message + "\n\r\nPlease reopen the software", "hint", MessageBoxButtons.OK, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, MessageBoxOptions.ServiceNotification);
+                MessageBox.Show(
+                     LocalizationProvider.GetString("LoadAlarmCodeError") + "\n" + e.Message,
+                     LocalizationProvider.GetString("Hint"),
+                     MessageBoxButtons.OK,
+                     MessageBoxIcon.Information,
+                     MessageBoxDefaultButton.Button1,
+                     MessageBoxOptions.ServiceNotification);
                 return false;
             }
             finally
@@ -244,14 +267,18 @@ namespace Master.Configuration
 
                 if (InputPortCfg == 0 || OutputPortCfg == 0)
                 {
-                    MessageBox.Show("Input or Output Port not Configured!!!");
+                    //MessageBox.Show("Input or Output Port not Configured!!!");
+                    MessageBox.Show(
+                         LocalizationProvider.GetString("InputOutputPortNotConfigured"));
                 }
                 //GlobalVariable.LoadAxes();
             }
             catch (Exception ex)
             {
                 Logger.WriteLog(Logger.LogType.Error, "GlobalVariable", "", ex.Message, ex.ToString());
-                MessageBox.Show("Error: GlobalVariable_LoadMachineDetails()");
+                //MessageBox.Show("Error: GlobalVariable_LoadMachineDetails()");
+                MessageBox.Show(
+                     LocalizationProvider.GetString("GlobalVariableLoadMachineDetailsError"));
             }
         }
 

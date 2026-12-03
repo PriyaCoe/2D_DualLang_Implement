@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Master.UI.Localization;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.IO;
@@ -47,7 +48,12 @@ namespace Master.SharedUtilities
 
             if (!System.IO.File.Exists(xmlFilePath))
             {
-                MessageBox.Show("XML file not found.");
+                //MessageBox.Show("XML file not found.");
+                MessageBox.Show(
+                LocalizationProvider.GetString("XmlFileNotFound"),
+                LocalizationProvider.GetString("Error"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
                 return false;
             }
 

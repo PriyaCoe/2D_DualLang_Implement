@@ -4,6 +4,7 @@ using CylinderHelperLib; // for Cylinder Class
 using ExceptionLib; // for Logging Error
 using Master;
 using Master.SharedUtilities;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -31,7 +32,12 @@ namespace Master.Configuration
                 var cylindersXml = doc.Descendants("Cylinder").ToList();
                 if (cylindersXml.Count != Enum.GetNames(typeof(Cylinders)).Length)
                 {
-                    MessageBox.Show("Total Number of Cylinders in XML does not match Cylinders enum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("Total Number of Cylinders in XML does not match Cylinders enum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("CylinderCountMismatch"),
+                        LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                     return;
                 }
 
@@ -132,7 +138,12 @@ namespace Master.Configuration
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Cylinder_Config_Error: " + ex.Message, "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show("Cylinder_Config_Error: " + ex.Message, "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("CylinderConfigError") + " " + ex.Message,
+                    LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
                 Logger.WriteLog(Logger.LogType.Error, "Cylinder_Config", "CylinderConfig", ex.Message, ex.StackTrace);
                 //throw;
             }

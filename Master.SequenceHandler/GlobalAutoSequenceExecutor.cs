@@ -14,6 +14,7 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Master.UI.Localization;
 
 namespace Master.SequenceHandler
 {
@@ -46,16 +47,25 @@ namespace Master.SequenceHandler
         {
             if (GlobalClass.g_lstAlarmInfo.Any(a => a.alarmHappen))
             {
-            
-                MessageBox.Show("Machine in Alarm State. Clear Alarms then Start the Sequence", " Unable to start Auto sequence ! ", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
+                //MessageBox.Show("Machine in Alarm State. Clear Alarms then Start the Sequence", " Unable to start Auto sequence ! ", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("MachineInAlarmState"),
+                    LocalizationProvider.GetString("UnableToStartAutoSequence"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
 
                 return;
             }
 
             if (!GlobalClass.b_gHomingDone)
             {
-                MessageBox.Show(" Make sure homing is done properly ", " Unable to start Auto sequence ! ", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show(" Make sure homing is done properly ", " Unable to start Auto sequence ! ", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("EnsureHomingCompleted"),
+                    LocalizationProvider.GetString("UnableToStartAutoSequence"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
 
                 return;
             }
@@ -66,7 +76,14 @@ namespace Master.SequenceHandler
 
                 Application.OpenForms[0].Invoke((MethodInvoker)delegate
                 {
-                    resumeResult = MessageBox.Show($"Do you want to resume the auto sequence process in {GlobalClass.g_bMachineMode.ToString()} mode.", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                    //resumeResult = MessageBox.Show($"Do you want to resume the auto sequence process in {GlobalClass.g_bMachineMode.ToString()} mode.", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                    resumeResult = MessageBox.Show(
+                                    string.Format(
+                                        LocalizationProvider.GetString("ResumeAutoSequenceConfirmation"),
+                                        GlobalClass.g_bMachineMode.ToString()),
+                                    LocalizationProvider.GetString("Confirmation"),
+                                    MessageBoxButtons.YesNo,
+                                    MessageBoxIcon.Information);
                 });
 
                 if (resumeResult == DialogResult.No)
@@ -81,7 +98,12 @@ namespace Master.SequenceHandler
 
             if (bautoseq_running)
             {
-                MessageBox.Show("Sequence is already running", " Unable to start Auto sequence ! ", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show("Sequence is already running", " Unable to start Auto sequence ! ", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("SequenceAlreadyRunning"),
+                    LocalizationProvider.GetString("UnableToStartAutoSequence"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
 
                 return;
             }
@@ -90,7 +112,12 @@ namespace Master.SequenceHandler
 
             Application.OpenForms[0].Invoke((MethodInvoker)delegate
             {
-                startResult = MessageBox.Show($"Do you want to start the auto sequence process in {GlobalClass.g_bMachineMode.ToString()} mode.", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                //startResult = MessageBox.Show($"Do you want to start the auto sequence process in {GlobalClass.g_bMachineMode.ToString()} mode.", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                startResult = MessageBox.Show( string.Format(LocalizationProvider.GetString("StartAutoSequenceConfirmation"),
+                                    GlobalClass.g_bMachineMode.ToString()),
+                                    LocalizationProvider.GetString("Confirmation"),
+                                    MessageBoxButtons.YesNo,
+                                    MessageBoxIcon.Information);
             });
 
             if (startResult == DialogResult.No)
@@ -195,14 +222,25 @@ namespace Master.SequenceHandler
             await HomingSequence.StartHomingSequence();
             if (GlobalClass.g_HomingStopped || !HomingSequence.bConveyorDone)
             {
-                MessageBox.Show("Homing Process Stopped", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("Homing Process Stopped", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("HomingProcessStopped"),
+                    LocalizationProvider.GetString("Info"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
                 return;
             }
 
             bhomeseq_running = false;
             GlobalClass.b_gHomingDone = true;
-            MessageBox.Show("Homing Process Completed", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
-            
+            //MessageBox.Show("Homing Process Completed", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(
+                LocalizationProvider.GetString("HomingProcessCompleted"),
+                LocalizationProvider.GetString("Info"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
+
             WorkingConveyor1.iWorkingConStep = 5;
             WorkingConveyor2.iWorkingConStep = 0;
             GlobalClass.current_MCStatus = MachineStatus.Idle;

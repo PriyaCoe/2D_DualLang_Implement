@@ -3,6 +3,7 @@ using ExceptionLib;
 using HelperClassLib;
 using Master.SharedUtilities;
 using Master.UI.Library;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
@@ -40,7 +41,9 @@ namespace Master.AlarmHandler
 
                     if (!File.Exists(filePath))
                     {
-                        MessageBox.Show($"Alarm file not found:\n{filePath}");
+                        //MessageBox.Show($"Alarm file not found:\n{filePath}");
+                        MessageBox.Show(LocalizationProvider.GetString("AlarmFileNotFound") + "\n" + filePath);
+
                         return false;
                     }
 
@@ -112,11 +115,18 @@ namespace Master.AlarmHandler
 
                 if (AlarmInfoTempList.Count < ((int)ECode.TotalAlarm))
                 {
+                    //MessageBox.Show(
+                    //    $"Alarm definitions insufficient.\n\n" +
+                    //    $"Loaded : {AlarmInfoTempList.Count}\n" +
+                    //    $"Expected : {(int)ECode.TotalAlarm}",
+                    //    "Hint",
+                    //    MessageBoxButtons.OK,
+                    //    MessageBoxIcon.Information);
                     MessageBox.Show(
-                        $"Alarm definitions insufficient.\n\n" +
-                        $"Loaded : {AlarmInfoTempList.Count}\n" +
-                        $"Expected : {(int)ECode.TotalAlarm}",
-                        "Hint",
+                        LocalizationProvider.GetString("AlarmDefinitionsInsufficient") + "\n\n" +
+                        LocalizationProvider.GetString("Loaded") + " : " + AlarmInfoTempList.Count + "\n" +
+                        LocalizationProvider.GetString("Expected") + " : " + ((int)ECode.TotalAlarm),
+                        LocalizationProvider.GetString("Hint"),
                         MessageBoxButtons.OK,
                         MessageBoxIcon.Information);
 
@@ -156,9 +166,14 @@ namespace Master.AlarmHandler
             
                 if (GlobalClass.g_lstAlarmInfo.Count < ((int)ECode.TotalAlarm))
                 {
+                    //MessageBox.Show(
+                    //    "Missing alarm definitions:\n\n" + sLackMsg,
+                    //    "Hint",
+                    //    MessageBoxButtons.OK,
+                    //    MessageBoxIcon.Information);
                     MessageBox.Show(
-                        "Missing alarm definitions:\n\n" + sLackMsg,
-                        "Hint",
+                        LocalizationProvider.GetString("MissingAlarmDefinitions") + "\n\n" + sLackMsg,
+                        LocalizationProvider.GetString("Hint"),
                         MessageBoxButtons.OK,
                         MessageBoxIcon.Information);
 
@@ -177,9 +192,14 @@ namespace Master.AlarmHandler
             }
             catch (Exception ex)
             {
+                //MessageBox.Show(
+                //    "LoadAlarmCode Error:\n\n" + ex.Message,
+                //    "Hint",
+                //    MessageBoxButtons.OK,
+                //    MessageBoxIcon.Error);
                 MessageBox.Show(
-                    "LoadAlarmCode Error:\n\n" + ex.Message,
-                    "Hint",
+                    LocalizationProvider.GetString("LoadAlarmCodeError") + "\n\n" + ex.Message,
+                    LocalizationProvider.GetString("Hint"),
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
 

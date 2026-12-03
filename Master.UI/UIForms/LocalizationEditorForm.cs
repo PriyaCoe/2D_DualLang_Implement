@@ -5,10 +5,12 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Resources;
 using System.Text;
+using System.Threading;
 using System.Windows.Forms;
 using System.Xml;
 using System.Xml.Linq;
@@ -383,14 +385,22 @@ namespace Master.UI.UIForms
             BtnLoadStrings_Click(null, null); // reload grid
         }
 
+
         private void BtnLoadStrings_Click(object sender, EventArgs e)
         {
             try
             {
                 if (!File.Exists(resxFilePath) || !File.Exists(resxChineseFilePath))
                 {
-                    MessageBox.Show("Resx files not found at:\n" + resxFilePath + "\n" + resxChineseFilePath, 
-                        "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Resx files not found at:\n" + resxFilePath + "\n" + resxChineseFilePath,
+                    //    "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("ResxFilesNotFoundAt") +
+                        "\n" + resxFilePath +
+                        "\n" + resxChineseFilePath,
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
 
@@ -398,13 +408,24 @@ namespace Master.UI.UIForms
                 LoadStringsFromResx();
                 RefreshDataGrid();
 
-                MessageBox.Show("Strings loaded successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("Strings loaded successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("StringsLoadedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error loading strings: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show("Error loading strings: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("ErrorLoadingStrings") + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
+
 
         //private void LoadStringsFromResx()
         //{
@@ -566,11 +587,16 @@ namespace Master.UI.UIForms
         {
             try
             {
+                //if (DialogResult.Yes != MessageBox.Show(
+                //    "Are you sure you want to save all changes to the Resx files?",
+                //    "Confirm Save",
+                //    MessageBoxButtons.YesNo,
+                //    MessageBoxIcon.Question))
                 if (DialogResult.Yes != MessageBox.Show(
-                    "Are you sure you want to save all changes to the Resx files?",
-                    "Confirm Save",
-                    MessageBoxButtons.YesNo,
-                    MessageBoxIcon.Question))
+                        Localization.LocalizationProvider.GetString("AreYouSureYouWantToSaveAllChangesToTheResxFiles"),
+                        Localization.LocalizationProvider.GetString("ConfirmSave"),
+                        MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Question))
                 {
                     return;
                 }
@@ -601,15 +627,26 @@ namespace Master.UI.UIForms
                 this.Invalidate();
                 this.Update();
 
-                MessageBox.Show("Changes saved successfully!",
-                    "Success",
+                //MessageBox.Show("Changes saved successfully!",
+                //    "Success",
+                //    MessageBoxButtons.OK,
+                //    MessageBoxIcon.Information);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("ChangesSavedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
+
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error saving changes: " + ex.Message,
-                    "Error",
+                //MessageBox.Show("Error saving changes: " + ex.Message,
+                //    "Error",
+                //    MessageBoxButtons.OK,
+                //    MessageBoxIcon.Error);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("ErrorSavingChanges") + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
@@ -702,8 +739,13 @@ namespace Master.UI.UIForms
 
                     if (localizationItems.Any(x => x.StringKey == newItem.StringKey))
                     {
-                        MessageBox.Show("A string with this key already exists!", "Duplicate Key", 
-                            MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        //MessageBox.Show("A string with this key already exists!", "Duplicate Key", 
+                        //    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("StringWithThisKeyAlreadyExists"),
+                            Localization.LocalizationProvider.GetString("DuplicateKey"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Warning);
                         return;
                     }
 
@@ -720,16 +762,27 @@ namespace Master.UI.UIForms
             var dgvStrings = GetDataGridView();
             if (dgvStrings.SelectedRows.Count == 0)
             {
-                MessageBox.Show("Please select a row to delete.", "No Selection", 
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                //MessageBox.Show("Please select a row to delete.", "No Selection", 
+                //    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PleaseSelectARowToDelete"),
+                    Localization.LocalizationProvider.GetString("NoSelection"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
                 return;
             }
 
+            //if (DialogResult.Yes != MessageBox.Show(
+            //    "Are you sure you want to delete the selected string(s)?",
+            //    "Confirm Delete",
+            //    MessageBoxButtons.YesNo,
+            //    MessageBoxIcon.Question))
             if (DialogResult.Yes != MessageBox.Show(
-                "Are you sure you want to delete the selected string(s)?",
-                "Confirm Delete",
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question))
+                    Localization.LocalizationProvider.GetString("AreYouSureYouWantToDeleteTheSelectedStrings"),
+                    Localization.LocalizationProvider.GetString("ConfirmDelete"),
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question))
             {
                 return;
             }
@@ -746,11 +799,16 @@ namespace Master.UI.UIForms
 
         private void BtnResetChanges_Click(object sender, EventArgs e)
         {
+            //if (DialogResult.Yes != MessageBox.Show(
+            //    "Are you sure you want to discard all unsaved changes?",
+            //    "Confirm Reset",
+            //    MessageBoxButtons.YesNo,
+            //    MessageBoxIcon.Question))
             if (DialogResult.Yes != MessageBox.Show(
-                "Are you sure you want to discard all unsaved changes?",
-                "Confirm Reset",
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question))
+                    Localization.LocalizationProvider.GetString("AreYouSureYouWantToDiscardAllUnsavedChanges"),
+                    Localization.LocalizationProvider.GetString("ConfirmReset"),
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question))
             {
                 return;
             }
@@ -760,8 +818,13 @@ namespace Master.UI.UIForms
             LoadStringsFromResx();
             RefreshDataGrid();
 
-            MessageBox.Show("Changes discarded. Reloaded from file.", "Reset Complete", 
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            //MessageBox.Show("Changes discarded. Reloaded from file.", "Reset Complete", 
+            //    MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(
+                Localization.LocalizationProvider.GetString("ChangesDiscardedReloadedFromFile"),
+                Localization.LocalizationProvider.GetString("ResetComplete"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
         }
 
         private void DgvStrings_CellEndEdit(object sender, DataGridViewCellEventArgs e)
@@ -847,9 +910,14 @@ namespace Master.UI.UIForms
 
             if (isModified)
             {
+                //var result = MessageBox.Show(
+                //    "You have unsaved changes. Do you want to save before closing?",
+                //    "Unsaved Changes",
+                //    MessageBoxButtons.YesNoCancel,
+                //    MessageBoxIcon.Question);
                 var result = MessageBox.Show(
-                    "You have unsaved changes. Do you want to save before closing?",
-                    "Unsaved Changes",
+                    Localization.LocalizationProvider.GetString("YouHaveUnsavedChangesDoYouWantToSaveBeforeClosing"),
+                    Localization.LocalizationProvider.GetString("UnsavedChanges"),
                     MessageBoxButtons.YesNoCancel,
                     MessageBoxIcon.Question);
 
@@ -949,7 +1017,12 @@ namespace Master.UI.UIForms
             {
                 if (string.IsNullOrWhiteSpace(txtKey.Text))
                 {
-                    MessageBox.Show("String Key is required.", "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("String Key is required.", "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("StringKeyIsRequired"),
+                        Localization.LocalizationProvider.GetString("Validation"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                     this.DialogResult = DialogResult.None; // Prevent dialog from closing
                     return;
                 }

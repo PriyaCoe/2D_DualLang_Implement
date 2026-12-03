@@ -347,10 +347,20 @@ namespace Master.UI
             string newAxisData = NormalizeXml(AxisxmlData);
             if (UIGlobalVariable.oldAxisData == newAxisData)
             {
-                MessageBox.Show("No data modified !");
+                //MessageBox.Show("No data modified !");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("NoDataModified"),
+                    Localization.LocalizationProvider.GetString("Information"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 return;
             }
-            DialogResult result = MessageBox.Show("Do you want to save the Data", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            //DialogResult result = MessageBox.Show("Do you want to save the Data", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            DialogResult result = MessageBox.Show(
+                Localization.LocalizationProvider.GetString("DoYouWantToSaveTheData"),
+                Localization.LocalizationProvider.GetString("Confirmation"),
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question);
             if (result == DialogResult.Yes)
             {
                 XML.SaveGridToXml(Axis_Settings, UIGlobalVariable.Axis_Parameter_Setting_Path, "Axis_Parameters");
@@ -362,7 +372,12 @@ namespace Master.UI
                 newAxisDatadt = UIHelper.XmlStringToDataTable(newAxisData);
                 UIHelper.LogCsvChanges(AxisData, newAxisDatadt, UIGlobalVariable.Current_Login_User, UIGlobalVariable.Current_Login_Mode, Path.GetFileName(UIGlobalVariable.Axis_Parameter_Setting_Path), UIGlobalVariable.Teach_filepath + "Recipe_Edit_Log.csv");
                 AxisData = newAxisDatadt;
-                MessageBox.Show("Axis Parameters  Saved Successfully !");
+                //MessageBox.Show("Axis Parameters  Saved Successfully !");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("AxisParametersSavedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 btnSave.Enabled = false;
             }
 
@@ -428,7 +443,13 @@ namespace Master.UI
 
             if (cmbShift.SelectedIndex == -1 || !dtpStartTime.Checked || !dtpEndTime.Checked)
             {
-                MessageBox.Show("please fill the data");
+                //MessageBox.Show("please fill the data");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PleaseFillTheData"),
+                    Localization.LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
             }
             cmbShift.Enabled = true;
             dtpEndTime.Enabled = true;
@@ -439,7 +460,12 @@ namespace Master.UI
         {
             if (cmbShift.SelectedIndex == -1 || !dtpStartTime.Checked || !dtpEndTime.Checked)
             {
-                MessageBox.Show("please fill the data");
+                //MessageBox.Show("please fill the data");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PleaseFillTheData"),
+                    Localization.LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
             }
             var shift = cmbShift.SelectedItem.ToString();
 
@@ -544,16 +570,29 @@ namespace Master.UI
                     // Stop the Sequence
                     GlobalAutoSequenceExecutor.Stop();
 
+                    //var result = MessageBox.Show(
+                    //    $"Sequence stopped.\nYou need to start again for selected mode: {selectedMode}.\n\nDo you want to continue?",
+                    //    "Confirm Mode Change", MessageBoxButtons.YesNo, MessageBoxIcon.Warning
                     var result = MessageBox.Show(
-                        $"Sequence stopped.\nYou need to start again for selected mode: {selectedMode}.\n\nDo you want to continue?",
-                        "Confirm Mode Change", MessageBoxButtons.YesNo, MessageBoxIcon.Warning
-                    );
+                        string.Format(
+                            Localization.LocalizationProvider.GetString("SequenceStoppedNeedToStartAgainForSelectedMode"),
+                            selectedMode),
+                        Localization.LocalizationProvider.GetString("ConfirmModeChange"),
+                        MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Warning);
 
                     if (result == DialogResult.Yes)
                     {
                         GlobalClass.g_bMachineMode = selectedMode;
-                        MessageBox.Show($"Mode changed to {selectedMode}. Please start the sequence again.",
-                                        "Mode Changed", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show($"Mode changed to {selectedMode}. Please start the sequence again.",
+                        //                "Mode Changed", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            string.Format(
+                                Localization.LocalizationProvider.GetString("ModeChangedPleaseStartTheSequenceAgain"),
+                                selectedMode),
+                            Localization.LocalizationProvider.GetString("ModeChanged"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                     else
                     {
@@ -602,7 +641,12 @@ namespace Master.UI
                 //    ConfigGlobalClass.DIDO.WriteOPS(false, (int)EOutput.Safety_Bypas_Sig_GVS); 
                 //}
 
-                MessageBox.Show("Device Settings Saved Successfully !");
+                //MessageBox.Show("Device Settings Saved Successfully !");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("DeviceSettingsSavedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 //Added 2307
 
                 Logger.WriteLog(Logger.LogType.Info, "Settings",
@@ -664,8 +708,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
+                //MessageBox.Show("Failed to load settings.\n" + ex.Message);
                 MessageBox.Show(
-                    "Failed to load settings.\n" + ex.Message);
+                    Localization.LocalizationProvider.GetString("FailedToLoadSettings") + "\n" + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -777,7 +825,12 @@ namespace Master.UI
             if (XML.SaveGridToXml(AE_LIMITS, UIGlobalVariable.AE_Limits_Path_Production, "AE_Limits_Production"))
             {
                 SFC_PDCA.PDCA_Data_Prodution = XML.PDCA_DATA_TO_VARAIBLES(UIGlobalVariable.AE_Limits_Path_Production); //**msraj
-                MessageBox.Show("PDCA Parameters fro Production Saved Successfully !");
+                //MessageBox.Show("PDCA Parameters fro Production Saved Successfully !");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PDCAParametersForProductionSavedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
             }
 
         }
@@ -787,7 +840,12 @@ namespace Master.UI
             if (XML.SaveGridToXml(CPK_dataGridView2, UIGlobalVariable.AE_Limits_Path_CPK, "AE_Limits_CPK"))
             {
                 SFC_PDCA.PDCA_Data_CPK = XML.PDCA_DATA_TO_VARAIBLES(UIGlobalVariable.AE_Limits_Path_CPK); //**msraj
-                MessageBox.Show("PDCA Parameters for CPK Saved Successfully !");
+                //MessageBox.Show("PDCA Parameters for CPK Saved Successfully !");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PDCAParametersForCPKSavedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
             }
         }
 
@@ -796,7 +854,12 @@ namespace Master.UI
             if (XML.SaveGridToXml(GRR_dataGridView3, UIGlobalVariable.AE_Limits_Path_GRR, "AE_Limits_GRR"))
             {
                 SFC_PDCA.PDCA_DATA_GRR = XML.PDCA_DATA_TO_VARAIBLES(UIGlobalVariable.AE_Limits_Path_GRR); //**msraj
-                MessageBox.Show("PDCA Parameters for GRR Saved Successfully !");
+                //MessageBox.Show("PDCA Parameters for GRR Saved Successfully !");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PDCAParametersForGRRSavedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
             }
 
         }
@@ -806,7 +869,12 @@ namespace Master.UI
             if (XML.SaveGridToXml(Table_Vision_Settings, UIGlobalVariable.Vision_Setting_Path, "Vision_Settings"))
             {
                 Vision_settings = XML.XML_Data_to_Varaiables_Row(UIGlobalVariable.Vision_Setting_Path);
-                MessageBox.Show("Vision Settings Saved Successfully !");
+                //MessageBox.Show("Vision Settings Saved Successfully !");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("VisionSettingsSavedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Success"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
             }
             button1.Enabled = false;
             Table_Vision_Settings.Enabled = false;
@@ -1084,7 +1152,10 @@ namespace Master.UI
                     row.Cells["InOnOff"].Value = (firstIndex < ConfigGlobalClass.DI.Length && ConfigGlobalClass.DI[firstIndex])
                         ? signal_on
                         : signal_off;
-                    row.Cells["InputName"].Value = LANG.TL_MessageBox(UIGlobalVariable.lst_Input[firstIndex].BitName);
+                   // row.Cells["InputName"].Value = LANG.TL_MessageBox(UIGlobalVariable.lst_Input[firstIndex].BitName);
+                    //cmd
+                     row.Cells["InputName"].Value = Localization.LocalizationProvider.GetString(UIGlobalVariable.lst_Input[firstIndex].BitName);
+
                 }
                 #endregion
                 timer1.Start();
@@ -1121,8 +1192,11 @@ namespace Master.UI
                     int index = DGV_Output1.Rows.Add(dataGridViewRow);
 
                     DGV_Output1.Rows[index].Cells[0].Tag = i + index_start;
-                    DGV_Output1.Rows[index].Cells[1].Value = "abc" + LANG.TL_MessageBox(lst_Output[i].BitName);
-                    //DGV_Output1.Rows[index].Cells[0].ReadOnly = !lstOutputConfig[i].enable;
+                    //cmd
+                    DGV_Output1.Rows[index].Cells[1].Value = Localization.LocalizationProvider.GetString(lst_Output[i].BitName);
+                   
+                    //DGV_Output1.Rows[index].Cells[1].Value = "abc" + LANG.TL_MessageBox(lst_Output[i].BitName);
+                    ////DGV_Output1.Rows[index].Cells[0].ReadOnly = !lstOutputConfig[i].enable;
 
                     if (ConfigGlobalClass.lstOutputConfig[i].enable)
                     {
@@ -1154,7 +1228,10 @@ namespace Master.UI
             for (int i = 0; i < ConfigGlobalClass.DI.Length; i++)
             {
                 DGV_Input1.Rows[i].Cells[0].Value = ConfigGlobalClass.DI[i] ? signal_on : signal_off;
-                DGV_Input1.Rows[i].Cells[1].Value = LANG.TL_MessageBox(UIGlobalVariable.lst_Input[i].BitName);
+                //DGV_Input1.Rows[i].Cells[1].Value = LANG.TL_MessageBox(UIGlobalVariable.lst_Input[i].BitName);
+                //cmd
+                 DGV_Input1.Rows[i].Cells[1].Value = Localization.LocalizationProvider.GetString(UIGlobalVariable.lst_Input[i].BitName);
+
             }
         }
 
@@ -1166,7 +1243,10 @@ namespace Master.UI
             for (int i = 0; i < ConfigGlobalClass.DO.Length; i++)
             {
                 DGV_Output1.Rows[i].Cells[0].Style.BackColor = ConfigGlobalClass.DO[i] ? Color.Lime : Color.LightGray;
-                DGV_Output1.Rows[i].Cells[1].Value = LANG.TL_MessageBox(lst_Output[i].BitName);
+                // DGV_Output1.Rows[i].Cells[1].Value = LANG.TL_MessageBox(lst_Output[i].BitName);
+                //cmd
+                 DGV_Output1.Rows[i].Cells[1].Value = Localization.LocalizationProvider.GetString(lst_Output[i].BitName);
+
             }
         }
 
@@ -1507,7 +1587,12 @@ namespace Master.UI
             txtUrl.Text = ConfigGlobalClass.sfcBaseUrl;
             txtstation.Text = ConfigGlobalClass.sfcStation;
 
-            MessageBox.Show("Details Updated Successfully");
+            //MessageBox.Show("Details Updated Successfully");
+            MessageBox.Show(
+                Localization.LocalizationProvider.GetString("DetailsUpdatedSuccessfully"),
+                Localization.LocalizationProvider.GetString("Success"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
         }
 
         private void btnEditLaser_Click(object sender, EventArgs e)
@@ -1584,7 +1669,12 @@ namespace Master.UI
             gradeUP.Text = ConfigGlobalClass.gradeUP.ToString();
             gradeDwn.Text = ConfigGlobalClass.gradeDwn.ToString();
 
-            MessageBox.Show("Details Updated Successfully");
+            //MessageBox.Show("Details Updated Successfully");
+            MessageBox.Show(
+                Localization.LocalizationProvider.GetString("DetailsUpdatedSuccessfully"),
+                Localization.LocalizationProvider.GetString("Success"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
         }
 
         //Added 2307
@@ -1594,7 +1684,12 @@ namespace Master.UI
 
             if (result)
             {
-                MessageBox.Show("User Added Successfully", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("User Added Successfully", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("UserAddedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Information"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 //  dataGridView1.DataSource = UIHelper.LoadUsers();
             }
         }
@@ -1603,7 +1698,12 @@ namespace Master.UI
         {
             if (UIHelper.UpdateUser(Convert.ToInt32(userIdtxt.Text), txtPassword.Text, cmbUserType.Text))
             {
-                MessageBox.Show("User Updated Successfully", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("User Updated Successfully", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("UserUpdatedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Information"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 //   dataGridView1.DataSource = UIHelper.LoadUsers();
                 txtUserName.Text = "";
                 cmbUserType.SelectedIndex = 0;
@@ -1634,7 +1734,12 @@ namespace Master.UI
 
             if (result)
             {
-                MessageBox.Show("User Deleted Successfully", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("User Deleted Successfully", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("UserDeletedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Information"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 // dataGridView1.DataSource = UIHelper.LoadUsers();
             }
         }
@@ -1649,7 +1754,12 @@ namespace Master.UI
             txtUserName.Enabled = true;
             txtPassword.Enabled = true;
 
-            MessageBox.Show("Data Cleared", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            //MessageBox.Show("Data Cleared", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(
+                Localization.LocalizationProvider.GetString("DataCleared"),
+                Localization.LocalizationProvider.GetString("Information"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
             // dataGridView1.DataSource = UIHelper.LoadUsers();
         }
 
@@ -1662,7 +1772,14 @@ namespace Master.UI
                     if (auth.ShowDialog(this) == DialogResult.OK)
                     {
                         UserInfo currentUser = auth.LoggedInUser;
-                        MessageBox.Show($"Authorized by: {currentUser.UserName}");
+                        //MessageBox.Show($"Authorized by: {currentUser.UserName}");
+                        MessageBox.Show(
+                            string.Format(
+                                Localization.LocalizationProvider.GetString("AuthorizedBy"),
+                                currentUser.UserName),
+                            Localization.LocalizationProvider.GetString("Information"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                         Logger.WriteLog(Logger.LogType.Info, "Settings", "Change Of Settings", $"Manual Laser Trigger Enabled by {currentUser.UserName}", "");
                     }
                     else
@@ -1684,7 +1801,14 @@ namespace Master.UI
                     if (auth.ShowDialog(this) == DialogResult.OK)
                     {
                         UserInfo currentUser = auth.LoggedInUser;
-                        MessageBox.Show($"Authorized by: {currentUser.UserName}");
+                        //MessageBox.Show($"Authorized by: {currentUser.UserName}");
+                        MessageBox.Show(
+                            string.Format(
+                                Localization.LocalizationProvider.GetString("AuthorizedBy"),
+                                currentUser.UserName),
+                            Localization.LocalizationProvider.GetString("Information"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                         Logger.WriteLog(Logger.LogType.Info, "Settings", "Change Of Settings", $"Manual Passing Enabled by {currentUser.UserName}", "");
                     }
                     else
@@ -1859,7 +1983,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message);
+                //MessageBox.Show(ex.Message);
+                MessageBox.Show(
+                    ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -1930,7 +2059,12 @@ namespace Master.UI
             dgvAlarmInfo.ReadOnly = true;
             btnAlarmSave.Enabled = false;
 
-            MessageBox.Show("Saved successfully");
+            //MessageBox.Show("Saved successfully");
+            MessageBox.Show(
+                Localization.LocalizationProvider.GetString("SavedSuccessfully"),
+                Localization.LocalizationProvider.GetString("Success"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
         }
 
         private void SaveAlarmCsv()
@@ -1975,7 +2109,12 @@ namespace Master.UI
             {
                 if (!File.Exists(alarmFilePath))
                 {
-                    MessageBox.Show("Alarm file not found");
+                    //MessageBox.Show("Alarm file not found");
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("AlarmFileNotFound"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
 
@@ -2007,7 +2146,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message);
+                //MessageBox.Show(ex.Message);
+                MessageBox.Show(
+                    ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 

@@ -229,7 +229,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error switching language: " + ex.Message);
+                //MessageBox.Show("Error switching language: " + ex.Message);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("ErrorSwitchingLanguage") + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -428,9 +433,13 @@ namespace Master.UI
             try
             {
                 //Dual Language
-              //  DialogResult dialogResult = MessageBox.Show("Are you Sure Want to Close the Application?", "Confirmation Box", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
-              
-                 DialogResult dialogResult = MessageBox.Show(Localization.LocalizationProvider.GetString("ConfirmCloseMessage"),"Confirmation Box", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+                //  DialogResult dialogResult = MessageBox.Show("Are you Sure Want to Close the Application?", "Confirmation Box", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+
+                DialogResult dialogResult = MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("ConfirmCloseMessage"),
+                    Localization.LocalizationProvider.GetString("ConfirmationBox"),
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Warning);
 
                 if (dialogResult == DialogResult.Yes)
                 {
@@ -444,7 +453,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Application Didn't Close Properly : " + ex);
+                //MessageBox.Show("Application Didn't Close Properly : " + ex);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("ApplicationDidNotCloseProperly") + ex,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -457,7 +471,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Unable to minimise application : " + ex);
+                //MessageBox.Show("Unable to minimise application : " + ex);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("UnableToMinimiseApplication") + ex,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -785,7 +804,13 @@ namespace Master.UI
                 {
                     if (!Directory.Exists(UIGlobalVariable.RunningLogPath))
                     {
-                        MessageBox.Show($"Folder not found :\n {UIGlobalVariable.RunningLogPath}", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show($"Folder not found :\n {UIGlobalVariable.RunningLogPath}", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("FolderNotFound") +
+                            "\n" + UIGlobalVariable.RunningLogPath,
+                            Localization.LocalizationProvider.GetString("Error"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
 
@@ -793,7 +818,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Running Log File Path Is Empty", "", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("Running Log File Path Is Empty", "", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("RunningLogFilePathIsEmpty"),
+                        Localization.LocalizationProvider.GetString("Information"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                 }
             }
             catch (Exception)
@@ -901,17 +931,38 @@ namespace Master.UI
         {
             if (GlobalClass.current_MCStatus == MachineStatus.Homing)
             {
-                MessageBox.Show($"Unable to open {menuName}, as homing is in progress.");
+                //MessageBox.Show($"Unable to open {menuName}, as homing is in progress.");
+                MessageBox.Show(
+                    string.Format(
+                        Localization.LocalizationProvider.GetString("UnableToOpenMenuHomingInProgress"),
+                        menuName),
+                    Localization.LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
                 return false;
             }
             if (GlobalClass.current_MCStatus == MachineStatus.Running)
             {
-                MessageBox.Show($"Unable to open {menuName}, as auto sequence is in progress.");
+                //MessageBox.Show($"Unable to open {menuName}, as auto sequence is in progress.");
+                MessageBox.Show(
+                    string.Format(
+                        Localization.LocalizationProvider.GetString("UnableToOpenMenuAutoSequenceInProgress"),
+                        menuName),
+                    Localization.LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
                 return false;
             }
             if (GlobalClass.current_MCStatus == MachineStatus.Pause)
             {
-                MessageBox.Show($"Unable to open {menuName}, as auto sequence is pause Stop the sequence.");
+                //MessageBox.Show($"Unable to open {menuName}, as auto sequence is pause Stop the sequence.");
+                MessageBox.Show(
+                    string.Format(
+                        Localization.LocalizationProvider.GetString("UnableToOpenMenuAutoSequencePaused"),
+                        menuName),
+                    Localization.LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
                 return false;
             }
 
@@ -929,7 +980,13 @@ namespace Master.UI
 
             {
 
-                MessageBox.Show("Light Control Recipe CSV File Not Found: " + filePath);
+                //MessageBox.Show("Light Control Recipe CSV File Not Found: " + filePath);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("LightControlRecipeCSVFileNotFound") +
+                    filePath,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
 
                 return false;
 

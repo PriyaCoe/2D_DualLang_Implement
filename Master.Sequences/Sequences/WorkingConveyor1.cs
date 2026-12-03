@@ -1,4 +1,10 @@
-﻿using System;
+﻿using ExceptionLib;
+using Master.AlarmHandler;
+using Master.AutoSequences;
+using Master.Configuration;
+using Master.SharedUtilities;
+using Master.UI.Localization;
+using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -8,11 +14,6 @@ using System.Runtime.InteropServices;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ExceptionLib;
-using Master.AlarmHandler;
-using Master.AutoSequences;
-using Master.Configuration;
-using Master.SharedUtilities;
 
 namespace Master.Sequences.Sequences
 {
@@ -593,7 +594,12 @@ namespace Master.Sequences.Sequences
                                                         }
                                                         else
                                                         {
-                                                            DialogResult result = MessageBox.Show("Laser Not Itched Properly:", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                                            //DialogResult result = MessageBox.Show("Laser Not Itched Properly:", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                                            DialogResult result = MessageBox.Show(
+                                                                LocalizationProvider.GetString("LaserNotEtchedProperly"),
+                                                                LocalizationProvider.GetString("Warning"),
+                                                                MessageBoxButtons.OK,
+                                                                MessageBoxIcon.Error);
                                                             if (result == DialogResult.OK)
                                                             {
                                                                 SeqGlobalClass.ErrorClearLaser();
@@ -634,7 +640,12 @@ namespace Master.Sequences.Sequences
                                                         }
                                                         else
                                                         {
-                                                            DialogResult result = MessageBox.Show("Laser Not Itched Properly:", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                                            //DialogResult result = MessageBox.Show("Laser Not Itched Properly:", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                                            DialogResult result = MessageBox.Show(
+                                                                LocalizationProvider.GetString("LaserNotEtchedProperly"),
+                                                                LocalizationProvider.GetString("Warning"),
+                                                                MessageBoxButtons.OK,
+                                                                MessageBoxIcon.Error);
                                                             if (result == DialogResult.OK)
                                                             {
                                                                 SeqGlobalClass.ErrorClearLaser();

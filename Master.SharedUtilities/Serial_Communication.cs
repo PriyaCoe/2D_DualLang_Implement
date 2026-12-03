@@ -1,4 +1,5 @@
 ﻿using ExceptionLib;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -35,8 +36,13 @@ namespace Master.SharedUtilities
             }
             else
             {
-                MessageBox.Show("OPT Communication File is missing...", "OPT Communication", MessageBoxButtons.OK,
-                    MessageBoxIcon.Error);
+                //MessageBox.Show("OPT Communication File is missing...", "OPT Communication", MessageBoxButtons.OK,
+                //    MessageBoxIcon.Error);
+                MessageBox.Show(
+                LocalizationProvider.GetString("OptCommunicationFileMissing"),
+                LocalizationProvider.GetString("OptCommunication"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
             }
 
         }
@@ -239,7 +245,15 @@ namespace Master.SharedUtilities
             {
                 if (!File.Exists(filePath))
                 {
-                    MessageBox.Show(Path.Combine(Environment.CurrentDirectory, "Data", "Communication", "Serial_Details.csv !!! File Missing !!!"));
+                    //MessageBox.Show(Path.Combine(Environment.CurrentDirectory, "Data", "Communication", "Serial_Details.csv !!! File Missing !!!"));
+                    MessageBox.Show(
+                    string.Format(
+                        LocalizationProvider.GetString("FileDataIsEmpty"),
+                        Path.Combine(Environment.CurrentDirectory, "Data", "Communication", "Serial_Details.csv")),
+                    LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
                     return;
                 }
                 var lines = File.ReadAllLines(filePath);
@@ -263,7 +277,14 @@ namespace Master.SharedUtilities
                 }
                 else
                 {
-                    MessageBox.Show(Path.Combine(Environment.CurrentDirectory, "Data", "Communication", "Serial_Details.csv !!! Data is Empty !!!"));
+                    //MessageBox.Show(Path.Combine(Environment.CurrentDirectory, "Data", "Communication", "Serial_Details.csv !!! Data is Empty !!!"));
+                    MessageBox.Show(
+                    string.Format(
+                        LocalizationProvider.GetString("SerialDetailsFileDataEmpty"),
+                        Path.Combine(Environment.CurrentDirectory, "Data", "Communication", "Serial_Details.csv")),
+                    LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
                 }
             }
             catch (Exception ex)

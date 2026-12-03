@@ -1,5 +1,6 @@
 ﻿using ExceptionLib;
 using Master.Configuration;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -34,7 +35,12 @@ namespace Master.UI.Library
             }
             catch (Exception e)
             {
-                MessageBox.Show(this.Name + "List Misatch:" + e.Message + "\n" + e.StackTrace);
+                //MessageBox.Show(this.Name + "List Misatch:" + e.Message + "\n" + e.StackTrace);
+                MessageBox.Show(this.Name + " " +LocalizationProvider.GetString("ListMismatch") + ": " + e.Message + "\n" + e.StackTrace,
+                LocalizationProvider.GetString("Error"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
+
             }
         }
         Image signal_on, signal_off;
@@ -188,17 +194,29 @@ namespace Master.UI.Library
             {
                 if (!Enum.TryParse<EInput>(lst_control[i].input_start, out eInput))
                 {
-                    MessageBox.Show(lst_control[i].Name + "The first input of the control '" + lst_control[i].input_start + "': The system EInput definition does not exist, please check whether there is an input error");
+                    //MessageBox.Show(lst_control[i].Name + "The first input of the control '" + lst_control[i].input_start + "': The system EInput definition does not exist, please check whether there is an input error");
+                    MessageBox.Show(string.Format(LocalizationProvider.GetString("FirstInputDefinitionNotExist"), lst_control[i].Name,lst_control[i].input_start),
+                    LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
                     return false;
                 }
                 if (!Enum.TryParse<EInput>(lst_control[i].input_stop, out eInput2))
                 {
-                    MessageBox.Show(lst_control[i].Name + "The last input of the control '" + lst_control[i].input_stop + "': The system EInput definition does not exist, please check for input errors");
+                    //MessageBox.Show(lst_control[i].Name + "The last input of the control '" + lst_control[i].input_stop + "': The system EInput definition does not exist, please check for input errors");
+                    MessageBox.Show(string.Format(LocalizationProvider.GetString("LastInputDefinitionNotExist"),lst_control[i].Name,lst_control[i].input_stop),
+                    LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
                     return false;
                 }
                 if ((int)eInput2 < (int)eInput)
                 {
-                    MessageBox.Show(lst_control[i].Name + "The last input point of the control cannot be less than the order of the first input point");
+                    //MessageBox.Show(lst_control[i].Name + "The last input point of the control cannot be less than the order of the first input point");
+                    MessageBox.Show(string.Format(LocalizationProvider.GetString("LastInputPointLessThanFirstInputPoint"),lst_control[i].Name),
+                    LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
                     return false;
                 }
             }

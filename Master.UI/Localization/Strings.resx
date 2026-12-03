@@ -304,7 +304,7 @@
     <value>Current Shift</value>
   </data>
   <data name="DriverVersionMismatch" xml:space="preserve">
-    <value>Driver Version Mismatch.....! for Card {0}</value>
+    <value>Driver Version Mismatch.....!</value>
   </data>
   <data name="ErrorFailedToOpenControlBoard" xml:space="preserve">
     <value>Error!Failed To Open Control Board {0} .....!</value>
@@ -1989,8 +1989,8 @@
   <data name="Back_Door_Switch_Open_Fb" xml:space="preserve">
     <value>Back_Door_Switch_Open_Fb</value>
   </data>
-  <data name="Spare_X7" xml:space="preserve">
-    <value>Spare_X7</value>
+  <data name="X7_Spare_X7" xml:space="preserve">
+    <value>X7_Spare_X7</value>
   </data>
   <data name="Conv_Carr_Ety_Pres_Fb" xml:space="preserve">
     <value>Conv_Carr_Ety_Pres_Fb</value>
@@ -2028,8 +2028,8 @@
   <data name="Conv_Rdy_To_Rec_Exit_Side" xml:space="preserve">
     <value>Conv_Rdy_To_Rec_Exit_Side</value>
   </data>
-  <data name="Spare_X20" xml:space="preserve">
-    <value>Spare_X20</value>
+  <data name="X20_Spare_X20" xml:space="preserve">
+    <value>X20_Spare_X20</value>
   </data>
   <data name="Gvs_Front_Dor_Switch_Opn_Fb" xml:space="preserve">
     <value>Gvs_Front_Dor_Switch_Opn_Fb</value>
@@ -2058,14 +2058,14 @@
   <data name="Gvs_Carr_Stoper_Up_Fb" xml:space="preserve">
     <value>Gvs_Carr_Stoper_Up_Fb</value>
   </data>
-  <data name="Spare_X30" xml:space="preserve">
-    <value>Spare_X30</value>
+  <data name="X30_Spare_X30" xml:space="preserve">
+    <value>X30_Spare_X30</value>
   </data>
-  <data name="Spare_X31" xml:space="preserve">
-    <value>Spare_X31</value>
+  <data name="X31_Spare_X31" xml:space="preserve">
+    <value>X31_Spare_X31</value>
   </data>
-  <data name="Spare_X32" xml:space="preserve">
-    <value>Spare_X32</value>
+  <data name="X32_Spare_X32" xml:space="preserve">
+    <value>X32_Spare_X32</value>
   </data>
   <data name="Laser_Head_Error" xml:space="preserve">
     <value>Laser_Head_Error</value>
@@ -2079,20 +2079,20 @@
   <data name="Machine_Lamp_ON" xml:space="preserve">
     <value>Machine_Lamp_ON</value>
   </data>
-  <data name="Spare_X37" xml:space="preserve">
-    <value>Spare_X37</value>
+  <data name="X37_Spare_X37" xml:space="preserve">
+    <value>X37_Spare_X37</value>
   </data>
-  <data name="Spare_X38" xml:space="preserve">
-    <value>Spare_X38</value>
+  <data name="X38_Spare_X38" xml:space="preserve">
+    <value>X38_Spare_X38</value>
   </data>
-  <data name="Spare_X39" xml:space="preserve">
-    <value>Spare_X39</value>
+  <data name="X39_Spare_X39" xml:space="preserve">
+    <value>X39_Spare_X39</value>
   </data>
-  <data name="Spare_X40" xml:space="preserve">
-    <value>Spare_X40</value>
+  <data name="X40_Spare_X40" xml:space="preserve">
+    <value>X40_Spare_X40</value>
   </data>
-  <data name="Spare_X41" xml:space="preserve">
-    <value>Spare_X41</value>
+  <data name="X41_Spare_X41" xml:space="preserve">
+    <value>X41_Spare_X41</value>
   </data>
   <data name="Back_E_Stop_Fb" xml:space="preserve">
     <value>Back_E_Stop_Fb</value>
@@ -2100,20 +2100,17 @@
   <data name="Surge_Ars_Fb" xml:space="preserve">
     <value>Surge_Ars_Fb</value>
   </data>
-  <data name="Spare_X44" xml:space="preserve">
-    <value>Spare_X44</value>
+  <data name="X45_Spare_X45" xml:space="preserve">
+    <value>X45_Spare_X45</value>
   </data>
-  <data name="Spare_X45" xml:space="preserve">
-    <value>Spare_X45</value>
+  <data name="X46_Spare_X46" xml:space="preserve">
+    <value>X46_Spare_X46</value>
   </data>
-  <data name="Spare_X46" xml:space="preserve">
-    <value>Spare_X46</value>
+  <data name="X47_Spare_X47" xml:space="preserve">
+    <value>X47_Spare_X47</value>
   </data>
-  <data name="Spare_X47" xml:space="preserve">
-    <value>Spare_X47</value>
-  </data>
-  <data name="Spare_X48" xml:space="preserve">
-    <value>Spare_X48</value>
+  <data name="X48_Spare_X48" xml:space="preserve">
+    <value>X48_Spare_X48</value>
   </data>
   <data name="Frs_Cyc_Strt_Lmp_On" xml:space="preserve">
     <value>Frs_Cyc_Strt_Lmp_On</value>
@@ -2145,11 +2142,11 @@
   <data name="Bar_Light_On_Command" xml:space="preserve">
     <value>Bar_Light_On_Command</value>
   </data>
-  <data name="Spare_Y10" xml:space="preserve">
-    <value>Spare_Y10</value>
+  <data name="Y10_Spare_Y10" xml:space="preserve">
+    <value>Y10_Spare_Y10</value>
   </data>
-  <data name="Spare_Y11" xml:space="preserve">
-    <value>Spare_Y11</value>
+  <data name="Y11_Spare_Y11" xml:space="preserve">
+    <value>Y11_Spare_Y11</value>
   </data>
   <data name="Carr_Conv_Rdy_To_Rece_Ety_Side" xml:space="preserve">
     <value>Carr_Conv_Rdy_To_Rece_Ety_Side</value>
@@ -2169,94 +2166,670 @@
   <data name="GVS_Machine_Lamp_ON" xml:space="preserve">
     <value>GVS_Machine_Lamp_ON</value>
   </data>
-  <data name="Spare_Y18" xml:space="preserve">
-    <value>Spare_Y18</value>
+  <data name="Y18_Spare_Y18" xml:space="preserve">
+    <value>Y18_Spare_Y18</value>
   </data>
-  <data name="Spare_Y19" xml:space="preserve">
-    <value>Spare_Y19</value>
+  <data name="Y19_Spare_Y19" xml:space="preserve">
+    <value>Y19_Spare_Y19</value>
   </data>
-  <data name="Spare_Y20" xml:space="preserve">
-    <value>Spare_Y20</value>
+  <data name="Y20_Spare_Y20" xml:space="preserve">
+    <value>Y20_Spare_Y20</value>
   </data>
-  <data name="Spare_Y21" xml:space="preserve">
-    <value>Spare_Y21</value>
+  <data name="Y21_Spare_Y21" xml:space="preserve">
+    <value>Y21_Spare_Y21</value>
   </data>
-  <data name="Spare_Y22" xml:space="preserve">
-    <value>Spare_Y22</value>
+  <data name="Y22_Spare_Y22" xml:space="preserve">
+    <value>Y22_Spare_Y22</value>
   </data>
-  <data name="Spare_Y23" xml:space="preserve">
-    <value>Spare_Y23</value>
+  <data name="Y23_Spare_Y23" xml:space="preserve">
+    <value>Y23_Spare_Y23</value>
   </data>
-  <data name="Spare_Y24" xml:space="preserve">
-    <value>Spare_Y24</value>
+  <data name="Y24_Spare_Y24" xml:space="preserve">
+    <value>Y24_Spare_Y24</value>
   </data>
-  <data name="Spare_Y25" xml:space="preserve">
-    <value>Spare_Y25</value>
+  <data name="Y25_Spare_Y25" xml:space="preserve">
+    <value>Y25_Spare_Y25</value>
   </data>
-  <data name="Spare_Y26" xml:space="preserve">
-    <value>Spare_Y26</value>
+  <data name="Y26_Spare_Y26" xml:space="preserve">
+    <value>Y26_Spare_Y26</value>
   </data>
-  <data name="Spare_Y27" xml:space="preserve">
-    <value>Spare_Y27</value>
+  <data name="Y27_Spare_Y27" xml:space="preserve">
+    <value>Y27_Spare_Y27</value>
   </data>
-  <data name="Spare_Y28" xml:space="preserve">
-    <value>Spare_Y28</value>
+  <data name="Y28_Spare_Y28" xml:space="preserve">
+    <value>Y28_Spare_Y28</value>
   </data>
-  <data name="Spare_Y29" xml:space="preserve">
-    <value>Spare_Y29</value>
+  <data name="Y29_Spare_Y29" xml:space="preserve">
+    <value>Y29_Spare_Y29</value>
   </data>
-  <data name="Spare_Y30" xml:space="preserve">
-    <value>Spare_Y30</value>
+  <data name="Y30_Spare_Y30" xml:space="preserve">
+    <value>Y30_Spare_Y30</value>
   </data>
-  <data name="Spare_Y31" xml:space="preserve">
-    <value>Spare_Y31</value>
+  <data name="Y31_Spare_Y31" xml:space="preserve">
+    <value>Y31_Spare_Y31</value>
   </data>
-  <data name="Spare_Y32" xml:space="preserve">
-    <value>Spare_Y32</value>
+  <data name="Y32_Spare_Y32" xml:space="preserve">
+    <value>Y32_Spare_Y32</value>
   </data>
-  <data name="Spare_Y33" xml:space="preserve">
-    <value>Spare_Y33</value>
+  <data name="Y33_Spare_Y33" xml:space="preserve">
+    <value>Y33_Spare_Y33</value>
   </data>
-  <data name="Spare_Y34" xml:space="preserve">
-    <value>Spare_Y34</value>
+  <data name="Y34_Spare_Y34" xml:space="preserve">
+    <value>Y34_Spare_Y34</value>
   </data>
-  <data name="Spare_Y35" xml:space="preserve">
-    <value>Spare_Y35</value>
+  <data name="Y35_Spare_Y35" xml:space="preserve">
+    <value>Y35_Spare_Y35</value>
   </data>
-  <data name="Spare_Y36" xml:space="preserve">
-    <value>Spare_Y36</value>
+  <data name="Y36_Spare_Y36" xml:space="preserve">
+    <value>Y36_Spare_Y36</value>
   </data>
-  <data name="Spare_Y37" xml:space="preserve">
-    <value>Spare_Y37</value>
+  <data name="Y37_Spare_Y37" xml:space="preserve">
+    <value>Y37_Spare_Y37</value>
   </data>
-  <data name="Spare_Y38" xml:space="preserve">
-    <value>Spare_Y38</value>
+  <data name="Y38_Spare_Y38" xml:space="preserve">
+    <value>Y38_Spare_Y38</value>
   </data>
-  <data name="Spare_Y39" xml:space="preserve">
-    <value>Spare_Y39</value>
+  <data name="Y39_Spare_Y39" xml:space="preserve">
+    <value>Y39_Spare_Y39</value>
   </data>
-  <data name="Spare_Y40" xml:space="preserve">
-    <value>Spare_Y40</value>
+  <data name="Y40_Spare_Y40" xml:space="preserve">
+    <value>Y40_Spare_Y40</value>
   </data>
-  <data name="Spare_Y41" xml:space="preserve">
-    <value>Spare_Y41</value>
+  <data name="Y41_Spare_Y41" xml:space="preserve">
+    <value>Y41_Spare_Y41</value>
   </data>
-  <data name="Spare_Y42" xml:space="preserve">
-    <value>Spare_Y42</value>
+  <data name="Y42_Spare_Y42" xml:space="preserve">
+    <value>Y42_Spare_Y42</value>
   </data>
-  <data name="Spare_Y43" xml:space="preserve">
-    <value>Spare_Y43</value>
+  <data name="Y43_Spare_Y43" xml:space="preserve">
+    <value>Y43_Spare_Y43</value>
   </data>
-  <data name="Spare_Y44" xml:space="preserve">
-    <value>Spare_Y44</value>
+  <data name="Y44_Spare_Y44" xml:space="preserve">
+    <value>Y44_Spare_Y44</value>
   </data>
-  <data name="Spare_Y45" xml:space="preserve">
-    <value>Spare_Y45</value>
+  <data name="Y45_Spare_Y45" xml:space="preserve">
+    <value>Y45_Spare_Y45</value>
   </data>
-  <data name="Spare_Y46" xml:space="preserve">
-    <value>Spare_Y46</value>
+  <data name="Y46_Spare_Y46" xml:space="preserve">
+    <value>Y46_Spare_Y46</value>
   </data>
-  <data name="Spare_Y47" xml:space="preserve">
-    <value>v</value>
+  <data name="Y47_Spare_Y47" xml:space="preserve">
+    <value>Y47_Spare_Y47</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="FailedToOpenControlBoard" xml:space="preserve">
+    <value>Error! Failed To Open Control Board!</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="SelectTheMode" xml:space="preserve">
+    <value>Select the mode</value>
+  </data>
+  <data name="SelectValidDate" xml:space="preserve">
+    <value>Select valid date</value>
+  </data>
+  <data name="NoDataAvailable" xml:space="preserve">
+    <value>No Data Available</value>
+  </data>
+  <data name="UnexpectedErrorWhileLoadingAlarmData" xml:space="preserve">
+    <value>Unexpected error while loading alarm data:</value>
+  </data>
+  <data name="PleaseSelectShift" xml:space="preserve">
+    <value>Please Select Shift</value>
+  </data>
+  <data name="AlarmReport" xml:space="preserve">
+    <value>Alarm Report</value>
+  </data>
+  <data name="FailedToLoadAlarmReport" xml:space="preserve">
+    <value>Failed to Load alarm report:</value>
+  </data>
+  <data name="FailedToSaveAlarmReport" xml:space="preserve">
+    <value>Failed to save alarm report</value>
+  </data>
+  <data name="FailedToResetFields" xml:space="preserve">
+    <value>Failed to reset fields:</value>
+  </data>
+  <data name="DoYouWantToStartTheHomingProcess" xml:space="preserve">
+    <value>Do you want to start the Homing process?</value>
+  </data>
+  <data name="Confirmation" xml:space="preserve">
+    <value>Confirmation</value>
+  </data>
+  <data name="NoAlarmDefinitionsLoaded" xml:space="preserve">
+    <value>No alarm definitions loaded.</value>
+  </data>
+  <data name="TestAlarm" xml:space="preserve">
+    <value>Test Alarm</value>
+  </data>
+  <data name="DoYouWantToClearAllData" xml:space="preserve">
+    <value>Do you want to clear all data?</value>
+  </data>
+  <data name="FailedToLoadSettings" xml:space="preserve">
+    <value>Failed to load settings.</value>
+  </data>
+  <data name="ResxFilesNotFoundAt" xml:space="preserve">
+    <value>Resx files not found at:</value>
+  </data>
+  <data name="StringsLoadedSuccessfully" xml:space="preserve">
+    <value>Strings loaded successfully!</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Success</value>
+  </data>
+  <data name="ErrorLoadingStrings" xml:space="preserve">
+    <value>Error loading strings:</value>
+  </data>
+  <data name="AreYouSureYouWantToSaveAllChangesToTheResxFiles" xml:space="preserve">
+    <value>Are you sure you want to save all changes to the Resx files?</value>
+  </data>
+  <data name="ConfirmSave" xml:space="preserve">
+    <value>Confirm Save</value>
+  </data>
+  <data name="ChangesSavedSuccessfully" xml:space="preserve">
+    <value>Changes saved successfully!</value>
+  </data>
+  <data name="ErrorSavingChanges" xml:space="preserve">
+    <value>Error saving changes:</value>
+  </data>
+  <data name="StringWithThisKeyAlreadyExists" xml:space="preserve">
+    <value>A string with this key already exists!</value>
+  </data>
+  <data name="DuplicateKey" xml:space="preserve">
+    <value>Duplicate Key</value>
+  </data>
+  <data name="PleaseSelectARowToDelete" xml:space="preserve">
+    <value>Please select a row to delete.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>No Selection</value>
+  </data>
+  <data name="AreYouSureYouWantToDeleteTheSelectedStrings" xml:space="preserve">
+    <value>Are you sure you want to delete the selected strings?</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Confirm Delete</value>
+  </data>
+  <data name="AreYouSureYouWantToDiscardAllUnsavedChanges" xml:space="preserve">
+    <value>Are you sure you want to discard all unsaved changes?</value>
+  </data>
+  <data name="ConfirmReset" xml:space="preserve">
+    <value>Confirm Reset</value>
+  </data>
+  <data name="ChangesDiscardedReloadedFromFile" xml:space="preserve">
+    <value>Changes discarded. Reloaded from file.</value>
+  </data>
+  <data name="ResetComplete" xml:space="preserve">
+    <value>Reset Complete</value>
+  </data>
+  <data name="YouHaveUnsavedChangesDoYouWantToSaveBeforeClosing" xml:space="preserve">
+    <value>You have unsaved changes. Do you want to save before closing?</value>
+  </data>
+  <data name="UnsavedChanges" xml:space="preserve">
+    <value>Unsaved Changes</value>
+  </data>
+  <data name="StringKeyIsRequired" xml:space="preserve">
+    <value>String Key is required.</value>
+  </data>
+  <data name="Validation" xml:space="preserve">
+    <value>Validation</value>
+  </data>
+  <data name="ErrorSwitchingLanguage" xml:space="preserve">
+    <value>Error switching language:</value>
+  </data>
+  <data name="ApplicationDidNotCloseProperly" xml:space="preserve">
+    <value>Application Didn't Close Properly :</value>
+  </data>
+  <data name="UnableToMinimiseApplication" xml:space="preserve">
+    <value>Unable to minimise application :</value>
+  </data>
+  <data name="FolderNotFound" xml:space="preserve">
+    <value>Folder not found:</value>
+  </data>
+  <data name="RunningLogFilePathIsEmpty" xml:space="preserve">
+    <value>Running Log File Path Is Empty</value>
+  </data>
+  <data name="UnableToOpenMenuHomingInProgress" xml:space="preserve">
+    <value>Unable to open {0}, as homing is in progress.</value>
+  </data>
+  <data name="UnableToOpenMenuAutoSequenceInProgress" xml:space="preserve">
+    <value>Unable to open {0}, as auto sequence is in progress.</value>
+  </data>
+  <data name="UnableToOpenMenuAutoSequencePaused" xml:space="preserve">
+    <value>Unable to open {0}, as auto sequence is paused. Stop the sequence.</value>
+  </data>
+  <data name="LightControlRecipeCSVFileNotFound" xml:space="preserve">
+    <value>Light Control Recipe CSV File Not Found:</value>
+  </data>
+  <data name="PleaseEnterSpeed" xml:space="preserve">
+    <value>Please Enter Speed</value>
+  </data>
+  <data name="ManualScreen" xml:space="preserve">
+    <value>Manual Screen</value>
+  </data>
+  <data name="PleaseEnterPosition" xml:space="preserve">
+    <value>Please Enter Position</value>
+  </data>
+  <data name="PleaseEnterValidSpeedRange" xml:space="preserve">
+    <value>Please Enter Speed greater than 0 and less than Axis Parameter speed</value>
+  </data>
+  <data name="KindlyEnterTheTargetPosition" xml:space="preserve">
+    <value>Kindly Enter the Target Position</value>
+  </data>
+  <data name="Movement" xml:space="preserve">
+    <value>Movement</value>
+  </data>
+  <data name="PleaseEnterTheVelocityForHoming" xml:space="preserve">
+    <value>Please Enter the Velocity for Homing</value>
+  </data>
+  <data name="Homing" xml:space="preserve">
+    <value>Homing</value>
+  </data>
+  <data name="PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed" xml:space="preserve">
+    <value>Please Enter Speed greater than 0 and less than Axis Parameter speed</value>
+  </data>
+  <data name="PleaseEnterStartPosition" xml:space="preserve">
+    <value>Please enter start position</value>
+  </data>
+  <data name="PleaseEnterEndPosition" xml:space="preserve">
+    <value>Please enter end position</value>
+  </data>
+  <data name="PleaseEnterWaitingTimeGreaterThanZeroLessThan" xml:space="preserve">
+    <value>Please enter Waiting time greater than 0 and less than {0}</value>
+  </data>
+  <data name="PleaseEnterIterationCountGreaterThanZeroLessThan" xml:space="preserve">
+    <value>Please enter Iteration count greater than 0 and less than {0}</value>
+  </data>
+  <data name="PointToPointProcessCompleted" xml:space="preserve">
+    <value>Point To Point Process Completed</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>Connection failed</value>
+  </data>
+  <data name="TCPTrigger" xml:space="preserve">
+    <value>TCP Trigger</value>
+  </data>
+  <data name="SendIsEmpty" xml:space="preserve">
+    <value>Send is empty</value>
+  </data>
+  <data name="CannotConnectSelectedItemIsEmpty" xml:space="preserve">
+    <value>Can't connect! Selected item is empty.</value>
+  </data>
+  <data name="ClearAlarm" xml:space="preserve">
+    <value>ClearAlarm</value>
+  </data>
+  <data name="AnotherPalletIsInsidePleaseResetAndTryAgain" xml:space="preserve">
+    <value>Another Pallet is Inside. Please Reset and Try Again.</value>
+  </data>
+  <data name="ButtingSensorNotSensed" xml:space="preserve">
+    <value>Butting Sensor Not Sensed</value>
+  </data>
+  <data name="LifterLHRHStoppingPositionNotSensed" xml:space="preserve">
+    <value>Lifter LH/RH Stopping Position Not Sensed</value>
+  </data>
+  <data name="LifterLHRHLiftingPositionNotSensed" xml:space="preserve">
+    <value>Lifter LH/RH Lifting Position Not Sensed</value>
+  </data>
+  <data name="PleaseProvideJobNumberToProceed" xml:space="preserve">
+    <value>Please Provide Job Number to Proceed!!</value>
+  </data>
+  <data name="AuthorizedBy" xml:space="preserve">
+    <value>Authorized by: {0}</value>
+  </data>
+  <data name="NoDataFoundFromDBKindlyProceedWithManualWriting" xml:space="preserve">
+    <value>No Data Found from DB. Kindly proceed with Manual Writing.</value>
+  </data>
+  <data name="DoYouWantToSaveTheDetailsForMarking" xml:space="preserve">
+    <value>Do you want to save the details for marking?</value>
+  </data>
+  <data name="SelectAtLeastOneCavity" xml:space="preserve">
+    <value>Select At Least One Cavity</value>
+  </data>
+  <data name="DoYouWantToProceedWithManualMarking" xml:space="preserve">
+    <value>Do You Want to Proceed with Manual Marking?</value>
+  </data>
+  <data name="PalletExitedSuccessfully" xml:space="preserve">
+    <value>Pallet Exited Successfully</value>
+  </data>
+  <data name="PleaseProvideUnitSerialNumber" xml:space="preserve">
+    <value>Please Provide Unit Serial Number</value>
+  </data>
+  <data name="PleaseProvideISerialNumbers" xml:space="preserve">
+    <value>Please provide ISerialNumbers.</value>
+  </data>
+  <data name="NoDataModified" xml:space="preserve">
+    <value>No data modified!</value>
+  </data>
+  <data name="DoYouWantToSaveTheData" xml:space="preserve">
+    <value>Do you want to save the Data?</value>
+  </data>
+  <data name="DataSavedSuccessfully" xml:space="preserve">
+    <value>Data Saved Successfully!</value>
+  </data>
+  <data name="SelectValidGantryToSaveRecipeParam" xml:space="preserve">
+    <value>Select valid Gantry to save the Recipe_Param</value>
+  </data>
+  <data name="RecipeParamFileIsMissing" xml:space="preserve">
+    <value>Recipe Param File is missing</value>
+  </data>
+  <data name="RecipeGroupManagerSoftware" xml:space="preserve">
+    <value>Recipe Group Manager Software</value>
+  </data>
+  <data name="CSVFileNotFound" xml:space="preserve">
+    <value>CSV file not found</value>
+  </data>
+  <data name="ServoIsDisabled" xml:space="preserve">
+    <value>Servo is Disabled</value>
+  </data>
+  <data name="RecipeScreen" xml:space="preserve">
+    <value>Recipe Screen</value>
+  </data>
+  <data name="KindlyEnterTheValidTargetPosition" xml:space="preserve">
+    <value>Kindly Enter the Valid Target Position</value>
+  </data>
+  <data name="Recipe" xml:space="preserve">
+    <value>Recipe</value>
+  </data>
+  <data name="AxisIsNotSelected" xml:space="preserve">
+    <value>Axis is not selected</value>
+  </data>
+  <data name="PleaseSelectValidDate" xml:space="preserve">
+    <value>Please Select Valid Date</value>
+  </data>
+  <data name="MshHeader" xml:space="preserve">
+    <value>Production Report</value>
+  </data>
+  <data name="PleaseEnterBarcode" xml:space="preserve">
+    <value>Please Enter Barcode</value>
+  </data>
+  <data name="ProductionData" xml:space="preserve">
+    <value>Production Data</value>
+  </data>
+  <data name="FailedToSaveProductionData" xml:space="preserve">
+    <value>Failed to save Production Data</value>
+  </data>
+  <data name="MachineHealth" xml:space="preserve">
+    <value>Machine Health</value>
+  </data>
+  <data name="FailedToSaveMachineHealth" xml:space="preserve">
+    <value>Failed to save Machine Health</value>
+  </data>
+  <data name="MachineStatus" xml:space="preserve">
+    <value>Machine Status</value>
+  </data>
+  <data name="FailedToSaveMachineStatus" xml:space="preserve">
+    <value>Failed to save Machine Status</value>
+  </data>
+  <data name="AxisParametersSavedSuccessfully" xml:space="preserve">
+    <value>Axis Parameters Saved Successfully!</value>
+  </data>
+  <data name="PleaseFillTheData" xml:space="preserve">
+    <value>Please fill the data</value>
+  </data>
+  <data name="SequenceStoppedNeedToStartAgainForSelectedMode" xml:space="preserve">
+    <value>Sequence stopped.\nYou need to start again for selected mode: {0}.\n\nDo you want to continue?</value>
+  </data>
+  <data name="ConfirmModeChange" xml:space="preserve">
+    <value>Confirm Mode Change</value>
+  </data>
+  <data name="ModeChangedPleaseStartTheSequenceAgain" xml:space="preserve">
+    <value>Mode changed to {0}. Please start the sequence again.</value>
+  </data>
+  <data name="ModeChanged" xml:space="preserve">
+    <value>Mode Changed</value>
+  </data>
+  <data name="DeviceSettingsSavedSuccessfully" xml:space="preserve">
+    <value>Device Settings Saved Successfully!</value>
+  </data>
+  <data name="PDCAParametersForProductionSavedSuccessfully" xml:space="preserve">
+    <value>PDCA Parameters for Production Saved Successfully!</value>
+  </data>
+  <data name="PDCAParametersForCPKSavedSuccessfully" xml:space="preserve">
+    <value>PDCA Parameters for CPK Saved Successfully!</value>
+  </data>
+  <data name="PDCAParametersForGRRSavedSuccessfully" xml:space="preserve">
+    <value>PDCA Parameters for GRR Saved Successfully!</value>
+  </data>
+  <data name="VisionSettingsSavedSuccessfully" xml:space="preserve">
+    <value>Vision Settings Saved Successfully!</value>
+  </data>
+  <data name="DetailsUpdatedSuccessfully" xml:space="preserve">
+    <value>Details Updated Successfully</value>
+  </data>
+  <data name="UserAddedSuccessfully" xml:space="preserve">
+    <value>User Added Successfully</value>
+  </data>
+  <data name="UserUpdatedSuccessfully" xml:space="preserve">
+    <value>User Updated Successfully</value>
+  </data>
+  <data name="UserDeletedSuccessfully" xml:space="preserve">
+    <value>User Deleted Successfully</value>
+  </data>
+  <data name="DataCleared" xml:space="preserve">
+    <value>Data Cleared</value>
+  </data>
+  <data name="SavedSuccessfully" xml:space="preserve">
+    <value>Saved successfully</value>
+  </data>
+  <data name="AlarmFileNotFound" xml:space="preserve">
+    <value>Alarm file not found</value>
+  </data>
+  <data name="AccessDeniedOnlyAdminUsersCanAccessLocalizationEditor" xml:space="preserve">
+    <value>Access denied. Only Admin users can access the Localization Editor.</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>Permission Denied</value>
+  </data>
+  <data name="ErrorOpeningLocalizationEditor" xml:space="preserve">
+    <value>Error opening Localization Editor:</value>
+  </data>
+  <data name="InvalidUsernameOrPassword" xml:space="preserve">
+    <value>Invalid Username or Password.</value>
+  </data>
+  <data name="NewUserAddedSuccessfully" xml:space="preserve">
+    <value>New User added successfully</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="ConfirmationBox" xml:space="preserve">
+    <value>Confirmation Box</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="CsvDataEmpty" xml:space="preserve">
+    <value>CSV Data is Empty.</value>
+  </data>
+  <data name="NoDataToExport" xml:space="preserve">
+    <value>No data to export.</value>
+  </data>
+  <data name="ErrorSavingFile" xml:space="preserve">
+    <value>Error saving file</value>
+  </data>
+  <data name="AlarmDefinitionMissing" xml:space="preserve">
+    <value>Alarm information definitions are insufficient and some alarm definitions are missing.</value>
+  </data>
+  <data name="Hint" xml:space="preserve">
+    <value>Hint</value>
+  </data>
+  <data name="AlarmDefinitionInsufficient" xml:space="preserve">
+    <value>Alarm information definition count is insufficient.</value>
+  </data>
+  <data name="LoadAlarmCodeError" xml:space="preserve">
+    <value>LoadAlarmCode() reported an error. Please reopen the software.</value>
+  </data>
+  <data name="InputOutputPortNotConfigured" xml:space="preserve">
+    <value>Input or Output Port not Configured!!!</value>
+  </data>
+  <data name="GlobalVariableLoadMachineDetailsError" xml:space="preserve">
+    <value>Error: GlobalVariable_LoadMachineDetails()</value>
+  </data>
+  <data name="AlarmDefinitionsInsufficient" xml:space="preserve">
+    <value>Alarm definitions insufficient.</value>
+  </data>
+  <data name="Loaded" xml:space="preserve">
+    <value>Loaded</value>
+  </data>
+  <data name="Expected" xml:space="preserve">
+    <value>Expected</value>
+  </data>
+  <data name="MissingAlarmDefinitions" xml:space="preserve">
+    <value>Missing alarm definitions:</value>
+  </data>
+  <data name="CylinderCountMismatch" xml:space="preserve">
+    <value>Total Number of Cylinders in XML does not match Cylinders enum.</value>
+  </data>
+  <data name="CylinderConfigError" xml:space="preserve">
+    <value>Cylinder Configuration Error:</value>
+  </data>
+  <data name="OutputCountMismatch" xml:space="preserve">
+    <value>Total Number of EOutput doesn't match the specified outputs.</value>
+  </data>
+  <data name="AnalogInputCountMismatch" xml:space="preserve">
+    <value>Total Number of Analog_Input doesn't match the specified Analog_Input.</value>
+  </data>
+  <data name="AxisMismatch" xml:space="preserve">
+    <value>Axis Mismatch: Check Axis Connection. Number of axes does not match.</value>
+  </data>
+  <data name="InputCountMismatch" xml:space="preserve">
+    <value>Total Number of Inputs doesn't match the specified inputs.</value>
+  </data>
+  <data name="ServoCountMismatch" xml:space="preserve">
+    <value>Total Number of Servos in configuration does not match Servo Enum.</value>
+  </data>
+  <data name="ServoConfigParseError" xml:space="preserve">
+    <value>Error parsing config for {0}: {1}</value>
+  </data>
+  <data name="StepperCountMismatch" xml:space="preserve">
+    <value>Total Number of Stepper in XML does not match StepperEnum.</value>
+  </data>
+  <data name="StepperConfigParseError" xml:space="preserve">
+    <value>Error parsing config for {0}: {1}</value>
+  </data>
+  <data name="VacuumCountMismatch" xml:space="preserve">
+    <value>Total Number of Vacuums in XML does not match Vacuums enum.</value>
+  </data>
+  <data name="VacuumConfigError" xml:space="preserve">
+    <value>Vacuum Configuration Error:</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>An unexpected error occurred.</value>
+  </data>
+  <data name="MachineInAlarmState" xml:space="preserve">
+    <value>Machine in Alarm State. Clear alarms then start the sequence.</value>
+  </data>
+  <data name="UnableToStartAutoSequence" xml:space="preserve">
+    <value>Unable to Start Auto Sequence!</value>
+  </data>
+  <data name="EnsureHomingCompleted" xml:space="preserve">
+    <value>Make sure homing is done properly.</value>
+  </data>
+  <data name="ResumeAutoSequenceConfirmation" xml:space="preserve">
+    <value>Do you want to resume the auto sequence process in {0} mode?</value>
+  </data>
+  <data name="SequenceAlreadyRunning" xml:space="preserve">
+    <value>Sequence is already running.</value>
+  </data>
+  <data name="StartAutoSequenceConfirmation" xml:space="preserve">
+    <value>Do you want to start the auto sequence process in {0} mode?</value>
+  </data>
+  <data name="HomingProcessStopped" xml:space="preserve">
+    <value>Homing Process Stopped</value>
+  </data>
+  <data name="LaserNotEtchedProperly" xml:space="preserve">
+    <value>Laser Not Etched Properly.</value>
+  </data>
+  <data name="NotConnectedYet" xml:space="preserve">
+    <value>Not connected yet.</value>
+  </data>
+  <data name="CardWriteSuccessfully" xml:space="preserve">
+    <value>Card Write Successfully.</value>
+  </data>
+  <data name="AlertMessage" xml:space="preserve">
+    <value>Alert Message...</value>
+  </data>
+  <data name="PleaseTryAgain" xml:space="preserve">
+    <value>Please Try Again !!</value>
+  </data>
+  <data name="SomethingWentWrongPleaseTryAgain" xml:space="preserve">
+    <value>Something went wrong. Please try again.</value>
+  </data>
+  <data name="OptCommunicationFileMissing" xml:space="preserve">
+    <value>OPT Communication File is missing...</value>
+  </data>
+  <data name="OptCommunication" xml:space="preserve">
+    <value>OPT Communication</value>
+  </data>
+  <data name="FileDataIsEmpty" xml:space="preserve">
+    <value>Data is Empty !!!</value>
+  </data>
+  <data name="SerialDetailsFileDataEmpty" xml:space="preserve">
+    <value>Data is Empty !!!</value>
+  </data>
+  <data name="XmlFileNotFound" xml:space="preserve">
+    <value>XML file not found.</value>
+  </data>
+  <data name="RecipeParamFileMissing" xml:space="preserve">
+    <value>Recipe Param File is missing.</value>
+  </data>
+  <data name="ApplicationAlreadyRunning" xml:space="preserve">
+    <value>Application is already running.</value>
+  </data>
+  <data name="ListMismatch" xml:space="preserve">
+    <value>List Mismatch</value>
+  </data>
+  <data name="FirstInputDefinitionNotExist" xml:space="preserve">
+    <value>{0} The first input of the control '{1}': The system EInput definition does not exist. Please check whether there is an input error.</value>
+  </data>
+  <data name="LastInputDefinitionNotExist" xml:space="preserve">
+    <value>{0} The last input of the control '{1}': The system EInput definition does not exist. Please check for input errors.</value>
+  </data>
+  <data name="LastInputPointLessThanFirstInputPoint" xml:space="preserve">
+    <value>{0} The last input point of the control cannot be less than the order of the first input point.</value>
+  </data>
+  <data name="ExceptionMessage" xml:space="preserve">
+    <value>Exception:\n{1}\n{2}</value>
+  </data>
+  <data name="FirstOutputDefinitionNotExist" xml:space="preserve">
+    <value>{0} The first output '{1}' is not defined in the system EOutput configuration. Please verify the configuration settings.</value>
+  </data>
+  <data name="LastOutputDefinitionNotExist" xml:space="preserve">
+    <value>{0} The last output '{1}' is not defined in the system EOutput configuration. Please verify the configuration settings.</value>
+  </data>
+  <data name="LastOutputPointLessThanFirstOutputPoint" xml:space="preserve">
+    <value>The last output point of the control cannot be less than the order of the first output point.</value>
+  </data>
+  <data name="ErrorLoadingCylinders" xml:space="preserve">
+    <value>Error loading cylinders:</value>
+  </data>
+  <data name="MaximumThreePopupsAllowed" xml:space="preserve">
+    <value>Maximum 3 popups allowed.</value>
+  </data>
+  <data name="LimitReached" xml:space="preserve">
+    <value>Limit Reached</value>
+  </data>
+  <data name="SelectValidCylinder" xml:space="preserve">
+    <value>Select a valid cylinder.</value>
+  </data>
+  <data name="ErrorLoadingVacuums" xml:space="preserve">
+    <value>Error loading Vacuums:</value>
+  </data>
+  <data name="SelectValidVacuum" xml:space="preserve">
+    <value>Select a valid Vacuum.</value>
+  </data>
+  <data name="X44_Spare_X44" xml:space="preserve">
+    <value>X44_Spare_X44</value>
   </data>
 </root>

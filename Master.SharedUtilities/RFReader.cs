@@ -6,6 +6,7 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Master.UI.Localization;
 
 namespace Master.CommonClass
 {
@@ -48,7 +49,12 @@ namespace Master.CommonClass
 
                         if ((dwResult != 0))
                         {
-                            MessageBox.Show("Not connected yet");
+                            //MessageBox.Show("Not connected yet");
+                            MessageBox.Show(
+                                LocalizationProvider.GetString("NotConnectedYet"),
+                                LocalizationProvider.GetString("Warning"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Warning);
                         }
                         else
                         {
@@ -100,7 +106,11 @@ namespace Master.CommonClass
                 {
                     tag = await TryReadRFIDCardAsync();
                     if (tag != null)
-                        MessageBox.Show(tag);
+                        //MessageBox.Show(tag);
+                        MessageBox.Show(tag,
+                         LocalizationProvider.GetString("Info"),
+                         MessageBoxButtons.OK,
+                         MessageBoxIcon.Information);
 
                 }
                 //if (tag != null)
@@ -145,7 +155,12 @@ namespace Master.CommonClass
 
                             if ((dwResult != 0))
                             {
-                                MessageBox.Show("Not connected yet");
+                                //MessageBox.Show("Not connected yet");
+                                MessageBox.Show(
+                                    LocalizationProvider.GetString("NotConnectedYet"),
+                                    LocalizationProvider.GetString("Warning"),
+                                    MessageBoxButtons.OK,
+                                    MessageBoxIcon.Warning);
                             }
                             else
                             {
@@ -184,11 +199,23 @@ namespace Master.CommonClass
                                     string abc = EpcId1;
                                     if (abc.Contains("OK"))
                                     {
-                                        MessageBox.Show( "Card Write SuccessFully", "Alert Message...", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                                        //MessageBox.Show( "Card Write SuccessFully", "Alert Message...", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                                        MessageBox.Show(
+                                            LocalizationProvider.GetString("CardWriteSuccessfully"),
+                                            LocalizationProvider.GetString("AlertMessage"),
+                                            MessageBoxButtons.OK,
+                                            MessageBoxIcon.Information);
+
                                     }
                                     else
                                     {
-                                        MessageBox.Show("Please Try Again !!", "Alert Message...", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                                        //MessageBox.Show("Please Try Again !!", "Alert Message...", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                                        MessageBox.Show(
+                                            LocalizationProvider.GetString("PleaseTryAgain"),
+                                            LocalizationProvider.GetString("AlertMessage"),
+                                            MessageBoxButtons.OK,
+                                            MessageBoxIcon.Warning);
+
                                     }
                                 }
                             }
@@ -199,7 +226,12 @@ namespace Master.CommonClass
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show( "Something Wrong Please try agin", "Alert Message...", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show( "Something Wrong Please try agin", "Alert Message...", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("SomethingWentWrongPleaseTryAgain"),
+                        LocalizationProvider.GetString("AlertMessage"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
 
                 }
             }

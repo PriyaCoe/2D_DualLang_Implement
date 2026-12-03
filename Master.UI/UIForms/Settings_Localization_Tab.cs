@@ -110,8 +110,13 @@ namespace Master.UI
                 // Check if user has admin privileges
                 if (UIGlobalVariable.currentLoginMode != LoginMode.Admin.ToString())
                 {
-                    MessageBox.Show("Access denied. Only Admin users can access the Localization Editor.",
-                        "Permission Denied", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("Access denied. Only Admin users can access the Localization Editor.",
+                    //    "Permission Denied", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("AccessDeniedOnlyAdminUsersCanAccessLocalizationEditor"),
+                        Localization.LocalizationProvider.GetString("PermissionDenied"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                     return;
                 }
 
@@ -120,8 +125,13 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Error opening Localization Editor: {ex.Message}",
-                    "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show($"Error opening Localization Editor: {ex.Message}",
+                //    "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("ErrorOpeningLocalizationEditor") + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
     }

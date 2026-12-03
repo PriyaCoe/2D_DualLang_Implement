@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Master.UI.Localization;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -23,7 +24,12 @@ namespace Master.Configuration
             var stepXml = doc.Descendants("Stepper").ToList();
             if (stepXml.Count != Enum.GetNames(typeof(Steppers)).Length)
             {
-                MessageBox.Show("Total Number of Stepper in XML does not match StepperEnum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                //MessageBox.Show("Total Number of Stepper in XML does not match StepperEnum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("StepperCountMismatch"),
+                    LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
                 return;
             }
 
@@ -62,7 +68,15 @@ namespace Master.Configuration
                 catch (Exception ex)
                 {
                     Console.WriteLine($"Error parsing config for {convStepName}: {ex.Message}");
-                    MessageBox.Show($"Error parsing config for {convStepName}: {ex.Message}");
+                    //MessageBox.Show($"Error parsing config for {convStepName}: {ex.Message}");
+                    MessageBox.Show(
+                        string.Format(
+                            LocalizationProvider.GetString("StepperConfigParseError"),
+                            convStepName,
+                            ex.Message),
+                        LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                 }
             }
         }

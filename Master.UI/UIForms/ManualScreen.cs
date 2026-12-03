@@ -374,7 +374,12 @@ namespace Master.UI
             {
                 if (txtJogSpeed.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
 
@@ -392,7 +397,12 @@ namespace Master.UI
             {
                 if (txtJogSpeed.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 //ServoAxis.Jog(1);
@@ -409,12 +419,22 @@ namespace Master.UI
             {
                 if (txtServoX_Targetposition.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please Enter Position", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter Position", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterPosition"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (txtServoX_Targetspeed.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (ServoAxis != null)
@@ -438,7 +458,12 @@ namespace Master.UI
                             }
                             else
                             {
-                                MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                MessageBox.Show(
+                                    Localization.LocalizationProvider.GetString("PleaseEnterValidSpeedRange"),
+                                    Localization.LocalizationProvider.GetString("ManualScreen"),
+                                    MessageBoxButtons.OK,
+                                    MessageBoxIcon.Error);
                                 return;
                             }
                             //btnMove.Enabled = false;
@@ -453,7 +478,13 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Kindly Enter the TargetPosition ", "Movement", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show("Kindly Enter the TargetPosition ", "Movement", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("KindlyEnterTheTargetPosition"),
+                            Localization.LocalizationProvider.GetString("Movement"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
+
                     }
                 }
             }
@@ -545,7 +576,12 @@ namespace Master.UI
             {
                 if (txtHome_Velocity.Text.Length == 0)
                 {
-                    MessageBox.Show("Please Enter the Velocity for Homing ", "Homing", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("Please Enter the Velocity for Homing ", "Homing", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterTheVelocityForHoming"),
+                        Localization.LocalizationProvider.GetString("Homing"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                     return;
                 }
                 if (ServoAxis != null)
@@ -563,7 +599,12 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                             Localization.LocalizationProvider.GetString("PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed"),
+                             Localization.LocalizationProvider.GetString("ManualScreen"),
+                             MessageBoxButtons.OK,
+                             MessageBoxIcon.Error);
                         return;
                     }
                 }
@@ -598,7 +639,12 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Kindly Enter the TargetPosition ", "Movement", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show("Kindly Enter the TargetPosition ", "Movement", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("KindlyEnterTheTargetPosition"),
+                            Localization.LocalizationProvider.GetString("Movement"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                 }
             }
@@ -942,7 +988,12 @@ namespace Master.UI
                 {
                     if (txtJogSpeed.Text.Trim() == "")
                     {
-                        MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                            Localization.LocalizationProvider.GetString("ManualScreen"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     if (Convert.ToDouble(txtJogSpeed.Text) > 0 && Convert.ToDouble(txtJogSpeed.Text) <= ConfigGlobalClass.g_lstAxisConfig[axisindex].HomingSpeed)
@@ -951,7 +1002,12 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                         return;
                     }
                     //ServoAxis.Jog(0, Convert.ToDouble(txtJogSpeed.Text), GlobalVariable.g_lstAxisConfig[axisindex].Acc, GlobalVariable.g_lstAxisConfig[axisindex].DeAcc);
@@ -987,7 +1043,12 @@ namespace Master.UI
                 {
                     if (txtJogSpeed.Text.Trim() == "")
                     {
-                        MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                            Localization.LocalizationProvider.GetString("ManualScreen"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     if (Convert.ToDouble(txtJogSpeed.Text) > 0 && Convert.ToDouble(txtJogSpeed.Text) <= ConfigGlobalClass.g_lstAxisConfig[axisindex].HomingSpeed)
@@ -996,7 +1057,12 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed"),
+                            Localization.LocalizationProvider.GetString("ManualScreen"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     //ServoAxis.Jog(1, Convert.ToDouble(txtJogSpeed.Text), GlobalVariable.g_lstAxisConfig[axisindex].Acc, GlobalVariable.g_lstAxisConfig[axisindex].DeAcc);
@@ -1155,17 +1221,32 @@ namespace Master.UI
             {
                 if (txtPTP_Start.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please enter start position", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please enter start position", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterStartPosition"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (txtPTP_End.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please enter end position", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please enter end position", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterEndPosition"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (txtPTP_Speed.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please enter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please enter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (Convert.ToDouble(txtPTP_Speed.Text) > 0 && Convert.ToDouble(txtPTP_Speed.Text) <= ConfigGlobalClass.g_lstAxisConfig[axisindex].HomingSpeed)
@@ -1177,7 +1258,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed"),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 //if (ServoAxis != null)
@@ -1206,12 +1292,26 @@ namespace Master.UI
                 int Maxptpiterationcount = int.Parse(ConfigurationManager.AppSettings["PtpIterationCount"]);
                 if (0 < waittime && waittime > Maxptpwaitingtime)
                 {
-                    MessageBox.Show($"Please enter Waiting time greater than 0 Less than {Maxptpwaitingtime}", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show($"Please enter Waiting time greater than 0 Less than {Maxptpwaitingtime}", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                         string.Format(
+                             Localization.LocalizationProvider.GetString("PleaseEnterWaitingTimeGreaterThanZeroLessThan"),
+                             Maxptpwaitingtime),
+                         Localization.LocalizationProvider.GetString("ManualScreen"),
+                         MessageBoxButtons.OK,
+                         MessageBoxIcon.Information);
                     return;
                 }
                 if (0 < iteration && iteration > Maxptpiterationcount)
                 {
-                    MessageBox.Show($"Please enter Iteration count greater than 0 Less than {Maxptpiterationcount}", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show($"Please enter Iteration count greater than 0 Less than {Maxptpiterationcount}", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        string.Format(
+                            Localization.LocalizationProvider.GetString("PleaseEnterIterationCountGreaterThanZeroLessThan"),
+                            Maxptpiterationcount),
+                        Localization.LocalizationProvider.GetString("ManualScreen"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                     return;
                 }
 
@@ -1252,7 +1352,12 @@ namespace Master.UI
 
                 }
 
-                MessageBox.Show("Point To Point Process Completed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("Point To Point Process Completed", "Manual Screen", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PointToPointProcessCompleted"),
+                    Localization.LocalizationProvider.GetString("ManualScreen"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
 
 
 
@@ -1482,7 +1587,12 @@ namespace Master.UI
             {
                 if (!TCPObj.IsConnected)
                 {
-                    MessageBox.Show("Connection failed", "TCP Trigger", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("Connection failed", "TCP Trigger", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("ConnectionFailed"),
+                        Localization.LocalizationProvider.GetString("TCPTrigger"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                     return;
                 }
                 if (!string.IsNullOrEmpty(txtSendCmd.Text))
@@ -1498,7 +1608,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Send is empty", "TCP Trigger", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("Send is empty", "TCP Trigger", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SendIsEmpty"),
+                        Localization.LocalizationProvider.GetString("TCPTrigger"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                     return;
                 }
             }
@@ -1535,7 +1650,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("can't connect !. selected item is empty");
+                    //MessageBox.Show("can't connect !. selected item is empty");
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("CannotConnectSelectedItemIsEmpty"),
+                        Localization.LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                     return;
                 }
 
@@ -1577,7 +1697,13 @@ namespace Master.UI
                 //ObjectList.Senddata_Grad_Verfy(txtScannerSend.Text);
                 if (!TCPObj.IsConnected)
                 {
-                    MessageBox.Show("Connection failed", "TCP Trigger", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("Connection failed", "TCP Trigger", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("ConnectionFailed"),
+                        Localization.LocalizationProvider.GetString("TCPTrigger"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
+
                     return;
                 }
 
@@ -1802,7 +1928,12 @@ namespace Master.UI
             {
                 if (!stepper.AlarmHappen)
                 {
-                    MessageBox.Show("Clear Alarm!", "", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                    //MessageBox.Show("Clear Alarm!", "", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("ClearAlarm"),
+                        Localization.LocalizationProvider.GetString("Information"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Exclamation);
                     return;
                 }
                 bool success = stepper.Forward();
@@ -1816,7 +1947,12 @@ namespace Master.UI
             {
                 if (!stepper.AlarmHappen)
                 {
-                    MessageBox.Show("Clear Alarm!", "", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                    //MessageBox.Show("Clear Alarm!", "", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("ClearAlarm"),
+                        Localization.LocalizationProvider.GetString("Information"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Exclamation);
                     return;
                 }
 
@@ -2092,7 +2228,12 @@ namespace Master.UI
             {
                 if (ConfigGlobalClass.DI[(int)EInput.Conv_Carr_Inplace_Pres_Fb])
                 {
-                    MessageBox.Show("Another Pallet is Inside Please Reset and Try Again", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Another Pallet is Inside Please Reset and Try Again", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("AnotherPalletIsInsidePleaseResetAndTryAgain"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     Logger.WriteLog(Logger.LogType.Running, "Manual Laser Marking", "Step-1 Stopping Position", "Another Pallet is Inside Please Reset and Try Again", "");
                     return;
                 }
@@ -2120,7 +2261,12 @@ namespace Master.UI
                             ScannerTrigger.Enabled = false;
                             step2box.Enabled = false;
                             step1box.Enabled = true;
-                            MessageBox.Show("Butting Sensor Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            //MessageBox.Show("Butting Sensor Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("ButtingSensorNotSensed"),
+                                Localization.LocalizationProvider.GetString("Error"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
                         }
                     }
                     else
@@ -2128,7 +2274,12 @@ namespace Master.UI
                         ScannerTrigger.Enabled = false;
                         step2box.Enabled = false;
                         step1box.Enabled = true;
-                        MessageBox.Show("Lifte LH/RH Stopping Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Lifte LH/RH Stopping Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("LifterLHRHStoppingPositionNotSensed"),
+                            Localization.LocalizationProvider.GetString("Error"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                     }
                 }
                 else
@@ -2136,7 +2287,12 @@ namespace Master.UI
                     ScannerTrigger.Enabled = false;
                     step2box.Enabled = false;
                     step1box.Enabled = true;
-                    MessageBox.Show("Lifter LH/RH Stopping Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Lifter LH/RH Stopping Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("LifterLHRHStoppingPositionNotSensed"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                 }
             }
             catch (Exception ex)
@@ -2316,14 +2472,25 @@ namespace Master.UI
                     {
                         step3box.Enabled = true;
                         step4box.Enabled = false;
-                        MessageBox.Show("Lifter LH/RH Lifting Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Lifter LH/RH Lifting Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("LifterLHRHLiftingPositionNotSensed"),
+                            Localization.LocalizationProvider.GetString("Error"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                     }
                 }
                 else
                 {
                     step3box.Enabled = true;
                     step4box.Enabled = false;
-                    MessageBox.Show("Lifter LH/RH Lifting Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Lifter LH/RH Lifting Position Not Sensed", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("LifterLHRHLiftingPositionNotSensed"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+
                 }
             }
             catch (Exception ex)
@@ -2365,7 +2532,12 @@ namespace Master.UI
                     Step_4_generate.Enabled = false;
                     step4box.Enabled = true;
                     step5box.Enabled = false;
-                    MessageBox.Show("Please Provide Job Number to Proceed!!", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("Please Provide Job Number to Proceed!!", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseProvideJobNumberToProceed"),
+                        Localization.LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                 }
             }
             catch (Exception ex)
@@ -2392,7 +2564,14 @@ namespace Master.UI
                     if (auth.ShowDialog(this) == DialogResult.OK)
                     {
                         UserInfo currentUser = auth.LoggedInUser;
-                        MessageBox.Show($"Authorized by: {currentUser.UserName}");
+                        //MessageBox.Show($"Authorized by: {currentUser.UserName}");
+                        MessageBox.Show(
+                            string.Format(
+                                Localization.LocalizationProvider.GetString("AuthorizedBy"),
+                                currentUser.UserName),
+                            Localization.LocalizationProvider.GetString("Information"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                     else
                     {
@@ -2441,7 +2620,12 @@ namespace Master.UI
                 {
                     Step_4_generate.Enabled = true;
                     step_4_save.Enabled = false;
-                    MessageBox.Show("No Data Found from DB.. Kindly proceed with Manual Writting", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("No Data Found from DB.. Kindly proceed with Manual Writting", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("NoDataFoundFromDBKindlyProceedWithManualWriting"),
+                        Localization.LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
 
@@ -2478,7 +2662,12 @@ namespace Master.UI
         {
             try
             {
-                DialogResult popup = MessageBox.Show("Do you Want to save the Details for Marking?..", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                //DialogResult popup = MessageBox.Show("Do you Want to save the Details for Marking?..", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                DialogResult popup = MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("DoYouWantToSaveTheDetailsForMarking"),
+                    Localization.LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question);
 
                 if (popup == DialogResult.Yes)
                 {
@@ -2524,7 +2713,12 @@ namespace Master.UI
                             #region Running Log
                             Logger.WriteLog(Logger.LogType.Running, "Manual Laser Marking", "Step-5 Data Assign", "No Cavity has been selected", "");
                             #endregion
-                            MessageBox.Show("Select At lease One Cavity", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            //MessageBox.Show("Select At lease One Cavity", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("SelectAtLeastOneCavity"),
+                                Localization.LocalizationProvider.GetString("Warning"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
                         }
                     }
                 }
@@ -2568,7 +2762,12 @@ namespace Master.UI
         {
             try
             {
-                DialogResult popup = MessageBox.Show("Do You want to procced with Manual Marking", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                //DialogResult popup = MessageBox.Show("Do You want to procced with Manual Marking", "Warning", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                DialogResult popup = MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("DoYouWantToProceedWithManualMarking"),
+                    Localization.LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question);
 
                 #region Running Log
                 Logger.WriteLog(Logger.LogType.Running, "Manual Laser Marking", "Step-6 Manual Marking", "Confirmation Popup popped", "");
@@ -2886,7 +3085,12 @@ namespace Master.UI
                 step1box.Enabled = true;
                 step7box.Enabled = false;
 
-                MessageBox.Show("Pallet Exited Successfully");
+                //MessageBox.Show("Pallet Exited Successfully");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("PalletExitedSuccessfully"),
+                    Localization.LocalizationProvider.GetString("Information"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
 
                 Reset_Process_Click(Reset_Process, EventArgs.Empty);
 
@@ -3272,7 +3476,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Please Provide Unit Serial Number", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Provide Unit Serial Number", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseProvideUnitSerialNumber"),
+                        Localization.LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     motext.Text = "NA";
                 }
 
@@ -3302,7 +3511,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Please Provide Unit Serial Number", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Provide Unit Serial Number", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseProvideUnitSerialNumber"),
+                        Localization.LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     isnTxt.Text = "NA";
                 }
             }
@@ -3332,7 +3546,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Please provide ISerialNumbers..", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    // MessageBox.Show("Please provide ISerialNumbers..", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                         Localization.LocalizationProvider.GetString("PleaseProvideISerialNumbers"),
+                         Localization.LocalizationProvider.GetString("Warning"),
+                         MessageBoxButtons.OK,
+                         MessageBoxIcon.Error);
                     uploadtxt.Text = "NA";
                 }
             }
@@ -3370,7 +3589,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Please provide Unit Serial Number..", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please provide Unit Serial Number..", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseProvideUnitSerialNumber"),
+                        Localization.LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     btnUpload.Enabled = false;
                     isnsTextUpload.Text = "NA";
                 }

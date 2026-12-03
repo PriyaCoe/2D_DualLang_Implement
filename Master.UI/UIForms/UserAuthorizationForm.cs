@@ -34,7 +34,12 @@ namespace Master.UI.UIForms
             }
             else
             {
-                MessageBox.Show("Invalid Username or Password.");
+                //MessageBox.Show("Invalid Username or Password.");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("InvalidUsernameOrPassword"),
+                    Localization.LocalizationProvider.GetString("Login"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
