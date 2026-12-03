@@ -1968,18 +1968,6 @@
   <data name="RecipePosition_Y_Axis_Top_Gantry_Servo" xml:space="preserve">
     <value>顶部龙门Y轴伺服</value>
   </data>
-  <data name="lblAxisHome" xml:space="preserve">
-    <value>Axis之家</value>
-  </data>
-  <data name="lblCycletimeHm" xml:space="preserve">
-    <value>周期时间</value>
-  </data>
-  <data name="lblMoNumber" xml:space="preserve">
-    <value>Mo号</value>
-  </data>
-  <data name="Device_Gantry_YAxisGantryParam" xml:space="preserve">
-    <value>Y轴龙门参数</value>
-  </data>
   <data name="Front_Cyc_Start_Fb" xml:space="preserve">
     <value>前循环启动反馈</value>
   </data>
@@ -2001,7 +1989,7 @@
   <data name="Back_Door_Switch_Open_Fb" xml:space="preserve">
     <value>后门开关反馈</value>
   </data>
-  <data name="Spare_X7" xml:space="preserve">
+  <data name="X7_Spare_X7" xml:space="preserve">
     <value>备用X7</value>
   </data>
   <data name="Conv_Carr_Ety_Pres_Fb" xml:space="preserve">
@@ -2040,7 +2028,7 @@
   <data name="Conv_Rdy_To_Rec_Exit_Side" xml:space="preserve">
     <value>输送准备接收出口侧</value>
   </data>
-  <data name="Spare_X20" xml:space="preserve">
+  <data name="X20_Spare_X20" xml:space="preserve">
     <value>备用X20</value>
   </data>
   <data name="Gvs_Front_Dor_Switch_Opn_Fb" xml:space="preserve">
@@ -2070,13 +2058,13 @@
   <data name="Gvs_Carr_Stoper_Up_Fb" xml:space="preserve">
     <value>GVS小车停止器上升反馈</value>
   </data>
-  <data name="Spare_X30" xml:space="preserve">
+  <data name="X30_Spare_X30" xml:space="preserve">
     <value>备用X30</value>
   </data>
-  <data name="Spare_X31" xml:space="preserve">
+  <data name="X31_Spare_X31" xml:space="preserve">
     <value>备用X31</value>
   </data>
-  <data name="Spare_X32" xml:space="preserve">
+  <data name="X32_Spare_X32" xml:space="preserve">
     <value>备用X32</value>
   </data>
   <data name="Laser_Head_Error" xml:space="preserve">
@@ -2091,19 +2079,19 @@
   <data name="Machine_Lamp_ON" xml:space="preserve">
     <value>机器灯开启</value>
   </data>
-  <data name="Spare_X37" xml:space="preserve">
+  <data name="X37_Spare_X37" xml:space="preserve">
     <value>备用X37</value>
   </data>
-  <data name="Spare_X38" xml:space="preserve">
+  <data name="X38_Spare_X38" xml:space="preserve">
     <value>备用X38</value>
   </data>
-  <data name="Spare_X39" xml:space="preserve">
+  <data name="X39_Spare_X39" xml:space="preserve">
     <value>备用X39</value>
   </data>
-  <data name="Spare_X40" xml:space="preserve">
+  <data name="X40_Spare_X40" xml:space="preserve">
     <value>备用X40</value>
   </data>
-  <data name="Spare_X41" xml:space="preserve">
+  <data name="X41_Spare_X41" xml:space="preserve">
     <value>备用X41</value>
   </data>
   <data name="Back_E_Stop_Fb" xml:space="preserve">
@@ -2112,19 +2100,16 @@
   <data name="Surge_Ars_Fb" xml:space="preserve">
     <value>浪涌保护反馈</value>
   </data>
-  <data name="Spare_X44" xml:space="preserve">
-    <value>备用X44</value>
-  </data>
-  <data name="Spare_X45" xml:space="preserve">
+  <data name="X45_Spare_X45" xml:space="preserve">
     <value>备用X45</value>
   </data>
-  <data name="Spare_X46" xml:space="preserve">
+  <data name="X46_Spare_X46" xml:space="preserve">
     <value>备用X46</value>
   </data>
-  <data name="Spare_X47" xml:space="preserve">
+  <data name="X47_Spare_X47" xml:space="preserve">
     <value>备用X47</value>
   </data>
-  <data name="Spare_X48" xml:space="preserve">
+  <data name="X48_Spare_X48" xml:space="preserve">
     <value>备用X48</value>
   </data>
   <data name="Frs_Cyc_Strt_Lmp_On" xml:space="preserve">
@@ -2157,10 +2142,10 @@
   <data name="Bar_Light_On_Command" xml:space="preserve">
     <value>条形灯开启指令</value>
   </data>
-  <data name="Spare_Y10" xml:space="preserve">
+  <data name="Y10_Spare_Y10" xml:space="preserve">
     <value>备用Y10</value>
   </data>
-  <data name="Spare_Y11" xml:space="preserve">
+  <data name="Y11_Spare_Y11" xml:space="preserve">
     <value>备用Y11</value>
   </data>
   <data name="Carr_Conv_Rdy_To_Rece_Ety_Side" xml:space="preserve">
@@ -2181,94 +2166,681 @@
   <data name="GVS_Machine_Lamp_ON" xml:space="preserve">
     <value>GVS机器灯开启</value>
   </data>
-  <data name="Spare_Y18" xml:space="preserve">
+  <data name="Y18_Spare_Y18" xml:space="preserve">
     <value>备用Y18</value>
   </data>
-  <data name="Spare_Y19" xml:space="preserve">
+  <data name="Y19_Spare_Y19" xml:space="preserve">
     <value>备用Y19</value>
   </data>
-  <data name="Spare_Y20" xml:space="preserve">
+  <data name="Y20_Spare_Y20" xml:space="preserve">
     <value>备用Y20</value>
   </data>
-  <data name="Spare_Y21" xml:space="preserve">
+  <data name="Y21_Spare_Y21" xml:space="preserve">
     <value>备用Y21</value>
   </data>
-  <data name="Spare_Y22" xml:space="preserve">
+  <data name="Y22_Spare_Y22" xml:space="preserve">
     <value>备用Y22</value>
   </data>
-  <data name="Spare_Y23" xml:space="preserve">
+  <data name="Y23_Spare_Y23" xml:space="preserve">
     <value>备用Y23</value>
   </data>
-  <data name="Spare_Y24" xml:space="preserve">
+  <data name="Y24_Spare_Y24" xml:space="preserve">
     <value>备用Y24</value>
   </data>
-  <data name="Spare_Y25" xml:space="preserve">
+  <data name="Y25_Spare_Y25" xml:space="preserve">
     <value>备用Y25</value>
   </data>
-  <data name="Spare_Y26" xml:space="preserve">
+  <data name="Y26_Spare_Y26" xml:space="preserve">
     <value>备用Y26</value>
   </data>
-  <data name="Spare_Y27" xml:space="preserve">
+  <data name="Y27_Spare_Y27" xml:space="preserve">
     <value>备用Y27</value>
   </data>
-  <data name="Spare_Y28" xml:space="preserve">
+  <data name="Y28_Spare_Y28" xml:space="preserve">
     <value>备用Y28</value>
   </data>
-  <data name="Spare_Y29" xml:space="preserve">
+  <data name="Y29_Spare_Y29" xml:space="preserve">
     <value>备用Y29</value>
   </data>
-  <data name="Spare_Y30" xml:space="preserve">
+  <data name="Y30_Spare_Y30" xml:space="preserve">
     <value>备用Y30</value>
   </data>
-  <data name="Spare_Y31" xml:space="preserve">
+  <data name="Y31_Spare_Y31" xml:space="preserve">
     <value>备用Y31</value>
   </data>
-  <data name="Spare_Y32" xml:space="preserve">
+  <data name="Y32_Spare_Y32" xml:space="preserve">
     <value>备用Y32</value>
   </data>
-  <data name="Spare_Y33" xml:space="preserve">
+  <data name="Y33_Spare_Y33" xml:space="preserve">
     <value>备用Y33</value>
   </data>
-  <data name="Spare_Y34" xml:space="preserve">
+  <data name="Y34_Spare_Y34" xml:space="preserve">
     <value>备用Y34</value>
   </data>
-  <data name="Spare_Y35" xml:space="preserve">
+  <data name="Y35_Spare_Y35" xml:space="preserve">
     <value>备用Y35</value>
   </data>
-  <data name="Spare_Y36" xml:space="preserve">
+  <data name="Y36_Spare_Y36" xml:space="preserve">
     <value>备用Y36</value>
   </data>
-  <data name="Spare_Y37" xml:space="preserve">
+  <data name="Y37_Spare_Y37" xml:space="preserve">
     <value>备用Y37</value>
   </data>
-  <data name="Spare_Y38" xml:space="preserve">
+  <data name="Y38_Spare_Y38" xml:space="preserve">
     <value>备用Y38</value>
   </data>
-  <data name="Spare_Y39" xml:space="preserve">
+  <data name="Y39_Spare_Y39" xml:space="preserve">
     <value>备用Y39</value>
   </data>
-  <data name="Spare_Y40" xml:space="preserve">
+  <data name="Y40_Spare_Y40" xml:space="preserve">
     <value>备用Y40</value>
   </data>
-  <data name="Spare_Y41" xml:space="preserve">
+  <data name="Y41_Spare_Y41" xml:space="preserve">
     <value>备用Y41</value>
   </data>
-  <data name="Spare_Y42" xml:space="preserve">
+  <data name="Y42_Spare_Y42" xml:space="preserve">
     <value>备用Y42</value>
   </data>
-  <data name="Spare_Y43" xml:space="preserve">
+  <data name="Y43_Spare_Y43" xml:space="preserve">
     <value>备用Y43</value>
   </data>
-  <data name="Spare_Y44" xml:space="preserve">
+  <data name="Y44_Spare_Y44" xml:space="preserve">
     <value>备用Y44</value>
   </data>
-  <data name="Spare_Y45" xml:space="preserve">
+  <data name="Y45_Spare_Y45" xml:space="preserve">
     <value>备用Y45</value>
   </data>
-  <data name="Spare_Y46" xml:space="preserve">
+  <data name="Y46_Spare_Y46" xml:space="preserve">
     <value>备用Y46</value>
   </data>
-  <data name="Spare_Y47" xml:space="preserve">
+  <data name="Y47_Spare_Y47" xml:space="preserve">
     <value>备用Y47</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="FailedToOpenControlBoard" xml:space="preserve">
+    <value>错误！无法打开控制板！</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="SelectTheMode" xml:space="preserve">
+    <value>请选择模式</value>
+  </data>
+  <data name="SelectValidDate" xml:space="preserve">
+    <value>请选择有效日期</value>
+  </data>
+  <data name="NoDataAvailable" xml:space="preserve">
+    <value>没有可用数据</value>
+  </data>
+  <data name="UnexpectedErrorWhileLoadingAlarmData" xml:space="preserve">
+    <value>加载报警数据时发生意外错误：</value>
+  </data>
+  <data name="PleaseSelectShift" xml:space="preserve">
+    <value>请选择班次</value>
+  </data>
+  <data name="AlarmReport" xml:space="preserve">
+    <value>报警报告</value>
+  </data>
+  <data name="FailedToLoadAlarmReport" xml:space="preserve">
+    <value>加载报警报告失败：</value>
+  </data>
+  <data name="FailedToSaveAlarmReport" xml:space="preserve">
+    <value>保存报警报告失败</value>
+  </data>
+  <data name="FailedToResetFields" xml:space="preserve">
+    <value>重置字段失败：</value>
+  </data>
+  <data name="DoYouWantToStartTheHomingProcess" xml:space="preserve">
+    <value>您要开始回零过程吗？</value>
+  </data>
+  <data name="Confirmation" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="NoAlarmDefinitionsLoaded" xml:space="preserve">
+    <value>未加载报警定义</value>
+  </data>
+  <data name="TestAlarm" xml:space="preserve">
+    <value>报警测试</value>
+  </data>
+  <data name="DoYouWantToClearAllData" xml:space="preserve">
+    <value>您要清除所有数据吗？</value>
+  </data>
+  <data name="FailedToLoadSettings" xml:space="preserve">
+    <value>加载设置失败。</value>
+  </data>
+  <data name="ResxFilesNotFoundAt" xml:space="preserve">
+    <value>在以下路径中未找到 Resx 文件：</value>
+  </data>
+  <data name="StringsLoadedSuccessfully" xml:space="preserve">
+    <value>字符串加载成功！</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="ErrorLoadingStrings" xml:space="preserve">
+    <value>加载字符串时出错：</value>
+  </data>
+  <data name="AreYouSureYouWantToSaveAllChangesToTheResxFiles" xml:space="preserve">
+    <value>您确定要保存对 Resx 文件的所有更改吗？</value>
+  </data>
+  <data name="ConfirmSave" xml:space="preserve">
+    <value>确认保存</value>
+  </data>
+  <data name="ChangesSavedSuccessfully" xml:space="preserve">
+    <value>更改已成功保存！</value>
+  </data>
+  <data name="ErrorSavingChanges" xml:space="preserve">
+    <value>保存更改时出错：</value>
+  </data>
+  <data name="StringWithThisKeyAlreadyExists" xml:space="preserve">
+    <value>具有此键的字符串已存在！</value>
+  </data>
+  <data name="DuplicateKey" xml:space="preserve">
+    <value>重复键</value>
+  </data>
+  <data name="PleaseSelectARowToDelete" xml:space="preserve">
+    <value>请选择要删除的行。</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>未选择</value>
+  </data>
+  <data name="AreYouSureYouWantToDeleteTheSelectedStrings" xml:space="preserve">
+    <value>您确定要删除所选字符串吗？</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>确认删除</value>
+  </data>
+  <data name="AreYouSureYouWantToDiscardAllUnsavedChanges" xml:space="preserve">
+    <value>您确定要放弃所有未保存的更改吗？</value>
+  </data>
+  <data name="ConfirmReset" xml:space="preserve">
+    <value>确认重置</value>
+  </data>
+  <data name="ChangesDiscardedReloadedFromFile" xml:space="preserve">
+    <value>更改已放弃，已从文件重新加载。</value>
+  </data>
+  <data name="ResetComplete" xml:space="preserve">
+    <value>重置完成</value>
+  </data>
+  <data name="YouHaveUnsavedChangesDoYouWantToSaveBeforeClosing" xml:space="preserve">
+    <value>您有未保存的更改。关闭前是否要保存？</value>
+  </data>
+  <data name="UnsavedChanges" xml:space="preserve">
+    <value>未保存的更改</value>
+  </data>
+  <data name="StringKeyIsRequired" xml:space="preserve">
+    <value>字符串键为必填项。</value>
+  </data>
+  <data name="Validation" xml:space="preserve">
+    <value>验证</value>
+  </data>
+  <data name="ErrorSwitchingLanguage" xml:space="preserve">
+    <value>切换语言时出错：</value>
+  </data>
+  <data name="ApplicationDidNotCloseProperly" xml:space="preserve">
+    <value>应用程序未正确关闭：</value>
+  </data>
+  <data name="UnableToMinimiseApplication" xml:space="preserve">
+    <value>无法最小化应用程序：</value>
+  </data>
+  <data name="FolderNotFound" xml:space="preserve">
+    <value>未找到文件夹：</value>
+  </data>
+  <data name="RunningLogFilePathIsEmpty" xml:space="preserve">
+    <value>运行日志文件路径为空</value>
+  </data>
+  <data name="UnableToOpenMenuHomingInProgress" xml:space="preserve">
+    <value>由于回零过程正在进行，无法打开 {0}。</value>
+  </data>
+  <data name="UnableToOpenMenuAutoSequenceInProgress" xml:space="preserve">
+    <value>由于自动运行序列正在进行，无法打开 {0}。</value>
+  </data>
+  <data name="UnableToOpenMenuAutoSequencePaused" xml:space="preserve">
+    <value>由于自动运行序列已暂停，无法打开 {0}。请先停止该序列。</value>
+  </data>
+  <data name="LightControlRecipeCSVFileNotFound" xml:space="preserve">
+    <value>未找到灯光控制配方 CSV 文件：</value>
+  </data>
+  <data name="PleaseEnterSpeed" xml:space="preserve">
+    <value>请输入速度</value>
+  </data>
+  <data name="ManualScreen" xml:space="preserve">
+    <value>手动画面</value>
+  </data>
+  <data name="PleaseEnterPosition" xml:space="preserve">
+    <value>请输入位置</value>
+  </data>
+  <data name="PleaseEnterValidSpeedRange" xml:space="preserve">
+    <value>请输入大于 0 且小于轴参数速度的速度值</value>
+  </data>
+  <data name="KindlyEnterTheTargetPosition" xml:space="preserve">
+    <value>请输入目标位置</value>
+  </data>
+  <data name="Movement" xml:space="preserve">
+    <value>运动</value>
+  </data>
+  <data name="PleaseEnterTheVelocityForHoming" xml:space="preserve">
+    <value>请输入回零速度</value>
+  </data>
+  <data name="Homing" xml:space="preserve">
+    <value>回零</value>
+  </data>
+  <data name="PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed" xml:space="preserve">
+    <value>请输入大于 0 且小于轴参数速度的速度值</value>
+  </data>
+  <data name="PleaseEnterStartPosition" xml:space="preserve">
+    <value>请输入起始位置</value>
+  </data>
+  <data name="PleaseEnterEndPosition" xml:space="preserve">
+    <value>请输入结束位置</value>
+  </data>
+  <data name="PleaseEnterWaitingTimeGreaterThanZeroLessThan" xml:space="preserve">
+    <value>请输入大于 0 且小于 {0} 的等待时间
+Manual Screen → 手动界面</value>
+  </data>
+  <data name="PleaseEnterIterationCountGreaterThanZeroLessThan" xml:space="preserve">
+    <value>请输入大于 0 且小于 {0} 的迭代次数</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>连接失败</value>
+  </data>
+  <data name="TCPTrigger" xml:space="preserve">
+    <value>TCP触发器</value>
+  </data>
+  <data name="SendIsEmpty" xml:space="preserve">
+    <value>发送内容为空</value>
+  </data>
+  <data name="CannotConnectSelectedItemIsEmpty" xml:space="preserve">
+    <value>无法连接！所选项目为空。</value>
+  </data>
+  <data name="ClearAlarm" xml:space="preserve">
+    <value>报警已清除！</value>
+  </data>
+  <data name="AnotherPalletIsInsidePleaseResetAndTryAgain" xml:space="preserve">
+    <value>内部已有另一个托盘。请复位后重试。</value>
+  </data>
+  <data name="ButtingSensorNotSensed" xml:space="preserve">
+    <value>未检测到对接传感器信号</value>
+  </data>
+  <data name="LifterLHRHStoppingPositionNotSensed" xml:space="preserve">
+    <value>未检测到升降机左侧/右侧停止位置</value>
+  </data>
+  <data name="LifterLHRHLiftingPositionNotSensed" xml:space="preserve">
+    <value>未检测到升降机左侧/右侧抬升位置信号</value>
+  </data>
+  <data name="PleaseProvideJobNumberToProceed" xml:space="preserve">
+    <value>请提供作业编号以继续！！</value>
+  </data>
+  <data name="AuthorizedBy" xml:space="preserve">
+    <value>授权人：{0}</value>
+  </data>
+  <data name="NoDataFoundFromDBKindlyProceedWithManualWriting" xml:space="preserve">
+    <value>数据库中未找到数据。请继续手动输入。</value>
+  </data>
+  <data name="DoYouWantToSaveTheDetailsForMarking" xml:space="preserve">
+    <value>您要保存打标详细信息吗？</value>
+  </data>
+  <data name="SelectAtLeastOneCavity" xml:space="preserve">
+    <value>请至少选择一个型腔</value>
+  </data>
+  <data name="DoYouWantToProceedWithManualMarking" xml:space="preserve">
+    <value>您要继续进行手动打标吗？</value>
+  </data>
+  <data name="PalletExitedSuccessfully" xml:space="preserve">
+    <value>托盘已成功退出</value>
+  </data>
+  <data name="PleaseProvideUnitSerialNumber" xml:space="preserve">
+    <value>请提供产品序列号</value>
+  </data>
+  <data name="PleaseProvideISerialNumbers" xml:space="preserve">
+    <value>请提供产品序列号。</value>
+  </data>
+  <data name="NoDataModified" xml:space="preserve">
+    <value>没有修改任何数据！</value>
+  </data>
+  <data name="DoYouWantToSaveTheData" xml:space="preserve">
+    <value>您要保存数据吗？</value>
+  </data>
+  <data name="DataSavedSuccessfully" xml:space="preserve">
+    <value>数据保存成功！</value>
+  </data>
+  <data name="SelectValidGantryToSaveRecipeParam" xml:space="preserve">
+    <value>请选择有效的龙门架以保存配方参数</value>
+  </data>
+  <data name="RecipeParamFileIsMissing" xml:space="preserve">
+    <value>配方参数文件丢失</value>
+  </data>
+  <data name="RecipeGroupManagerSoftware" xml:space="preserve">
+    <value>配方组管理软件</value>
+  </data>
+  <data name="CSVFileNotFound" xml:space="preserve">
+    <value>未找到 CSV 文件</value>
+  </data>
+  <data name="ServoIsDisabled" xml:space="preserve">
+    <value>伺服已禁用</value>
+  </data>
+  <data name="RecipeScreen" xml:space="preserve">
+    <value>配方界面</value>
+  </data>
+  <data name="KindlyEnterTheValidTargetPosition" xml:space="preserve">
+    <value>请输入有效的目标位置</value>
+  </data>
+  <data name="Recipe" xml:space="preserve">
+    <value>配方</value>
+  </data>
+  <data name="AxisIsNotSelected" xml:space="preserve">
+    <value>未选择轴</value>
+  </data>
+  <data name="PleaseSelectValidDate" xml:space="preserve">
+    <value>请选择有效日期</value>
+  </data>
+  <data name="MshHeader" xml:space="preserve">
+    <value>生产报告</value>
+  </data>
+  <data name="PleaseEnterBarcode" xml:space="preserve">
+    <value>请输入条码</value>
+  </data>
+  <data name="ProductionData" xml:space="preserve">
+    <value>生产数据</value>
+  </data>
+  <data name="FailedToSaveProductionData" xml:space="preserve">
+    <value>保存生产数据失败</value>
+  </data>
+  <data name="MachineHealth" xml:space="preserve">
+    <value>设备健康状态</value>
+  </data>
+  <data name="FailedToSaveMachineHealth" xml:space="preserve">
+    <value>保存机器健康状态失败</value>
+  </data>
+  <data name="MachineStatus" xml:space="preserve">
+    <value>机器状态</value>
+  </data>
+  <data name="FailedToSaveMachineStatus" xml:space="preserve">
+    <value>保存机器状态失败</value>
+  </data>
+  <data name="AxisParametersSavedSuccessfully" xml:space="preserve">
+    <value>轴参数保存成功！</value>
+  </data>
+  <data name="PleaseFillTheData" xml:space="preserve">
+    <value>请填写数据</value>
+  </data>
+  <data name="SequenceStoppedNeedToStartAgainForSelectedMode" xml:space="preserve">
+    <value>序列已停止。您需要为所选模式重新启动：{0}。是否继续？</value>
+  </data>
+  <data name="ConfirmModeChange" xml:space="preserve">
+    <value>确认模式更改</value>
+  </data>
+  <data name="ModeChangedPleaseStartTheSequenceAgain" xml:space="preserve">
+    <value>模式已更改为 {0}。请重新启动该序列。</value>
+  </data>
+  <data name="ModeChanged" xml:space="preserve">
+    <value>模式已更改</value>
+  </data>
+  <data name="DeviceSettingsSavedSuccessfully" xml:space="preserve">
+    <value>设备设置保存成功！</value>
+  </data>
+  <data name="PDCAParametersForProductionSavedSuccessfully" xml:space="preserve">
+    <value>生产用 PDCA 参数保存成功！</value>
+  </data>
+  <data name="PDCAParametersForCPKSavedSuccessfully" xml:space="preserve">
+    <value>CPK 用 PDCA 参数保存成功！</value>
+  </data>
+  <data name="PDCAParametersForGRRSavedSuccessfully" xml:space="preserve">
+    <value>GRR 用 PDCA 参数保存成功！</value>
+  </data>
+  <data name="VisionSettingsSavedSuccessfully" xml:space="preserve">
+    <value>视觉设置保存成功！</value>
+  </data>
+  <data name="DetailsUpdatedSuccessfully" xml:space="preserve">
+    <value>详细信息更新成功</value>
+  </data>
+  <data name="UserAddedSuccessfully" xml:space="preserve">
+    <value>用户添加成功</value>
+  </data>
+  <data name="UserUpdatedSuccessfully" xml:space="preserve">
+    <value>用户更新成功</value>
+  </data>
+  <data name="UserDeletedSuccessfully" xml:space="preserve">
+    <value>用户删除成功</value>
+  </data>
+  <data name="DataCleared" xml:space="preserve">
+    <value>数据已清除</value>
+  </data>
+  <data name="SavedSuccessfully" xml:space="preserve">
+    <value>保存成功</value>
+  </data>
+  <data name="AlarmFileNotFound" xml:space="preserve">
+    <value>未找到报警文件</value>
+  </data>
+  <data name="AccessDeniedOnlyAdminUsersCanAccessLocalizationEditor" xml:space="preserve">
+    <value>访问被拒绝。只有管理员用户可以访问本地化编辑器。</value>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>权限被拒绝</value>
+  </data>
+  <data name="ErrorOpeningLocalizationEditor" xml:space="preserve">
+    <value>打开本地化编辑器时出错：</value>
+  </data>
+  <data name="InvalidUsernameOrPassword" xml:space="preserve">
+    <value>用户名或密码无效。</value>
+  </data>
+  <data name="NewUserAddedSuccessfully" xml:space="preserve">
+    <value>新用户添加成功</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="ConfirmationBox" xml:space="preserve">
+    <value>确认框</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="CsvDataEmpty" xml:space="preserve">
+    <value>CSV数据为空。</value>
+  </data>
+  <data name="NoDataToExport" xml:space="preserve">
+    <value>没有可导出的数据。</value>
+  </data>
+  <data name="ErrorSavingFile" xml:space="preserve">
+    <value>保存文件时出错</value>
+  </data>
+  <data name="AlarmDefinitionMissing" xml:space="preserve">
+    <value>报警信息定义不足，部分报警定义缺失。</value>
+  </data>
+  <data name="Hint" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="AlarmDefinitionInsufficient" xml:space="preserve">
+    <value>报警信息定义数量不足。</value>
+  </data>
+  <data name="LoadAlarmCodeError" xml:space="preserve">
+    <value>LoadAlarmCode()发生错误，请重新打开软件。</value>
+  </data>
+  <data name="InputOutputPortNotConfigured" xml:space="preserve">
+    <value>输入或输出端口未配置！</value>
+  </data>
+  <data name="GlobalVariableLoadMachineDetailsError" xml:space="preserve">
+    <value>加载设备配置参数失败，请重新启动软件。</value>
+  </data>
+  <data name="AlarmDefinitionsInsufficient" xml:space="preserve">
+    <value>报警定义数量不足。</value>
+  </data>
+  <data name="Loaded" xml:space="preserve">
+    <value>已加载</value>
+  </data>
+  <data name="Expected" xml:space="preserve">
+    <value>预期数量</value>
+  </data>
+  <data name="MissingAlarmDefinitions" xml:space="preserve">
+    <value>缺少以下报警定义：</value>
+  </data>
+  <data name="CylinderCountMismatch" xml:space="preserve">
+    <value>XML中的气缸总数量与Cylinders枚举定义不匹配。</value>
+  </data>
+  <data name="CylinderConfigError" xml:space="preserve">
+    <value>气缸配置错误：</value>
+  </data>
+  <data name="OutputCountMismatch" xml:space="preserve">
+    <value>EOutput总数量与配置的输出数量不匹配。</value>
+  </data>
+  <data name="AnalogInputCountMismatch" xml:space="preserve">
+    <value>Analog_Input总数量与配置的Analog_Input数量不匹配。</value>
+  </data>
+  <data name="AxisMismatch" xml:space="preserve">
+    <value>轴配置不匹配：请检查轴连接，轴数量不一致。</value>
+  </data>
+  <data name="InputCountMismatch" xml:space="preserve">
+    <value>输入总数量与配置的输入数量不匹配。</value>
+  </data>
+  <data name="ServoCountMismatch" xml:space="preserve">
+    <value>配置中的伺服轴总数量与Servo枚举定义不匹配。</value>
+  </data>
+  <data name="ServoConfigParseError" xml:space="preserve">
+    <value>解析伺服轴配置时发生错误（{0}）：{1}</value>
+  </data>
+  <data name="StepperCountMismatch" xml:space="preserve">
+    <value>XML中的步进电机总数量与StepperEnum枚举定义不匹配。</value>
+  </data>
+  <data name="StepperConfigParseError" xml:space="preserve">
+    <value>解析步进电机配置时发生错误（{0}）：{1}</value>
+  </data>
+  <data name="VacuumCountMismatch" xml:space="preserve">
+    <value>XML中的真空单元总数量与Vacuums枚举定义不匹配。</value>
+  </data>
+  <data name="VacuumConfigError" xml:space="preserve">
+    <value>真空单元配置错误：</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>发生未预期的错误。</value>
+  </data>
+  <data name="MachineInAlarmState" xml:space="preserve">
+    <value>设备当前处于报警状态。请先清除报警后再启动自动运行。</value>
+  </data>
+  <data name="UnableToStartAutoSequence" xml:space="preserve">
+    <value>无法启动自动运行！</value>
+  </data>
+  <data name="EnsureHomingCompleted" xml:space="preserve">
+    <value>请确保回零（Homing）操作已正确完成。</value>
+  </data>
+  <data name="ResumeAutoSequenceConfirmation" xml:space="preserve">
+    <value>是否要以 {0} 模式恢复自动运行流程？</value>
+  </data>
+  <data name="SequenceAlreadyRunning" xml:space="preserve">
+    <value>自动运行流程已在执行中。</value>
+  </data>
+  <data name="StartAutoSequenceConfirmation" xml:space="preserve">
+    <value>是否要以 {0} 模式启动自动运行流程？
+</value>
+  </data>
+  <data name="HomingProcessStopped" xml:space="preserve">
+    <value>回零过程已停止。</value>
+  </data>
+  <data name="LaserNotEtchedProperly" xml:space="preserve">
+    <value>激光蚀刻不完整。</value>
+  </data>
+  <data name="NotConnectedYet" xml:space="preserve">
+    <value>尚未连接。</value>
+  </data>
+  <data name="CardWriteSuccessfully" xml:space="preserve">
+    <value>卡片写入成功。</value>
+  </data>
+  <data name="AlertMessage" xml:space="preserve">
+    <value>提示消息</value>
+  </data>
+  <data name="PleaseTryAgain" xml:space="preserve">
+    <value>请重试！</value>
+  </data>
+  <data name="SomethingWentWrongPleaseTryAgain" xml:space="preserve">
+    <value>发生错误，请重试。</value>
+  </data>
+  <data name="OptCommunicationFileMissing" xml:space="preserve">
+    <value>OPT通信文件丢失。</value>
+  </data>
+  <data name="OptCommunication" xml:space="preserve">
+    <value>OPT通信</value>
+  </data>
+  <data name="FileDataIsEmpty" xml:space="preserve">
+    <value>数据为空！</value>
+  </data>
+  <data name="SerialDetailsFileDataEmpty" xml:space="preserve">
+    <value>数据为空！</value>
+  </data>
+  <data name="XmlFileNotFound" xml:space="preserve">
+    <value>未找到XML文件。</value>
+  </data>
+  <data name="RecipeParamFileMissing" xml:space="preserve">
+    <value>配方参数文件丢失。</value>
+  </data>
+  <data name="ApplicationAlreadyRunning" xml:space="preserve">
+    <value>应用程序已在运行。</value>
+  </data>
+  <data name="ListMismatch" xml:space="preserve">
+    <value>列表不匹配</value>
+  </data>
+  <data name="FirstInputDefinitionNotExist" xml:space="preserve">
+    <value>{0} 控件的第一个输入“{1}”：系统EInput定义不存在，请检查输入配置是否有误。</value>
+  </data>
+  <data name="LastInputDefinitionNotExist" xml:space="preserve">
+    <value>{0} 控件的最后一个输入“{1}”：系统EInput定义不存在，请检查输入配置是否有误。</value>
+  </data>
+  <data name="LastInputPointLessThanFirstInputPoint" xml:space="preserve">
+    <value>{0} 控件的最后输入点序号不能小于第一个输入点序号。</value>
+  </data>
+  <data name="ExceptionMessage" xml:space="preserve">
+    <value>异常：\n{1}\n{2}</value>
+  </data>
+  <data name="FirstOutputDefinitionNotExist" xml:space="preserve">
+    <value>{0} 控件的第一个输出“{1}”：系统 EOutput 定义不存在，请检查配置是否有误。</value>
+  </data>
+  <data name="LastOutputDefinitionNotExist" xml:space="preserve">
+    <value>{0} 控件的最后一个输出“{1}”：系统 EOutput 定义不存在，请检查配置是否有误</value>
+  </data>
+  <data name="LastOutputPointLessThanFirstOutputPoint" xml:space="preserve">
+    <value>控件的最后输出点序号不能小于第一个输出点序号。</value>
+  </data>
+  <data name="ErrorLoadingCylinders" xml:space="preserve">
+    <value>加载气缸时发生错误：</value>
+  </data>
+  <data name="MaximumThreePopupsAllowed" xml:space="preserve">
+    <value>最多允许显示 3 个弹窗。</value>
+  </data>
+  <data name="LimitReached" xml:space="preserve">
+    <value>已达到限制</value>
+  </data>
+  <data name="SelectValidCylinder" xml:space="preserve">
+    <value>请选择有效的气缸。</value>
+  </data>
+  <data name="ErrorLoadingVacuums" xml:space="preserve">
+    <value>加载真空配置时发生错误：</value>
+  </data>
+  <data name="SelectValidVacuum" xml:space="preserve">
+    <value>请选择有效的真空设备。</value>
+  </data>
+  <data name="lblAxisHome" xml:space="preserve">
+    <value>Axis之家</value>
+  </data>
+  <data name="lblCycletimeHm" xml:space="preserve">
+    <value>周期时间</value>
+  </data>
+  <data name="lblMoNumber" xml:space="preserve">
+    <value>Mo号</value>
+  </data>
+  <data name="Device_Gantry_YAxisGantryParam" xml:space="preserve">
+    <value>Y轴龙门参数</value>
+  </data>
+  <data name="X44_Spare_X44" xml:space="preserve">
+    <value>备用X44</value>
   </data>
 </root>

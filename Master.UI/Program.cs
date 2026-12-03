@@ -3,6 +3,7 @@ using Master.AlarmHandler;
 using Master.AutoSequences;
 using Master.Configuration;
 using Master.Sequences.Sequences;
+using Master.UI.Localization;
 using System;
 using System.Threading;
 using System.Windows.Forms;
@@ -64,7 +65,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Application is already running.", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("Application is already running.", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                    LocalizationProvider.GetString("ApplicationAlreadyRunning"),
+                    LocalizationProvider.GetString("Info"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 }
             }
         }

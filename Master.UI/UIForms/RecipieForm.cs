@@ -360,16 +360,31 @@ namespace Master.UI
                         string newrecipeData = ConvertDataTableToCsvString(dt);
                         if (oldrecipeData == newrecipeData)
                         {
-                            MessageBox.Show("No data modified !");
+                            //MessageBox.Show("No data modified !");
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("NoDataModified"),
+                                Localization.LocalizationProvider.GetString("Information"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Information);
                             btnSave.Enabled = false;
                             return;
                         }
-                        DialogResult result = MessageBox.Show("Do you want to save the Data", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                        //DialogResult result = MessageBox.Show("Do you want to save the Data", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                        DialogResult result = MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("DoYouWantToSaveTheData"),
+                            Localization.LocalizationProvider.GetString("Confirmation"),
+                            MessageBoxButtons.YesNo,
+                            MessageBoxIcon.Question);
                         if (result == DialogResult.Yes)
                         {
                             WriteDataTableToCsv(dt, ConfigGlobalClass.Teach_filepath + cmbSelGantry.SelectedValue + "Receipe_Param.csv");
                             ConfigGlobalClass.DIDO.RecepieParamLoad(ConfigGlobalClass.Y_Axis_Param);
-                            MessageBox.Show("Data Saved Successfully !");
+                            //MessageBox.Show("Data Saved Successfully !");
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("DataSavedSuccessfully"),
+                                Localization.LocalizationProvider.GetString("Success"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Information);
                             oldrecipeDt = UIHelper.ConvertCsvStringToDataTable(oldrecipeData);
                             UIHelper.LogCsvChanges(oldrecipeDt, dt,UIGlobalVariable.currentUserName, UIGlobalVariable.currentLoginMode, cmbSelGantry.SelectedValue.ToString().ToLower(), ConfigurationManager.AppSettings["LogFilePath"] + "\\RecipeEditLog.csv");
                             oldrecipeDt = dt;
@@ -378,7 +393,13 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Select valid Gantry to save the Receipe_Param");
+                        //MessageBox.Show("Select valid Gantry to save the Receipe_Param");
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("SelectValidGantryToSaveRecipeParam"),
+                            Localization.LocalizationProvider.GetString("Warning"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Warning);
+
                         return;
                     }
 
@@ -389,15 +410,30 @@ namespace Master.UI
                     String newrobotrecipedata = ConvertDataTableToCsvString(dt);
                     if (UIGlobalVariable.oldrobotrecipedata == newrobotrecipedata)
                     {
-                        MessageBox.Show("No data modified !");
+                        //MessageBox.Show("No data modified !");
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("NoDataModified"),
+                            Localization.LocalizationProvider.GetString("Information"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                         btnSave.Enabled = false;
                         return;
                     }
-                    DialogResult result = MessageBox.Show("Do you want to save the Data", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    //DialogResult result = MessageBox.Show("Do you want to save the Data", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    DialogResult result = MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("DoYouWantToSaveTheData"),
+                        Localization.LocalizationProvider.GetString("Confirmation"),
+                        MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Question);
                     if (result == DialogResult.Yes)
                     {
                         WriteDataTableToCsv(dt, yAxisGantryPath);
-                        MessageBox.Show("Data Saved Successfully !");
+                        //MessageBox.Show("Data Saved Successfully !");
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("DataSavedSuccessfully"),
+                            Localization.LocalizationProvider.GetString("Success"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                         oldroboDt = UIHelper.ConvertCsvStringToDataTable(UIGlobalVariable.oldrobotrecipedata);
                         UIHelper.LogCsvChanges(oldroboDt, dt, UIGlobalVariable.currentUserName, UIGlobalVariable.currentLoginMode, Path.GetFileName(yAxisGantryPath), ConfigurationManager.AppSettings["LogFilePath"] + "\\RecipeEditLog.csv");
                         oldroboDt = dt;
@@ -563,7 +599,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Recipe Param File is missing", "Recipe Group Manager Software", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("Recipe Param File is missing", "Recipe Group Manager Software", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("RecipeParamFileIsMissing"),
+                        Localization.LocalizationProvider.GetString("RecipeGroupManagerSoftware"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)
@@ -696,7 +737,13 @@ namespace Master.UI
 
                         if (!File.Exists(ConfigGlobalClass.Teach_filepath + Selectednode.Name + "Receipe_Param.csv"))
                         {
-                            MessageBox.Show("CSV file not found: " + Selectednode.Name + "Receipe_Param.csv");
+                            //MessageBox.Show("CSV file not found: " + Selectednode.Name + "Receipe_Param.csv");
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("CSVFileNotFound") +
+                                Selectednode.Name + "Receipe_Param.csv",
+                                Localization.LocalizationProvider.GetString("Error"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
                             dgv_PickGantry.DataSource = dt;
                             return;
                         }
@@ -1179,19 +1226,34 @@ namespace Master.UI
                 bool status = ioStatusArray[(int)Advantech_PCIE.MotionIOBit.SVON];
                 if (txtPositionAbs.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please Enter Position", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    return;
+                    //MessageBox.Show("Please Enter Position", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterPosition"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+                                        return;
                 }
                 if (txtetSpeedAbs.Text.Trim() == "")
                 {
-                    MessageBox.Show("Please Enter Speed", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter Speed", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (ServoAxis != null)
                 {
                     if (!status)
                     {
-                        MessageBox.Show("Servo is Disabled", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Servo is Disabled", "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("ServoIsDisabled"),
+                            Localization.LocalizationProvider.GetString("Error"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     double dTargetPos = 0;
@@ -1209,7 +1271,12 @@ namespace Master.UI
                             }
                             else
                             {
-                                MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Recipe Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "Recipe Screen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                MessageBox.Show(
+                                    Localization.LocalizationProvider.GetString("PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed"),
+                                    Localization.LocalizationProvider.GetString("RecipeScreen"),
+                                    MessageBoxButtons.OK,
+                                    MessageBoxIcon.Error);
                                 return;
                             }
 
@@ -1217,12 +1284,23 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Kindly Enter the vaild TargetPosition ", "Receipe", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show("Kindly Enter the vaild TargetPosition ", "Receipe", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("KindlyEnterTheValidTargetPosition"),
+                            Localization.LocalizationProvider.GetString("Recipe"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                 }
                 else
                 {
-                    MessageBox.Show("Axis is not selected ", "Receipe", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("Axis is not selected ", "Receipe", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("AxisIsNotSelected"),
+                        Localization.LocalizationProvider.GetString("Recipe"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
+
 
                 }
             }
@@ -1282,7 +1360,14 @@ namespace Master.UI
                     bool fileexist = File.Exists(ConfigGlobalClass.Teach_filepath + "LightControl_Param.csv");
                     if (!fileexist)
                     {
-                        MessageBox.Show("CSV file not found: " + "LightControl_Param.csv");
+                        //MessageBox.Show("CSV file not found: " + "LightControl_Param.csv");
+                        MessageBox.Show(
+                            string.Format(
+                                Localization.LocalizationProvider.GetString("CSVFileNotFound"),
+                                "LightControl_Param.csv"),
+                            Localization.LocalizationProvider.GetString("Error"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         dataGridView1.DataSource = dt;
                         return;
                     }
@@ -1463,7 +1548,12 @@ namespace Master.UI
                 {
                     if (txtetSpeedAbs.Text.Trim() == "")
                     {
-                        MessageBox.Show("Please Enter Speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                            Localization.LocalizationProvider.GetString("RecipeScreen"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     if (Convert.ToDouble(txtetSpeedAbs.Text) > 0 && Convert.ToDouble(txtetSpeedAbs.Text) <= ConfigGlobalClass.g_lstAxisConfig[axisindex].HomingSpeed)
@@ -1472,7 +1562,12 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed"),
+                            Localization.LocalizationProvider.GetString("RecipeScreen"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     //ServoAxis.Jog(0, Convert.ToDouble(txtJogSpeed.Text), GlobalVariable.g_lstAxisConfig[axisindex].Acc, GlobalVariable.g_lstAxisConfig[axisindex].DeAcc);
@@ -1508,7 +1603,12 @@ namespace Master.UI
                 {
                     if (txtetSpeedAbs.Text.Trim() == "")
                     {
-                        MessageBox.Show("Please Enter Speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterSpeed"),
+                            Localization.LocalizationProvider.GetString("RecipeScreen"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     if (Convert.ToDouble(txtetSpeedAbs.Text) > 0 && Convert.ToDouble(txtetSpeedAbs.Text) <= ConfigGlobalClass.g_lstAxisConfig[axisindex].HomingSpeed)
@@ -1517,7 +1617,12 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("Please Enter Speed greater than 0 and less than Axis Parameter speed", "RecipeScreen", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("PleaseEnterSpeedGreaterThanZeroAndLessThanAxisParameterSpeed"),
+                            Localization.LocalizationProvider.GetString("RecipeScreen"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     //ServoAxis.Jog(1, Convert.ToDouble(txtJogSpeed.Text), GlobalVariable.g_lstAxisConfig[axisindex].Acc, GlobalVariable.g_lstAxisConfig[axisindex].DeAcc);

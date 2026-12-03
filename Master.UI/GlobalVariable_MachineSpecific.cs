@@ -1,10 +1,11 @@
 ﻿using ExceptionLib;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.Data;
+using System.IO;
 using System.Linq;
 using System.Windows.Forms;
-using System.IO;
 
 namespace Master.UI
 {
@@ -130,7 +131,12 @@ namespace Master.UI
                 }
                 else
                 {
-                    MessageBox.Show("Recipe Param File is missing", "Recipe Group Manager Software", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("Recipe Param File is missing", "Recipe Group Manager Software", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                    LocalizationProvider.GetString("RecipeParamFileMissing"),
+                    LocalizationProvider.GetString("RecipeGroupManagerSoftware"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)

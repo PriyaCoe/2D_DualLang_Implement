@@ -1,4 +1,11 @@
-﻿using System;
+﻿using ExceptionLib;
+using HelperClassLib;
+using Master.Configuration;
+using Master.SharedUtilities;
+using Master.UI.Localization;
+using Master.UI.Model;
+using Program;
+using System;
 using System.Collections.Generic;
 using System.Configuration;
 using System.Data;
@@ -10,12 +17,6 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Windows.Forms;
 using System.Xml;
-using ExceptionLib;
-using HelperClassLib;
-using Master.Configuration;
-using Master.SharedUtilities;
-using Master.UI.Model;
-using Program;
 
 namespace Master.UI
 {
@@ -174,14 +175,24 @@ namespace Master.UI
 
                 if (ConfigGlobalClass.InputPortCfg == 0 || ConfigGlobalClass.OutputPortCfg == 0)
                 {
-                    MessageBox.Show("Input or Output Port not Configured!!!");
+                    //MessageBox.Show("Input or Output Port not Configured!!!");
+                    MessageBox.Show(
+                    LocalizationProvider.GetString("InputOutputPortNotConfigured"),
+                    LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
                 }
                 //GlobalVariable.LoadAxes();
             }
             catch (Exception ex)
             {
                 Logger.WriteLog(Logger.LogType.Error, "GlobalVariable", "", ex.Message, ex.ToString());
-                MessageBox.Show("Error: GlobalVariable_LoadMachineDetails()");
+                //MessageBox.Show("Error: GlobalVariable_LoadMachineDetails()");
+                MessageBox.Show(
+                LocalizationProvider.GetString("GlobalVariableLoadMachineDetailsError"),
+                LocalizationProvider.GetString("Error"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
             }
         }
         internal enum MotorType
@@ -407,7 +418,8 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message);
+                //MessageBox.Show(ex.Message);
+                MessageBox.Show(ex.Message,LocalizationProvider.GetString("Error"),MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
         }
@@ -468,7 +480,8 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message);
+                //MessageBox.Show(ex.Message);
+                MessageBox.Show(ex.Message, LocalizationProvider.GetString("Error"), MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
         }
@@ -495,7 +508,8 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message);
+                //MessageBox.Show(ex.Message);
+                MessageBox.Show( ex.Message,LocalizationProvider.GetString("Error"),MessageBoxButtons.OK,MessageBoxIcon.Error);
                 return false;
             }
         }

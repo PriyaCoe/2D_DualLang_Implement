@@ -4,6 +4,7 @@ using System.Drawing;
 using System.IO;
 using System.Text;
 using System.Windows.Forms;
+using Master.UI.Localization;
 
 
 public class GridView
@@ -14,8 +15,9 @@ public class GridView
         {
             if (!File.Exists(filePath))
             {
-                MessageBox.Show("CSV file not found.");
-                return;
+            //MessageBox.Show("CSV file not found.");
+            MessageBox.Show(LocalizationProvider.GetString("CsvFileNotFound"));
+            return;
             }
 
             var lines = File.ReadAllLines(filePath);
@@ -51,7 +53,8 @@ public class GridView
             }
             else
             {
-                MessageBox.Show("CSV Data is Empty !!.");
+            //MessageBox.Show("CSV Data is Empty !!.");
+            MessageBox.Show(LocalizationProvider.GetString("CsvDataEmpty"));
             }
         }
 
@@ -59,8 +62,9 @@ public class GridView
         {
             if (dgv.Rows.Count == 0)
             {
-                MessageBox.Show("No data to export.");
-                return;
+            //MessageBox.Show("No data to export.");
+            MessageBox.Show(LocalizationProvider.GetString("NoDataToExport"));
+            return;
             }
 
             StringBuilder csvContent = new StringBuilder();
@@ -98,7 +102,8 @@ public class GridView
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error saving file: " + ex.Message);
+            //MessageBox.Show("Error saving file: " + ex.Message);
+              MessageBox.Show(LocalizationProvider.GetString("ErrorSavingFile")+ ": " + ex.Message);
             }
         }
 
@@ -108,7 +113,8 @@ public class GridView
         {
             if (!File.Exists(filePath))
             {
-                MessageBox.Show("CSV file not found.");
+                //MessageBox.Show("CSV file not found.");
+                MessageBox.Show(LocalizationProvider.GetString("CsvFileNotFound"));
                 return;
             }
             var lines = File.ReadAllLines(filePath);
@@ -132,7 +138,8 @@ public class GridView
             }
             else
             {
-                MessageBox.Show("CSV Data is Empty !!.");
+                //MessageBox.Show("CSV Data is Empty !!.");
+                MessageBox.Show(LocalizationProvider.GetString("CsvDataEmpty"));
             }
         }
         catch (Exception ex)

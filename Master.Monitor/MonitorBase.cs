@@ -2,6 +2,7 @@
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Master.UI.Localization;
 
 namespace Master.Monitor
 {
@@ -34,7 +35,12 @@ namespace Master.Monitor
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show(ex.Message);
+                    //MessageBox.Show(ex.Message);
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("UnexpectedError") + "\n\n" + ex.Message,
+                        LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                 }
                 await Task.Delay(IntervalMs, token);
             }

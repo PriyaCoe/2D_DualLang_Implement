@@ -145,15 +145,30 @@ namespace Master.UI
               
                 if (dtpStartDate.Value > DateTime.Now && dtpEndDate.Value > DateTime.Now)
                 {
-                    MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SelectValidDate"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (dtpStartDate.Value > dtpEndDate.Value && dtpEndDate.Value < dtpStartDate.Value)
                 {
-                    MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SelectValidDate"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
-                MessageBox.Show("No Data Available", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("No Data Available", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                    Localization.LocalizationProvider.GetString("Information"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
                 return; //**devchange:comment this return after connecting to machine
                 loadalarmgrid();
 
@@ -161,7 +176,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Unexpected error while loading alarm data:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                // MessageBox.Show("Unexpected error while loading alarm data:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("UnexpectedErrorWhileLoadingAlarmData") + "\n" + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -178,7 +198,12 @@ namespace Master.UI
 
                 if (shift == string.Empty || shift == "Select")
                 {
-                    MessageBox.Show("Please Select Shift", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Select Shift", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseSelectShift"),
+                        Localization.LocalizationProvider.GetString("AlarmReport"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     //cmbShift.Focus();
                     return;
                 }
@@ -222,7 +247,12 @@ namespace Master.UI
                         else
                         {
                             dgvAlramReport.DataSource = null;
-                            MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            //    MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                                Localization.LocalizationProvider.GetString("AlarmReport"),
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Information);
                         }
                     }
                     else
@@ -235,7 +265,12 @@ namespace Master.UI
                         else
                         {
                             dgvAlramReport.DataSource = null;
-                            MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            //MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show(
+                                 Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                                 Localization.LocalizationProvider.GetString("AlarmReport"),
+                                 MessageBoxButtons.OK,
+                                 MessageBoxIcon.Information);
                         }
                     }
                 }
@@ -243,8 +278,12 @@ namespace Master.UI
             catch (Exception ex)
             {
                 //Logger.WriteLog(Logger.LogType.Error, "Alarm Report", "", ex.Message, ex.ToString());
-                MessageBox.Show("Failed to Load alarm report:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-
+                //MessageBox.Show("Failed to Load alarm report:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("FailedToLoadAlarmReport") + "\n" + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -278,17 +317,32 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                            Localization.LocalizationProvider.GetString("AlarmReport"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                 }
                 else
                 {
-                    MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("No Data Available", "Alarm Report", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                        Localization.LocalizationProvider.GetString("AlarmReport"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Failed to save alarm report");
+                //MessageBox.Show("Failed to save alarm report");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("FailedToSaveAlarmReport"),
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -357,7 +411,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Failed to reset fields:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show("Failed to reset fields:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("FailedToResetFields") + "\n" + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 

@@ -86,13 +86,23 @@ namespace Master.UI
                 string source = "Grade";
                 if (dtpFromDatePrdata.Value > DateTime.Now && dtpToDatePrdata.Value > DateTime.Now)
                 {
-                    MessageBox.Show("Please Select valid Date", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Select valid Date", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseSelectValidDate"),
+                        Localization.LocalizationProvider.GetString("MshHeader"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     dtpToDatePrdata.Focus();
                     return;
                 }
                 if (dtpFromDatePrdata.Value > dtpToDatePrdata.Value && dtpToDatePrdata.Value < dtpFromDatePrdata.Value)
                 {
-                    MessageBox.Show("Please Select valid Date", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Select valid Date", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseSelectValidDate"),
+                        MshHeader,
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     dtpToDatePrdata.Focus();
                     return;
                 }
@@ -103,7 +113,12 @@ namespace Master.UI
 
                 if (shift == string.Empty)
                 {
-                    MessageBox.Show("Please Select Shift", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Select Shift", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseSelectShift"),
+                        MshHeader,
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     cmbShiftPrdata.Focus();
                     return;
                 }
@@ -113,7 +128,12 @@ namespace Master.UI
 
                 if (BarCode == string.Empty || BarCode == "")
                 {
-                    MessageBox.Show("Please Enter Barcode", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Enter Barcode", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseEnterBarcode"),
+                        MshHeader,
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     txtBarcodePrdata.Focus();
                     return;
                 }
@@ -138,7 +158,12 @@ namespace Master.UI
                         DataTable dt = await SqlUtility.ExecuteQueryAsync("SP_GetLaserData", parameters);
                         if (dt == null || dt.Rows.Count == 0)
                         {
-                            MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            //MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                                MshHeader,
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
                             return;
                         }
                         dgvProdData.DataSource = dt.DefaultView;
@@ -156,7 +181,12 @@ namespace Master.UI
                         DataTable dt = await SqlUtility.ExecuteQueryAsync("SP_GetGradeVerifyData", parameters);
                         if (dt == null || dt.Rows.Count == 0)
                         {
-                            MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            //MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show(
+                                Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                                MshHeader,
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Error);
                             return;
                         }
                         dgvProdData.DataSource = dt.DefaultView;
@@ -205,17 +235,32 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("No Data Available", "Production Data", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show("No Data Available", "Production Data", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                            Localization.LocalizationProvider.GetString("ProductionData"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                 }
                 else
                 {
-                    MessageBox.Show("No Data Available", "Production Data", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("No Data Available", "Production Data", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                        Localization.LocalizationProvider.GetString("ProductionData"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Failed to save Production Data");
+                //MessageBox.Show("Failed to save Production Data");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("FailedToSaveProductionData"),
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -241,7 +286,12 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Failed to reset fields:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show("Failed to reset fields:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("FailedToResetFields") + "\n" + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -252,12 +302,22 @@ namespace Master.UI
             {
                 if (dtpFromDateMachinestatus.Value > DateTime.Now || dtpToDateMachinestatus.Value > DateTime.Now)
                 {
-                    MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SelectValidDate"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
                 if (dtpFromDateMachinestatus.Value > dtpToDateMachinestatus.Value || dtpToDateMachinestatus.Value < dtpFromDateMachinestatus.Value)
                 {
-                    MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SelectValidDate"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return;
                 }
 
@@ -269,7 +329,13 @@ namespace Master.UI
 
                 if (shift == string.Empty || shift == "Select")
                 {
-                    MessageBox.Show("Please Select Shift", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Select Shift", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseSelectShift"),
+                        MshHeader,
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+
                     //cmbShift.Focus();
                     return;
                 }
@@ -289,7 +355,12 @@ namespace Master.UI
                     DataTable dt = await SqlUtility.ExecuteQueryAsync("SP_GetMachineStatusReport", parameters);
                     if (dt == null || dt.Rows.Count == 0)
                     {
-                        MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                            MshHeader,
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     dgvMachineStatus.DataSource = dt.DefaultView;
@@ -312,12 +383,24 @@ namespace Master.UI
             {
                 if (dtpFromDateMachinehlth.Value > DateTime.Now || dtpToDateMachinehlth.Value > DateTime.Now)
                 {
-                    MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SelectValidDate"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+
                     return;
                 }
                 if (dtpFromDateMachinehlth.Value > dtpToDateMachinehlth.Value || dtpToDateMachinehlth.Value < dtpFromDateMachinehlth.Value)
                 {
-                    MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Select valid date", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("SelectValidDate"),
+                        Localization.LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+
                     return;
                 }
 
@@ -329,7 +412,12 @@ namespace Master.UI
 
                 if (shift == string.Empty || shift == "Select")
                 {
-                    MessageBox.Show("Please Select Shift", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //MessageBox.Show("Please Select Shift", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("PleaseSelectShift"),
+                        MshHeader,
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     //cmbShift.Focus();
                     return;
                 }
@@ -349,7 +437,12 @@ namespace Master.UI
                     DataTable dt = await SqlUtility.ExecuteQueryAsync("SP_GetMachineHealthReport", parameters);
                     if (dt == null || dt.Rows.Count == 0)
                     {
-                        MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        //MessageBox.Show("No Data available", MshHeader, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                            MshHeader,
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Error);
                         return;
                     }
                     dgvMachineHealth.DataSource = dt.DefaultView;
@@ -485,17 +578,32 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("No Data Available", "Machine Health", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show("No Data Available", "Machine Health", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                            Localization.LocalizationProvider.GetString("MachineHealth"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                 }
                 else
                 {
-                    MessageBox.Show("No Data Available", "Machine Health", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("No Data Available", "Machine Health", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                        Localization.LocalizationProvider.GetString("MachineHealth"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Failed to save Machine Health");
+                //MessageBox.Show("Failed to save Machine Health");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("FailedToSaveMachineHealth"),
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 
@@ -530,17 +638,32 @@ namespace Master.UI
                     }
                     else
                     {
-                        MessageBox.Show("No Data Available", "Machine Status", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        //MessageBox.Show("No Data Available", "Machine Status", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(
+                            Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                            Localization.LocalizationProvider.GetString("MachineStatus"),
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Information);
                     }
                 }
                 else
                 {
-                    MessageBox.Show("No Data Available", "Machine Status", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    //MessageBox.Show("No Data Available", "Machine Status", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(
+                        Localization.LocalizationProvider.GetString("NoDataAvailable"),
+                        Localization.LocalizationProvider.GetString("MachineStatus"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Failed to save Machine Status");
+                //MessageBox.Show("Failed to save Machine Status");
+                MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("FailedToSaveMachineStatus"),
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
 

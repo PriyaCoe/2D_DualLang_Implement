@@ -3,6 +3,7 @@ using ExceptionLib;
 using HCCard;
 using Master.Configuration.Model;
 using Master.SharedUtilities;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -149,7 +150,12 @@ namespace Master.Configuration
                 if (ConfigGlobalClass.lstInputConfig.Count < ((int)EInput.End))
                 {
                     Logger.WriteLog(Logger.LogType.Error, "DIO", "", "Input Mismatch", "Total Number of Inputs doesn't match to Specified Inputs   \n" + sLackMsg);
-                    MessageBox.Show("Total Number of Inputs doesn't match to Specified Inputs");
+                    //MessageBox.Show("Total Number of Inputs doesn't match to Specified Inputs");
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("InputCountMismatch"),
+                        LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return false;
                 }
 
@@ -175,7 +181,12 @@ namespace Master.Configuration
                 if (ConfigGlobalClass.lstOutputConfig.Count < ((int)EOutput.End))
                 {
                     Logger.WriteLog(Logger.LogType.Error, "DIO", "", "Output Mismatch", "Total Number of EOutput doesn't match to Specified Outputs  \n" + sLackMsg);
-                    MessageBox.Show("Total Number of EOutput doesn't match to Specified Outputs");
+                    //MessageBox.Show("Total Number of EOutput doesn't match to Specified Outputs");
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("OutputCountMismatch"),
+                        LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return false;
                 }
                 sLackMsg = "";
@@ -205,7 +216,12 @@ namespace Master.Configuration
                 if (ConfigGlobalClass.lstAnalogIntputConfig.Count < ((int)Analog_Input.End))
                 {
                     Logger.WriteLog(Logger.LogType.Error, "AIO", "", "Analog_Input Mismatch", "Total Number of Analog_Input doesn't match to Specified Inputs  \n" + sLackMsg);
-                    MessageBox.Show("Total Number of Analog_Input doesn't match to Specified Analog_Input");
+                    //MessageBox.Show("Total Number of Analog_Input doesn't match to Specified Analog_Input");
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("AnalogInputCountMismatch"),
+                        LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
 
                     return false;
                 }
@@ -300,7 +316,12 @@ namespace Master.Configuration
                 if (ConfigGlobalClass.g_lstAxisConfig.Count < ((int)EAxis.TotalAxis))
                 {
                     Logger.WriteLog(Logger.LogType.AlarmError, "DIO", "", "Axis Mismatch", "Check Axis Connection no.of Axis mismatch \n" + sLackMsg);
-                    MessageBox.Show("Axis Mismatch: Check Axis Connection no.of Axis mismatch");
+                    //MessageBox.Show("Axis Mismatch: Check Axis Connection no.of Axis mismatch");
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("AxisMismatch"),
+                        LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                     return false;
                 }
             }

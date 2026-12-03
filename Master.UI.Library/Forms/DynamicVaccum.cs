@@ -4,6 +4,7 @@
 
 using Master.Configuration;
 using Master.SharedUtilities;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
@@ -113,7 +114,12 @@ namespace Master.UI.Library
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error loading Vacuums: " + ex.Message);
+                //MessageBox.Show("Error loading Vacuums: " + ex.Message);
+                MessageBox.Show(
+                $"{LocalizationProvider.GetString("ErrorLoadingVacuums")}\n{ex.Message}",
+                LocalizationProvider.GetString("Error"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
             }
         }
 
@@ -215,8 +221,13 @@ namespace Master.UI.Library
             btnCloseAll.Enabled = true;
             if (controlPopupMap.Count >= 3)
             {
-                MessageBox.Show("Maximum 3 popups allowed.", "Limit Reached",
-                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("Maximum 3 popups allowed.", "Limit Reached",
+                //    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                LocalizationProvider.GetString("MaximumThreePopupsAllowed"),
+                LocalizationProvider.GetString("LimitReached"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
                 return;
             }
             if (cmbVacuumList.SelectedItem is ComboVacuumItem selectedItem && selectedItem.Control != null)
@@ -328,7 +339,12 @@ namespace Master.UI.Library
             }
             else
             {
-                MessageBox.Show("Select a valid Vacuum.");
+                //MessageBox.Show("Select a valid Vacuum.");
+                MessageBox.Show(
+                LocalizationProvider.GetString("SelectValidVacuum"),
+                LocalizationProvider.GetString("Warning"),
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Warning);
             }
         }
 

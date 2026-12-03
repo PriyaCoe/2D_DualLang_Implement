@@ -302,8 +302,13 @@ namespace Master.UI
             }
             catch (Exception ex)
             {
+                //MessageBox.Show(
+                //    "Failed to load settings.\n" + ex.Message);
                 MessageBox.Show(
-                    "Failed to load settings.\n" + ex.Message);
+                    Localization.LocalizationProvider.GetString("FailedToLoadSettings") + "\n" + ex.Message,
+                    Localization.LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
             }
         }
         private void UpdateMachineStatusLabels()
@@ -790,7 +795,12 @@ namespace Master.UI
         {
             try
             {
-                DialogResult result = MessageBox.Show("Do you want to start the Homing process", "Confirmation", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+                //DialogResult result = MessageBox.Show("Do you want to start the Homing process", "Confirmation", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+                DialogResult result = MessageBox.Show(
+                    Localization.LocalizationProvider.GetString("DoYouWantToStartTheHomingProcess"),
+                    Localization.LocalizationProvider.GetString("Confirmation"),
+                    MessageBoxButtons.OKCancel,
+                    MessageBoxIcon.Information);
                 if (result == DialogResult.OK)
                 {
                     HandleHomingEnable();
@@ -815,9 +825,14 @@ namespace Master.UI
             {
                 if (GlobalClass.g_lstAlarmInfo == null || GlobalClass.g_lstAlarmInfo.Count == 0)
                 {
+                    //MessageBox.Show(
+                    //    "No alarm definitions loaded. Restart app or call AlarmHelper.LoadAlarmCode()",
+                    //    "Test Alarm",
+                    //    MessageBoxButtons.OK,
+                    //    MessageBoxIcon.Warning);
                     MessageBox.Show(
-                        "No alarm definitions loaded. Restart app or call AlarmHelper.LoadAlarmCode()",
-                        "Test Alarm",
+                        Localization.LocalizationProvider.GetString("NoAlarmDefinitionsLoaded"),
+                        Localization.LocalizationProvider.GetString("TestAlarm"),
                         MessageBoxButtons.OK,
                         MessageBoxIcon.Warning);
 
@@ -872,7 +887,13 @@ namespace Master.UI
 
         private void ClearallButton_Click(object sender, EventArgs e)
         {
-            DialogResult result = MessageBox.Show("Do you want clear all data", "Confirmation", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+            //DialogResult result = MessageBox.Show("Do you want clear all data", "Confirmation", MessageBoxButtons.OKCancel, MessageBoxIcon.Information);
+            DialogResult result = MessageBox.Show(
+                Localization.LocalizationProvider.GetString("DoYouWantToClearAllData"),
+                Localization.LocalizationProvider.GetString("Confirmation"),
+                MessageBoxButtons.OKCancel,
+                MessageBoxIcon.Information);
+
             if (result == DialogResult.OK)
             {
                 SeqGlobalClass.On_fly_Scanning_data = string.Empty;

@@ -1,4 +1,5 @@
 ﻿using Master.SharedUtilities;
+using Master.UI.Localization;
 using Program;
 using System;
 using System.Collections.Generic;
@@ -26,7 +27,12 @@ namespace Master.Configuration
             var servoChilds = doc.Descendants("Servo").ToList();
             if (servoChilds.Count != Enum.GetNames(typeof(Servos)).Length)
             {
-                MessageBox.Show("Total Number of Servos in configuration does not match Servo Enum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                //MessageBox.Show("Total Number of Servos in configuration does not match Servo Enum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("ServoCountMismatch"),
+                    LocalizationProvider.GetString("Warning"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
                 return;
             }
 
@@ -54,7 +60,15 @@ namespace Master.Configuration
                 catch (Exception ex)
                 {
                     Console.WriteLine($"Error parsing config for {servoEnumName}: {ex.Message}");
-                    MessageBox.Show($"Error parsing config for {servoEnumName}: {ex.Message}");
+                    //MessageBox.Show($"Error parsing config for {servoEnumName}: {ex.Message}");
+                    MessageBox.Show(
+                        string.Format(
+                            LocalizationProvider.GetString("ServoConfigParseError"),
+                            servoEnumName,
+                            ex.Message),
+                        LocalizationProvider.GetString("Error"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
                 }
             }
         }

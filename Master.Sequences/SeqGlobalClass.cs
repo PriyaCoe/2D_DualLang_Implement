@@ -1,4 +1,12 @@
-﻿using System;
+﻿using ExceptionLib;
+using HelperClassLib;
+using Master.AlarmHandler;
+using Master.Configuration;
+using Master.Configuration.Model;
+using Master.SharedUtilities;
+using Master.UI.Localization;
+using Program;
+using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Data;
@@ -11,13 +19,6 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ExceptionLib;
-using HelperClassLib;
-using Master.AlarmHandler;
-using Master.Configuration;
-using Master.Configuration.Model;
-using Master.SharedUtilities;
-using Program;
 using static Master.Configuration.Model.ProdModel;
 using static Program.Advantech_PCIE;
 
@@ -667,12 +668,17 @@ namespace Master.AutoSequences
         public static DialogResult AlarmPopUp(string message, int type, string info)
         {
             ConfigGlobalClass.DIDO.WriteOPS(false, (int)EOutput.Tower_Lamp_Green);
+             message = LocalizationProvider.GetString("SomeErrorMessage");
+             info = LocalizationProvider.GetString("Error");
+
             switch (type)
             {
                 case 0:
                     ConfigGlobalClass.DIDO.WriteOPS(true, (int)EOutput.Tower_Lamp_Red);
                     ConfigGlobalClass.DIDO.WriteOPS(true, (int)EOutput.Tower_Lamp_Buzzer);
-                    return MessageBox.Show(message, info, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //return MessageBox.Show(message, info, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return MessageBox.Show( message,info,MessageBoxButtons.OK,MessageBoxIcon.Error
+                    );
                 case 1:
                     ConfigGlobalClass.DIDO.WriteOPS(true, (int)EOutput.Tower_Lamp_Red);
                     ConfigGlobalClass.DIDO.WriteOPS(true, (int)EOutput.Tower_Lamp_Buzzer);

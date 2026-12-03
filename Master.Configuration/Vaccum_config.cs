@@ -1,5 +1,6 @@
 ﻿using ExceptionLib; // for Logging Error
 using Master.SharedUtilities;
+using Master.UI.Localization;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -32,7 +33,12 @@ namespace Master.Configuration
                 var VacuumsXml = doc.Descendants("Vacuum").ToList();
                 if (VacuumsXml.Count != Enum.GetNames(typeof(Vacuums)).Length)
                 {
-                    MessageBox.Show("Total Number of Vacuums in XML does not match Vacuums enum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    //MessageBox.Show("Total Number of Vacuums in XML does not match Vacuums enum.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        LocalizationProvider.GetString("VacuumCountMismatch"),
+                        LocalizationProvider.GetString("Warning"),
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning);
                     return;
                 }
 
@@ -85,7 +91,12 @@ namespace Master.Configuration
             catch (Exception ex)
             {
                 Logger.WriteLog(Logger.LogType.Error, "Vacuum_Config", "VacuumCOnfigConstr", ex.Message, ex.StackTrace);
-                MessageBox.Show("Vacuum_Config_Error: " + ex.Message, "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show("Vacuum_Config_Error: " + ex.Message, "", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(
+                    LocalizationProvider.GetString("VacuumConfigError") + " " + ex.Message,
+                    LocalizationProvider.GetString("Error"),
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
 
             }
         }
